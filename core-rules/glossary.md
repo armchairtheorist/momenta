@@ -1,5 +1,4 @@
 # Appendix B · Glossary
-*Momenta Core Rules · Appendices*
 
 Every game term, one line each, with a pointer to the chapter that defines it. These are identifications, not rules: the chapter is always authoritative.
 

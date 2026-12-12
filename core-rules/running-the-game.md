@@ -1,5 +1,4 @@
 # Running the Game
-*Momenta Core Rules · Moment 5 · Missions and Campaigns*
 
 The rules in Moments 1 through 4 are shared between players and the GM. This Moment is the GM's: how missions are built, how progress is rewarded, and how encounters are designed. Before the procedures, three principles that the whole book leans on.
 

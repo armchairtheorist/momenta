@@ -1,5 +1,4 @@
 # How to Use This Book
-*Momenta Core Rules · Prologue · Welcome*
 
 This book is the complete rules of Momenta. It is written concisely and assumes you have played a tabletop roleplaying game before. Content — archetypes, masteries, equipment, spells, Limit Breaks, enemies, and ready-to-play characters — lives in the separate **catalogs**, which this book points to but does not repeat.
 

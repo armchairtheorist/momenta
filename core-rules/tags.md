@@ -1,5 +1,4 @@
 # Appendix A · Tags
-*Momenta Core Rules · Appendices*
 
 Tags describe how attacks and weapons behave. A weapon's tags apply to every attack made with it; spells and abilities may carry tags of their own. **Melee N**, **Range N**, and the **damage type** tags are the most common; the rest require special treatment.
 

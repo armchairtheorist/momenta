@@ -1,6 +1,4 @@
 # Archetypes
-*Momenta Core Rules · Moment 2 · Characters*
-
 
 A character is a collection of archetypes, and your **character rank (CR) is the sum of all of your archetype ranks (R)**. Players that focus their character build on breadth (having ranks in many archetypes) will widen their options (more abilities, more mastery domain access), and players who focus on depth (taking an archetype to its maximum rank) unlock capstone abilities and the most powerful abilities.
 

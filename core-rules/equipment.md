@@ -1,6 +1,4 @@
 # Equipment
-*Momenta Core Rules · Moment 2 · Characters*
-
 
 ## Gear
 

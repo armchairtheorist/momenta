@@ -1,6 +1,4 @@
 # Conditions and States
-*Momenta Core Rules · Moment 4 · Combat*
-
 
 A **condition** is a status applied to a creature that can later be removed. Every condition is either **stackable** or **non-stackable** and has one of three **clear types**.
 

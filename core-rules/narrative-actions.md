@@ -1,6 +1,4 @@
 # Narrative Actions
-*Momenta Core Rules · Moment 3 · Narrative Play*
-
 
 Outside of combat (during interludes and downtime), the GM may ask players for **action rolls** or **luck rolls** in order to narratively resolve non-combat challenges. This is called **narrative play**. In these situations, the GM needs to determine the difficulty of the challenge:
 

@@ -1,6 +1,4 @@
 # Momentum
-*Momenta Core Rules · Moment 1 · The Basics*
-
 
 **Momentum** is daring rewarded — on the battlefield, across a negotiating table, or in the moment you tell the truth that costs you — and it lasts only as long as you keep moving. It's a shared team resource that swells as the heroes seize the initiative, and it fuels their most powerful maneuvers, **Limit Breaks**.
 

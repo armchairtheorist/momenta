@@ -1,6 +1,4 @@
 # Rolling Dice
-*Momenta Core Rules · Moment 1 · The Basics*
-
 
 Roll a pool of d6. Each die showing **5 or 6 is a success**. Count your successes. The number of successes determines the result of the roll, split into **four result bands** plus an optional **overflow** band:
 

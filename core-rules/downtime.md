@@ -1,5 +1,4 @@
 # Downtime
-*Momenta Core Rules · Moment 3 · Narrative Play*
 
 ## Downtime
 

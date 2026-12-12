@@ -1,6 +1,4 @@
 # What Is Momenta?
-*Momenta Core Rules · Prologue · Welcome*
-
 
 **Version:** 0.31
 

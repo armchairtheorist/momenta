@@ -1,6 +1,4 @@
 # Threads and Knowledge
-*Momenta Core Rules · Moment 2 · Characters*
-
 
 A Thread is a chapter of your character's life, written as a short provenance phrase: *"Raised in the Ashmark War College", "Twenty years keeping ledgers in Varga's counting-house", "Field medic on the Ashen March".* Every hero's mantle is woven from the threads of their past.
 

@@ -1,5 +1,4 @@
 # Patterns
-*Momenta Core Rules · Moment 1 · The Basics*
 
 ## How Patterns Work
 

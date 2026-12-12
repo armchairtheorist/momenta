@@ -1,6 +1,4 @@
 # Interludes
-*Momenta Core Rules · Moment 3 · Narrative Play*
-
 
 Momenta uses two rest periods: **interlude** (in between encounters within a mission) and **downtime** (in between missions).  There are no fixed durations for these periods, and the GM can narratively specify the duration as required by the story.
 

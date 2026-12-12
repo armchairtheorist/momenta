@@ -1,6 +1,4 @@
 # Damage, Wounds, and Burdens
-*Momenta Core Rules · Moment 4 · Combat*
-
 
 ## Wounds
 

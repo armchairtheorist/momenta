@@ -1,6 +1,4 @@
 # Characters at a Glance
-*Momenta Core Rules · Moment 1 · The Basics*
-
 
 ## Attributes
 

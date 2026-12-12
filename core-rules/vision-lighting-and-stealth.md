@@ -1,6 +1,4 @@
 # Vision, Lighting, and Stealth
-*Momenta Core Rules · Moment 4 · Combat*
-
 
 ## Visibility
 

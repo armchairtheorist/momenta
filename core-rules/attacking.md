@@ -1,6 +1,4 @@
 # Attacking
-*Momenta Core Rules · Moment 4 · Combat*
-
 
 To make a **Basic Attack**, or any other maneuver that is an attack:
 

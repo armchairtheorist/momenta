@@ -1,5 +1,4 @@
 # Merits and Tiers of Play
-*Momenta Core Rules · Moment 5 · Missions and Campaigns*
 
 ## Merits
 

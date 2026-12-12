@@ -1,5 +1,4 @@
 # Maneuvers and Reactions
-*Momenta Core Rules · Moment 4 · Combat*
 
 ## Maneuvers
 

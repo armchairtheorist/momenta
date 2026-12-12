@@ -11,6 +11,7 @@ language = "en"
 src = "."
 
 [output.html]
+no-section-label = true   # no chapter numbers in the sidebar
 site-url = "/{{version}}/"
 additional-css = ["site/momenta.css"]
 git-repository-url = "https://github.com/armchairtheorist/momenta"

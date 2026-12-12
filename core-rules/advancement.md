@@ -1,6 +1,4 @@
 # Advancement
-*Momenta Core Rules · Moment 2 · Characters*
-
 
 Characters gain new ranks by banking **merits** during downtime (see **Merits and Tiers of Play**). When a character receives a new character rank, they can deploy the rank onto one of their existing archetypes to improve it, or spend the rank to acquire R1 on a new archetype.
 

@@ -1,6 +1,4 @@
 # Bonds
-*Momenta Core Rules · Moment 2 · Characters*
-
 
 A **Bond** is a relationship that has become a part of who you are, written as a freeform descriptor, nurtured through play, and strong enough to change what you can do. If Threads are considered chapters and lived experiences of your past, Bonds are the chapters and new experiences still being written.
 

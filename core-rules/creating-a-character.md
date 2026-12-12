@@ -1,6 +1,4 @@
 # Creating a Character
-*Momenta Core Rules · Moment 2 · Characters*
-
 
 ## Determine Starting Rank
 

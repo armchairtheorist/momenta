@@ -1,6 +1,4 @@
 # Clocks
-*Momenta Core Rules · Moment 3 · Narrative Play*
-
 
 ## Using Clocks
 

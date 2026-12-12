@@ -1,5 +1,4 @@
 # Limit Breaks
-*Momenta Core Rules · Moment 4 · Combat*
 
 ## Limit Breaks
 

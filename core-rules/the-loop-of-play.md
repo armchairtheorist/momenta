@@ -1,5 +1,4 @@
 # The Loop of Play
-*Momenta Core Rules · Prologue · Welcome*
 
 Momenta is two games that take turns: a **tactical wargame** and a **visual novel**. One is played on a grid, in rounds, with every Vigor point counted; the other is played in scenes, in conversation, with dice only when the outcome is in doubt. Neither half is the "real" game. The story happens in both, and the whole design is built so that what you do in one half matters in the other.
 

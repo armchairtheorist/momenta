@@ -1,6 +1,4 @@
 # The Mission Loop
-*Momenta Core Rules · Moment 5 · Missions and Campaigns*
-
 
 Momenta is a **mission-structured** game. A campaign proceeds as a series of missions, with each mission involving a handful of combats and narrative scenes. Characters advance by completing **mission objectives**, not by solely defeating enemies.
 

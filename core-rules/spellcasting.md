@@ -1,6 +1,4 @@
 # Spellcasting
-*Momenta Core Rules · Moment 4 · Combat*
-
 
 Spellcasting in Momenta is constructed at the moment of casting from two components:
 

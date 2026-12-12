@@ -1,5 +1,4 @@
 # Bonds in Combat
-*Momenta Core Rules · Moment 4 · Combat*
 
 ## Bonds in Combat
 

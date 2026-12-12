@@ -1,6 +1,4 @@
 # Masteries
-*Momenta Core Rules · Moment 2 · Characters*
-
 
 Masteries represent special abilities, boons, or other beneficial effects that characters can equip. They are organized across two dimensions:
 
