@@ -1,5 +1,7 @@
-# Builds the Momenta Core Rules site with mdBook and publishes it to GitHub Pages
-# on every push to main. Enable once in Settings > Pages > Source: "GitHub Actions".
+# Builds the Momenta rules site with mdBook and publishes it to GitHub Pages on
+# every push to main. main is published at /dev/; each release tag vX.Y at /X.Y/.
+# After pushing a new release tag, run this workflow once by hand (Actions >
+# Publish rules site > Run workflow), or let the next push to main pick it up. Enable once in Settings > Pages > Source: "GitHub Actions".
 name: Publish rules site
 
 on:
@@ -23,13 +25,16 @@ jobs:
       MDBOOK_VERSION: v0.5.4
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # the build tooling always comes from main
+          fetch-depth: 0     # full history, so release tags are available
       - name: Install mdBook
         run: |
           mkdir -p "$HOME/.local/bin"
           curl -sL "https://github.com/rust-lang/mdBook/releases/download/${MDBOOK_VERSION}/mdbook-${MDBOOK_VERSION}-x86_64-unknown-linux-gnu.tar.gz" | tar xz -C "$HOME/.local/bin"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Build the site
-        run: ./site/build.sh
+        run: python3 site/build.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

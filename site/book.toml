@@ -1,7 +1,8 @@
 # mdBook configuration for the Momenta Core Rules site.
-# Do not run `mdbook build` here directly — run ./site/build.sh, which stages
-# core/, catalogs/, and this folder into .build/ and generates SUMMARY.md
-# from core/contents.md so that chapter order has a single source.
+# Do not run `mdbook build` here directly — run `python3 site/build.py`, which
+# stages core-rules/ and catalog/ once per published version, generates
+# SUMMARY.md from core-rules/contents.md (chapter order has a single source),
+# and fills in {{version}} below.
 
 [book]
 title = "Momenta Core Rules"
@@ -10,7 +11,7 @@ language = "en"
 src = "."
 
 [output.html]
-site-url = "/"
+site-url = "/{{version}}/"
 additional-css = ["site/momenta.css"]
 git-repository-url = "https://github.com/armchairtheorist/momenta"
 edit-url-template = "https://github.com/armchairtheorist/momenta/edit/main/{path}"

@@ -27,3 +27,14 @@
 
 /* Stat-block and entry code blocks ([CONDITION], [PATTERN], [STATE], weapon templates) */
 .content pre > code { font-size: 0.9em; line-height: 1.45; }
+
+/* Site footer (content comes from site/footer.html) */
+.site-footer {
+  margin-top: 4em;
+  padding-top: 1.2em;
+  border-top: 1px solid var(--table-border-color);
+  font-size: 0.85em;
+  opacity: 0.8;
+  text-align: center;
+}
+.site-footer p { margin: 0.3em 0; }
