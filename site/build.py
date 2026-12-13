@@ -181,6 +181,11 @@ def patch_toc(script):
     return script
 
 
+# Callout boxes ("> [!NOTE]" and friends) are titled by mdBook; these are renamed.
+# Kinds not listed keep mdBook's title: Important, Warning, Caution.
+CALLOUT_TITLES = {"Note": "Design Note", "Tip": "Example"}
+
+
 def build(label, tag, footer, local):
     src, first_chapter, first_catalog = stage(label, tag)
     out = os.path.join(OUT, label)
@@ -196,6 +201,8 @@ def build(label, tag, footer, local):
             if name.endswith(".html"):
                 page = open(path, encoding="utf-8").read()
                 page = page.replace("</main>", foot + "</main>")
+                for old, new in CALLOUT_TITLES.items():
+                    page = page.replace(f"</svg>{old}</p>", f"</svg>{new}</p>")
                 if not local:
                     page = strip_html_links(page)
                 open(path, "w", encoding="utf-8").write(page)

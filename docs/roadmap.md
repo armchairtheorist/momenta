@@ -83,6 +83,8 @@
 - ☑ Custom domain `momenta-rpg.com` attached to GitHub Pages
 - ☑ Versioned site URLs (`/dev/`, `/X.Y/`), unnumbered chapter files, common footer (D-48)
 - ☑ Catalogs split into sub-pages with a collapsible sidebar; `catalog/contents.md` sets page order (D-49)
+- ☑ Design Notes and Examples as native callouts (D-50)
+- ☐ Entry cards: render `[WEAPON]`, `[CONDITION]` and the other entry blocks as styled cards at build time — after content is complete (prototype approach in D-50)
 - ☐ Footer content: license line and community links in `site/footer.html`
 - ☐ Linear PDF as a build artifact (mdbook-pdf); until then, print `book/print.html`
 - ☐ Character sheet — with resource refresh timings printed on the resource boxes (the accepted home for the M-37 idea)

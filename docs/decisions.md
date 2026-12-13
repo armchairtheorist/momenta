@@ -224,6 +224,11 @@ Seeded 2026-09-03 from the v0.30 → v0.31 audit cycle (2026-08-29 → 09-02).
 **Method.** Text was moved verbatim by script and checked line by line against the old files. The only new text is three pointer sentences (Masteries landing page, Half-Elf page, Limit Breaks page) and the headings `<Domain> Masteries` and `<Archetype> Limit Breaks`. The headings Ancestry Archetypes, Basic Path Archetypes, Specialist Path Archetypes, Challenge Class — X, and Novice Tier (Rank 3) became sidebar group labels in `catalog/contents.md`.
 **Watch.** Human and Elf masteries are shared with Half-Elf, which points to those two pages; if more archetypes come to share a domain, that domain may belong under Masteries instead. Resonance pages are short until the remaining six Arts land.
 
+### D-50 · Native callouts for Design Notes and Examples; entry cards deferred *(2026-12-13)*
+**Decision.** Design Notes are `> [!NOTE]` callouts and inline examples are `> [!TIP]` callouts, both written without a bold label; the site build titles them "Design Note" and "Example". `> [!IMPORTANT]` is available under its own title. Rendering entry blocks (`[WEAPON]`, `[CONDITION]`, and the rest) as styled cards is deferred until the content is complete; they stay as code blocks.
+**Why.** mdBook renders these callouts natively, with a colour and icon per kind, so notes and examples stand apart from rules text without any markup in the rules files. A card prototype for weapons and conditions worked (the build can read the block grammar and emit cards with no change to the source), but styling is a finishing step and the block kinds may still change while the catalogs are being written.
+**Rejected.** Raw HTML in the rules files. Third-party callout plugins. Converting entry blocks to Markdown tables.
+
 ---
 
 ## Entry template

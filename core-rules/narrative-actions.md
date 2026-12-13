@@ -20,7 +20,8 @@ The players can choose to spend **Momentum** for a **Momentous Feat** to influen
 | 2         | Success           | Success           | Success at a Cost    | Failure              |
 | 3+        | Success           | Success           | Success              | Success at a Cost    |
 
-> **Design Note:** An Insurmountable task never yields a pure Success on counting successes alone. The only path to an unqualified Success is to use the **Extra Success** pattern. This makes sense, as legend-tier feats always cost something, unless the dice themselves sing.
+> [!NOTE]
+> An Insurmountable task never yields a pure Success on counting successes alone. The only path to an unqualified Success is to use the **Extra Success** pattern. This makes sense, as legend-tier feats always cost something, unless the dice themselves sing.
 
 ## Increasing the Odds
 
@@ -80,4 +81,5 @@ During narrative play, players can choose to spend **1 Momentum** to declare a f
 
 The GM can either ratify the player's declaration, or makes adjustments as required.
 
-> **Design Note:** The reason this costs Momentum is because this is considered *authorship spend*. We want to encourage player creativity during narrative play, but we also want to enforce the fact that editing the world is not free.
+> [!NOTE]
+> The reason this costs Momentum is because this is considered *authorship spend*. We want to encourage player creativity during narrative play, but we also want to enforce the fact that editing the world is not free.

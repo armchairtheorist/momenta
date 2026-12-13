@@ -1,11 +1,26 @@
 /* Momenta Core Rules — site styling on top of the mdBook default theme */
 
-/* Design Notes and GM Notes: quieter, boxed */
-.content blockquote {
+/* Plain blockquotes: quieter, boxed */
+.content blockquote:not(.blockquote-tag) {
   border-left: 3px solid var(--quote-border);
   background: var(--quote-bg);
   padding: 0.6em 1em;
   border-radius: 4px;
+}
+
+/* Callouts ("> [!NOTE]" and friends): tinted box, coloured bar and title */
+.content .blockquote-tag {
+  background: var(--quote-bg);
+  padding: 0.7em 1em 0.7em 1.1em;
+  border-radius: 0 4px 4px 0;
+  margin: 1.4em 0;
+}
+.content .blockquote-tag-title {
+  font-weight: 600;
+  font-size: 0.85em;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin: 0 0 0.4em;
 }
 
 /* Rules tables: keep cells readable on narrow screens */

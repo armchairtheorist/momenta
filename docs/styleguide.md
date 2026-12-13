@@ -83,7 +83,8 @@ These are *kinds*, not names. Lowercase in prose; **bold on first definition** i
 - **Italic** is for type labels in tables (*Reactive Defense*, *Reactive Attack*) and light emphasis. Never italicize a term name.
 - **Quotation marks** for named narrative outcomes and for example dialogue/descriptors ("My one and only rival…").
 - **Entry prefixes:** condition and pattern entries begin `[CONDITION] Name` and `[PATTERN] Name`; ⚖️ states should adopt `[STATE] Name` for symmetry.
-- **Callouts:** blockquotes with a bold Title Case label and colon — `> **Design Note:**`, `> **GM Note:**`, `> **Example:**`. ⚖️ The corpus currently has 12 "Design note" vs 3 "Design Note" and 1 "GM Note"; this guide standardizes on Title Case labels.
+- **Callouts** are native callout boxes: a blockquote whose first line names the kind, with the text on the following `> ` lines and no bold label. `> [!NOTE]` is a **Design Note** (blue) and is reserved for them. `> [!TIP]` is an **Example** (green), used for every inline example. `> [!IMPORTANT]` (purple) marks a rule that is easy to miss. The site titles the first two "Design Note" and "Example" (`CALLOUT_TITLES` in `site/build.py`). `[!WARNING]` and `[!CAUTION]` also render and are not in use.
+- **Other labeled blockquotes** keep a bold Title Case label and colon, e.g. `> **GM Note:**`.
 - **Hyphenation:** *roll-to-clear*, *auto-clear* (always hyphenated, including the enemy template table's "auto-clear 1"), *full-turn maneuver* (adjective), *spell-shaping*, *Over-Guard*, *Low-Light Vision*, *point-blank*. Not hyphenated: *line of sight*, *hit location*, *stat block* (two words), *free action*.
 - **Cross-references:** "see **Line of Sight**" for a section in the same file; "see the Masteries Catalog" for another file. Never restate the referenced rule.
 - **Tables** carry Title Case headers, one concept per column, and use `<br />` for line breaks inside cells.

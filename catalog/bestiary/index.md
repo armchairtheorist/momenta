@@ -8,7 +8,8 @@ All of the catalog examples are a *sample of the design space*, and not to be co
 
 Enemies work differently than player characters in Momenta, with optimizations to speed up gameplay. They have a separate, streamlined **action economy**, and are also scaled across two dimensions - **Challenge Class** and **Tiers of Play**.
 
-> **Design Note:** Authored stat blocks are sovereign; a baseline stat block may natively include Guard, defenses, or other features resembling class-menu abilities regardless of the menu's minimums — the minimum challenge class governs only what a **template** may add.
+> [!NOTE]
+> Authored stat blocks are sovereign; a baseline stat block may natively include Guard, defenses, or other features resembling class-menu abilities regardless of the menu's minimums — the minimum challenge class governs only what a **template** may add.
 
 
 

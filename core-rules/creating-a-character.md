@@ -8,19 +8,22 @@
 
 **Step 1** - Every character should have a one-sentence description of their identity, which is also known as the **concept line**. The concept line itself has no mechanical weight, but is the logline that character Threads hang from (see below).
 
-> **Example:** We will try to build Mira, the Half-Elf skirmisher. Her concept line is: "*An exiled princess of Exantria, hunting the ones who drove her family from the throne.*"
+> [!TIP]
+> We will try to build Mira, the Half-Elf skirmisher. Her concept line is: "*An exiled princess of Exantria, hunting the ones who drove her family from the throne.*"
 
 ## Determine Cores and Attributes
 
 **Step 2** - A starting Rank 3 character will have **4 attribute points** that can be freely distributed among the **three cores** of BODY/MIND/SOUL.
 
-> **Example:** Since Mira is going to be a martial, we will allocate 3 attribute points to her BODY core, and 1 attribute point to her MIND core.
+> [!TIP]
+> Since Mira is going to be a martial, we will allocate 3 attribute points to her BODY core, and 1 attribute point to her MIND core.
 >
 > So she will have BODY 3, MIND 1, and SOUL 0.
 
 **Step 3** - For each core, further **allocate the attribute points** across the two attributes for that core. **No single attribute may exceed 3** at character creation.
 
-> **Example:** Mira is going for the mobile warrior concept, so she allocates her attributes as follows:
+> [!TIP]
+> Mira is going for the mobile warrior concept, so she allocates her attributes as follows:
 >
 > | Core   | Attribute | Attribute |
 > | ------ | --------- | --------- |
@@ -40,11 +43,13 @@ For example, a character can have BODY 6, MIND 2, SOUL 3. But they will not be a
 
 **Step 4** - Every character must **choose an ancestry archetype**. Their ancestry archetype will take up at least one of their 3 starting ranks. The ancestry archetype will determine their SPD, SEN, and SIZE stats.
 
-> **Example:** We choose the **Half-Elf** ancestry archetype for Mira, which suits her skirmisher concept. She has a SPD of 5, SEN of 10, and SIZE of 1M.
+> [!TIP]
+> We choose the **Half-Elf** ancestry archetype for Mira, which suits her skirmisher concept. She has a SPD of 5, SEN of 10, and SIZE of 1M.
 
 **Step 5** - For the remaining 2 starting ranks, the character can freely distribute them across any **path archetypes**. The 2 ranks can be invested into a single path archetype (rank 2), or split among two path archetypes (rank 1 each). Or, they can also be invested into further ranking up their ancestry archetype. Any combination is legal, as long as all of their starting archetype ranks add up to their starting rank of 3.
 
-> **Example:** Mira wants to dedicate herself to martial combat, so she spends her 2 additional starting ranks into the **Warrior** path archetype.
+> [!TIP]
+> Mira wants to dedicate herself to martial combat, so she spends her 2 additional starting ranks into the **Warrior** path archetype.
 >
 > Mira's final archetypes: Half-Elf R1, Warrior R2
 
@@ -52,7 +57,8 @@ For example, a character can have BODY 6, MIND 2, SOUL 3. But they will not be a
 
 **Step 6** - The character has a number of mastery slots that can be filled with masteries (special abilities, boons, or features). See **Masteries** for the full rules.
 
-> **Example:** Based on her Core values, she has the following number of mastery slots based on **mastery type** - 3 body mastery slots, 1 mind mastery slot, and 0 soul mastery slots. In addition, she has 1 wildcard mastery slot that can be used to slot masteries of any type. Total of 5 slots.
+> [!TIP]
+> Based on her Core values, she has the following number of mastery slots based on **mastery type** - 3 body mastery slots, 1 mind mastery slot, and 0 soul mastery slots. In addition, she has 1 wildcard mastery slot that can be used to slot masteries of any type. Total of 5 slots.
 >
 > Since she is a Half-Elf and a Warrior, she can pick her masteries from the following **mastery domains**: General, Human, Elf, Martial, Warrior
 >
@@ -66,13 +72,15 @@ For example, a character can have BODY 6, MIND 2, SOUL 3. But they will not be a
 
 **Step 7** - The character can pick gear to fill out their 3 starting gear slots. The gear that they can choose is based on what their chosen archetypes provide access to.
 
-> **Example:** For Mira's 3 gear slots, she will choose two weapons - a **Rapier** and a **Shortbow**, and a **Chain Shirt** armor for protection.
+> [!TIP]
+> For Mira's 3 gear slots, she will choose two weapons - a **Rapier** and a **Shortbow**, and a **Chain Shirt** armor for protection.
 
 ## Write Threads
 
 **Step 8** - The character starts out with 3 Threads, representing different chapters of the character's life, and each written as a short provenance phrase. The Threads should be plausibly aligned with the character's concept line.
 
-> **Example:** Based on Mira's concept line, she has three Threads representing her backstory before becoming an adventurer:
+> [!TIP]
+> Based on Mira's concept line, she has three Threads representing her backstory before becoming an adventurer:
 >
 > 1. "Raised in the Pearl Court of Exantria"
 > 2. "Last student of the crown blademaster, Maestro Corvine"
@@ -82,7 +90,8 @@ For example, a character can have BODY 6, MIND 2, SOUL 3. But they will not be a
 
 **Step 9** - The character can allocate 3 Strands across any number of Bonds, subject to the GM's approval of targets.
 
-> **Example:** Mira will allocate all 3 Strands towards a Bond with Kira:
+> [!TIP]
+> Mira will allocate all 3 Strands towards a Bond with Kira:
 >
 > - Bond 2 (Kira) - "I am forever indebted to him for saving my life during a moment of my weakness."
 
@@ -90,7 +99,8 @@ For example, a character can have BODY 6, MIND 2, SOUL 3. But they will not be a
 
 **Step 10** - Calculate all of your character's derived stats, including Max Vitality, Max Strain, Max Vigor, Max Guard, and so forth.
 
-> **Example:** For Mira, here are her character stats:
+> [!TIP]
+> For Mira, here are her character stats:
 >
 > | Stat                           | Value                                  | Calculation                                                  |
 > | ------------------------------ | -------------------------------------- | ------------------------------------------------------------ |

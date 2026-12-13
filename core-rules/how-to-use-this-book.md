@@ -15,7 +15,7 @@ This book is the complete rules of Momenta. It is written concisely and assumes 
 - Attributes and cores are written in capitals: **POW, AGI, REA, INS, PRE, LUCK** and **BODY, MIND, SOUL**, along with **SPD, SEN,** and **SIZE**.
 - Dice are written as `3d6`; bonuses and penalties to your dice pool as `+2d` and `-1d`; results as successes, with `0s / 1s / 2s / 3+` naming the bands a result can land in.
 - "See **Chapter Name**" points to another chapter. Nothing is stated twice: if a rule seems to be missing from where you are, the pointer tells you where it lives.
-- Blockquotes labeled **Design Note** explain why a rule is the way it is. They are for curious readers and for anyone modifying the game; you can skip them and lose nothing.
+- Boxes labeled **Design Note** explain why a rule is the way it is. They are for curious readers and for anyone modifying the game; you can skip them and lose nothing.
 - The **GM adjudicates** is a rule, not an evasion. Where the book says so, the decision belongs to the GM on purpose (see **Running the Game**).
 
 ## The catalogs
