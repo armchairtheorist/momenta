@@ -1,8 +1,8 @@
 # mdBook configuration for the Momenta Core Rules site.
 # Do not run `mdbook build` here directly — run `python3 site/build.py`, which
 # stages core-rules/ and catalog/ once per published version, generates
-# SUMMARY.md from core-rules/contents.md (chapter order has a single source),
-# and fills in {{version}} below.
+# SUMMARY.md from core-rules/contents.md and catalog/contents.md (page order
+# has a single source each), and fills in {{version}} below.
 
 [book]
 title = "Momenta Core Rules"
@@ -12,12 +12,18 @@ src = "."
 
 [output.html]
 no-section-label = true   # no chapter numbers in the sidebar
+sidebar-header-nav = false   # no in-page headings under the current page in the sidebar
 site-url = "/{{version}}/"
 additional-css = ["site/momenta.css"]
 git-repository-url = "https://github.com/armchairtheorist/momenta"
 edit-url-template = "https://github.com/armchairtheorist/momenta/edit/main/{path}"
 default-theme = "light"
 preferred-dark-theme = "coal"
+
+# Catalog sections are closed in the sidebar until you open one or visit a page in it.
+[output.html.fold]
+enable = true
+level = 0
 
 [output.html.search]
 enable = true

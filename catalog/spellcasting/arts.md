@@ -1,14 +1,4 @@
-# Momenta — Spellcasting Catalog
-
-**Version:** 0.31
-
-Momenta is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This catalog contains the Art and Resonance stat blocks. It is intended to be used with the **Momenta Core Rules**.
-
-All of the catalog examples are a *sample of the design space*, and not to be considered an exhaustive list.
-
-
-
-## Arts
+# Arts
 
 An Art stat block declares the *structure* of casting it — the cost, the default shape, what dimensions can be shaped, and the band ladder for effect resolution. It does NOT carry damage types, conditions, or defense classifications — those come from the Resonance.
 
@@ -51,7 +41,7 @@ Effect:
 
 
 
-### Rend
+## Rend
 
 ```
 [ART] Rend (Attack)
@@ -86,7 +76,7 @@ Default attack tags: "Melee 1" when delivered at Touch, otherwise "Range N" (N =
 
 
 
-### Afflict
+## Afflict
 
 ```
 [ART] Afflict (Attack)
@@ -116,7 +106,7 @@ Default attack tags: "Melee 1" when delivered at Touch, otherwise "Range N" (N =
 
 
 
-### Bolster
+## Bolster
 
 ```
 [ART] Bolster (Utility)
@@ -143,7 +133,7 @@ Bolster ends immediately if the caster is Defeated.
 
 
 
-### Mend
+## Mend
 
 ```
 [ART] Mend (Restoration)
@@ -173,148 +163,4 @@ Effect (Strain):
 - 2s: Target clears 3 Strain.
 - 3+: Target clears 5 Strain and gains the [Resonance-defined bonus effect]
 - OF: +2 additional Strain cleared / success.
-```
-
-
-
-## Resonances
-
-A Resonance stat block describes the *substance* of casting, the Resonance's fiction, then lists each supported Art with that combination's specific resolution, tags, conditions, and any reshape of the Art's default behavior.
-
-| Resonance | Mastery Slots | Description                                                  |
-| --------- | ------------- | ------------------------------------------------------------ |
-| Ignis     | 1             | **Fire and flame** - heat, hunger, transformation through consumption. Ignis takes; Ignis reveals. |
-| Lux       | 2             | **Light made manifest** - banishing darkness, revealing truth, scouring corruption. Certainty wielded against shadow. |
-| Mens      | 1             | **The realm of thought, will, and perception** - no armor guards the mind; only the mind itself does. |
-| Tempus    | 2             | **The flow of moments themselves** - hastening, slowing, revealing. The rarest Resonance; every act has its proper instant. |
-| Terra     | 1             | **The stubborn weight of the world** - pressing, crushing, grounding. Immovable, until something stronger moves it. |
-
-The standard Resonance template:
-
-```
-[RESONANCE] Resonance Name
-
-Description: [evocative line(s) on the Resonance's fiction]
-
-[Art Name]
-Describe the specific effects and interactions with the Art.
-
-[Art Name]
-Describe the specific effects and interactions with the Art.
-
-...
-```
-
-Arts not listed in a Resonance are *not castable* with that Resonance. The combination is refused by fiction.
-
-
-
-### Ignis
-
-```
-[RESONANCE] Ignis
-
-Description: Flames, heat, transformation through consumption. The most volatile of the elemental Resonances - quick to apply, quick to consume itself. Ignis takes; Ignis reveals.
-
-[Rend]
-Deals Vitality damage. Bonus damage +2. Additional attack tags: "Fire". Condition: Wracked (Fire).
-
-[Afflict]
-Additional attack tags: "Fire", "Indefensible", "Imprecise", "Seeking". Condition: Wracked (Fire). Opposable by POW action roll.
-
-[Bolster]
-Bolster Effect: +2 Fire damage on melee weapon attacks. Qualifying rolls: Melee weapon attacks.
-
-[Mend]
-Heals Vitality. Bonus Effect: The caster may further choose to spend 1 Resolve to heal one Wound on the target. The Resolve cost may be paid by the caster or the target (caster's choice). The target then gains the Wracked 3 (Fire) condition.
-```
-
-
-
-### Lux
-
-```
-[RESONANCE] Lux
-
-Description: The light made manifest - banishing darkness, revealing truth, scouring corruption. Lux insists where Ignis transforms and Tempus distorts. To channel Lux is to wield certainty against shadow.
-
-[Rend]
-Deals Vitality damage. Bonus damage +2. Additional attack tags: "Radiant", "Indefensible", "Imprecise". Condition: Shrouded. Opposable by PRE action roll.
-
-[Afflict]
-Additional attack tags: "Radiant", "Indefensible", "Imprecise". Condition: Shrouded. Opposable by PRE action roll.
-
-[Bolster]
-Bolster Effect: All weapon attacks made by the target gain the "Radiant" tag. The target is immune to becoming Frightened (any existing Frightened condition on the target is cleared immediately when the Bolster takes effect). Qualifying rolls: None.
-
-[Mend]
-Can heal either Vitality or Strain (caster choice).
-- Vitality Bonus Effect: All stackable conditions on the target that are auto-clear or roll-to-clear are immediately cleared, regardless of stack count.
-- Strain Bonus Effect: All non-stackable conditions on the target that are auto-clear or roll-to-clear are immediately cleared.
-```
-
-
-
-### Mens
-
-```
-[RESONANCE] Mens
-
-Description: The realm of thought, will, and perception. Mens reaches past flesh and bone to act directly on consciousness. No armor guards the mind; only the mind itself does.
-
-[Rend]
-Deals Strain damage. Additional attack tags: "Mental", "Indefensible", "Imprecise", "Seeking". Condition: Frightened. Opposable by INS action roll.
-
-[Afflict]
-Additional attack tags: "Mental", "Indefensible", "Imprecise", "Seeking". Condition: Frightened. Opposable by INS action roll.
-
-[Bolster]
-Bolster Effect: +2d on REA and INS rolls made to oppose another roll. Qualifying rolls: All other REA and INS rolls.
-
-[Mend]
-Heals Strain. Bonus Effect: The target is cleansed of the Frightened condition. The caster may further choose to spend 1 Resolve to heal one Burden on the target. The Resolve cost may be paid by the caster or the target (caster's choice).
-```
-
-
-
-### Tempus
-
-```
-[RESONANCE] Tempus
-
-Description: The rarest of Resonances - the flow of moments themselves. Tempus does not destroy; it accelerates, retards, or reveals. Those who touch Tempus learn that every act has its proper instant.
-
-[Rend]
-Deals Vitality damage. Additional attack tags: "Cosmic", "Indefensible", "Imprecise", "Seeking", "Penetrating". Condition: Slowed. Opposable by a luck roll. Damage manifests as accelerated decay - flesh ages, edges dull, materials brittle.
-
-[Afflict]
-Additional attack tags: "Cosmic", "Indefensible", "Imprecise", "Seeking", "Penetrating". Condition: Slowed. Opposable by a luck roll.
-
-[Bolster]
-Bolster Effect: If the target starts a turn with less than 3 Vigor after refresh, their Vigor is set to 3. Qualifying rolls: Any roll made as part of a reaction.
-
-[Mend]
-Not Supported.
-```
-
-
-
-### Terra
-
-```
-[RESONANCE] Terra
-
-Description: The stubborn weight of the world made into a weapon or a shield. Terra presses, crushes, grounds; it is the slowest of the elements and the most enduring. Where Ignis burns and Tempus decays, Terra simply is immovable until something stronger moves it. Magically channeled, Terra becomes the spell of force applied to the body: hammering blows, pinning weight, stone-skin defenses.
-
-[Rend]
-Deals Vitality damage. Bonus damage +1. Additional attack tags: "Earth", "Crushing". Condition: Impaired.
-
-[Afflict]
-Additional attack tags: "Earth", "Imprecise", "Seeking". Condition: Impaired.
-
-[Bolster]
-Bolster Effect: Target gains +2 Max Guard. Qualifying rolls: All POW rolls.
-
-[Mend]
-Heals Vitality. Bonus Effect: Target gains +2 Guard.
 ```

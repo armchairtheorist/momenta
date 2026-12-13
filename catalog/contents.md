@@ -1,0 +1,59 @@
+# Momenta Catalog — Contents
+
+Page order and sidebar grouping for the catalog. A linked line is a page;
+an unlinked line is a group label. To add a page, add the file and one line here.
+
+- [Archetypes](archetypes/index.md)
+  - Ancestry
+    - [Human](archetypes/human.md)
+    - [Half-Elf](archetypes/half-elf.md)
+    - [Elf](archetypes/elf.md)
+    - [Dwarf](archetypes/dwarf.md)
+  - Basic Path
+    - [Barbarian](archetypes/barbarian.md)
+    - [Warrior](archetypes/warrior.md)
+    - [Scholar](archetypes/scholar.md)
+    - [Channeler](archetypes/channeler.md)
+  - Specialist Path
+- [Masteries](masteries/index.md)
+  - [General](masteries/general.md)
+  - [Martial](masteries/martial.md)
+  - [Magic](masteries/magic.md)
+  - [Mastery Sets](masteries/mastery-sets.md)
+- [Equipment](equipment/index.md)
+  - [Weapons](equipment/weapons.md)
+  - [Armor](equipment/armor.md)
+  - [Spell Focus](equipment/spell-focus.md)
+  - [Wondrous Items](equipment/wondrous-items.md)
+  - [Consumables](equipment/consumables.md)
+- [Spellcasting](spellcasting/index.md)
+  - [Arts](spellcasting/arts.md)
+  - [Resonances](spellcasting/resonances/index.md)
+    - [Ignis](spellcasting/resonances/ignis.md)
+    - [Lux](spellcasting/resonances/lux.md)
+    - [Mens](spellcasting/resonances/mens.md)
+    - [Tempus](spellcasting/resonances/tempus.md)
+    - [Terra](spellcasting/resonances/terra.md)
+- [Limit Breaks](limit-breaks.md)
+- [Bestiary](bestiary/index.md)
+  - Regular
+    - [Goblin Skirmisher](bestiary/goblin-skirmisher.md)
+    - [Bandit Thug](bestiary/bandit-thug.md)
+    - [Cultist](bestiary/cultist.md)
+    - [Ironshell Sentinel](bestiary/ironshell-sentinel.md)
+    - [Crag Troll](bestiary/crag-troll.md)
+    - [Razorwing](bestiary/razorwing.md)
+    - [Alley Blade](bestiary/alley-blade.md)
+  - Elite
+    - [Bandit Captain](bestiary/bandit-captain.md)
+    - [Cult Mindbinder](bestiary/cult-mindbinder.md)
+  - Champion
+    - [Cult Hierophant](bestiary/cult-hierophant.md)
+  - Nemesis
+    - [Sorrowmaw, the Grief-Drake](bestiary/sorrowmaw.md)
+- [Pregenerated Characters](characters/index.md)
+  - Novice Tier (Rank 3)
+    - [Mira](characters/mira.md)
+    - [Kira](characters/kira.md)
+    - [Maya](characters/maya.md)
+    - [Vera](characters/vera.md)

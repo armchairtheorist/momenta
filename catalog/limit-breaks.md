@@ -1,7 +1,5 @@
 # Momenta — Limit Breaks Catalog
 
-**Version:** 0.31
-
 Momenta is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This catalog contains the Limit Breaks stat blocks. It is intended to be used with the **Momenta Core Rules**.
 
 All of the catalog examples are a *sample of the design space*, and not to be considered an exhaustive list.
@@ -71,12 +69,7 @@ Effect: For every ally within SEN squares: Each ally may take a free Move or Shi
 
 ## Archetype Limit Breaks
 
-```
-[LIMIT BREAK] Inazuma Crash
-Prerequisite: Warrior Realized
-
-Effect: Double your SPD for this turn. Choose one equipped melee weapon. As you move, make one Basic Attack with that weapon against each enemy that comes within the weapon's reach at any point during your movement this turn (each enemy can only be struck once this way). On 3 or more successes, the enemy disregards the attack's normal effects and instead takes a Wound (if the enemy has no Wound slots, they become Defeated).
-```
+Archetype Limit Breaks are listed on each archetype's page in the Archetypes Catalog.
 
 
 

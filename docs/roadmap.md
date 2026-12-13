@@ -21,7 +21,7 @@
 - ☐ **Ancestry:** one more classic-species option — halfling, gnome, or orc (orc may open Half-Orc, as Half-Elf did)
 - ☐ **Basic path — martials:** Rogue (AGI-based); Martial Artist (POW- or AGI-based)
 - ☐ **Basic path — SOUL-centric:** Bard (PRE-based support caster; also fills the missing PRE-caster slot referenced by Elf R3 Innate Spellcasting); one more — Sorcerer, Occultist, or a LUCK-based Merchant
-- ☐ **Specialist path:** at least Ninja, Magus, + one more; section is currently an empty header (quickstart names Magic Knight and Ninja as examples)
+- ☐ **Specialist path:** at least Ninja, Magus, + one more; currently an empty "Specialist Path" group in `catalog/contents.md` (quickstart names Magic Knight and Ninja as examples)
 - ☐ Realized (Rank 3) abilities for every archetype above
 
 ## B · Masteries
@@ -82,6 +82,7 @@
 - ☑ Publishing tooling: mdBook site, built by GitHub Actions to GitHub Pages on every push to main (D-47)
 - ☑ Custom domain `momenta-rpg.com` attached to GitHub Pages
 - ☑ Versioned site URLs (`/dev/`, `/X.Y/`), unnumbered chapter files, common footer (D-48)
+- ☑ Catalogs split into sub-pages with a collapsible sidebar; `catalog/contents.md` sets page order (D-49)
 - ☐ Footer content: license line and community links in `site/footer.html`
 - ☐ Linear PDF as a build artifact (mdbook-pdf); until then, print `book/print.html`
 - ☐ Character sheet — with resource refresh timings printed on the resource boxes (the accepted home for the M-37 idea)
