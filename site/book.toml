@@ -5,8 +5,8 @@
 # has a single source each), and fills in {{version}} below.
 
 [book]
-title = "Momenta Core Rules"
-authors = ["Momenta Design"]
+title = "Momenta"
+authors = ["Jonathan Wong"]
 language = "en"
 src = "."
 
