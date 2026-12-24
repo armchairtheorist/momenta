@@ -1,24 +1,24 @@
 # Attributes
 
-Every character has six **attributes**, each representing a different raw ability of the character. Attribute values are whole numbers and cannot be lower than 0.
+Every character has six **attributes**, each representing a different raw ability of the character. Attribute values are whole numbers that usually range between 0-6, with values of 7+ possible for high-powered or legendary characters. Attribute values cannot be lower than 0.
 
 | Attribute      | Description                           | What it affects                                              |
 | -------------- | ------------------------------------- | ------------------------------------------------------------ |
-| POW (Power)    | Raw physical force                    | Melee attacks, lifting weights                               |
-| AGI (Agility)  | Speed and precision of movement       | Balance, reflexes, aim, manual dexterity                     |
-| REA (Reason)   | Mental horsepower                     | Logical thinking, data analysis, learning ability, solving puzzles |
-| INS (Insight)  | Awareness and intuition               | Noticing things, sensing things, reading the room, reading people |
-| PRE (Presence) | Force of personality asserted outward | Commanding, deceiving, intimidating, or persuading others, shaking off fear |
+| POW (Power)    | Raw physical force                    | Attacks with heavy and forceful weapons, feats of strength   |
+| AGI (Agility)  | Speed and precision of movement       | Attacks with light and ranged weapons, Dodge, balance, reflexes, manual dexterity |
+| REA (Reason)   | Mental horsepower                     | Spellcasting (Scholars), logic, study, solving puzzles       |
+| INS (Insight)  | Awareness and intuition               | Spellcasting (Channelers), noticing and sensing things, reading people |
+| PRE (Presence) | Force of personality asserted outward | Commanding, deceiving, intimidating or persuading others, shaking off fear |
 | LUCK           | Fortune's lean                        | Testing your luck                                            |
 
-Besides the six main attributes, every character also has three **core attributes**, representing the foundational core of every character. The values of each core attribute is derived from their corresponding attributes:
+Besides the six attributes, every character also has three **aspects**, the foundations that everything else about them is built on. The value of each aspect is the sum of its two corresponding attributes.
 
-| Core Attribute | Derived from | What it affects                                         |
-| -------------- | ------------ | ------------------------------------------------------- |
-| BODY           | POW + AGI    | Vitality, Vigor refresh, Body mastery slots             |
-| MIND           | REA + INS    | Strain, Surges, wondrous item slots, Mind mastery slots |
-| SOUL           | PRE + LUCK   | Strain, Momentum, Resolve, Bonds, Soul mastery slots    |
+| Aspect | Derived from | What it affects                                         |
+| ------ | ------------ | ------------------------------------------------------- |
+| BODY   | POW + AGI    | Vitality, Vigor refresh, Body mastery slots             |
+| MIND   | REA + INS    | Strain, Surges, wondrous item slots, Mind mastery slots |
+| SOUL   | PRE + LUCK   | Strain, Momentum, Resolve, Bonds, Soul mastery slots    |
 
 > [!TIP]
 >
-> If a character has a POW value of 3 and an AGI value of 4, then they will have a BODY value of 7 (3+4).
+> If a character has a POW value of 2 and an AGI value of 1, then they will have a BODY value of 3.
