@@ -45,3 +45,14 @@
   text-align: center;
 }
 .site-footer p { margin: 0.3em 0; }
+
+/* Reading rhythm: looser lines and a little air between list items.
+   mdBook's default line-height is 1.45; raise or lower the first number to taste. */
+.content p,
+.content ol,
+.content ul { line-height: 1.7; }
+.content li { margin: 0.35em 0; }
+.content li > ul,
+.content li > ol { margin-top: 0.35em; }
+.content table td,
+.content table th { line-height: 1.5; }
