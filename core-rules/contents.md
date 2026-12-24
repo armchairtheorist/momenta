@@ -1,14 +1,13 @@
 - [Introduction](introduction.md)
-- [The Loop of Play](the-loop-of-play.md)
-- [How to Use This Book](how-to-use-this-book.md)
 
-## Moment 1 · The Basics
+## Basic Concepts
+- [Attributes and Cores](attributes-and-cores.md)
 - [Rolling Dice](rolling-dice.md)
 - [Patterns](patterns.md)
+
+## Characters
 - [Characters at a Glance](characters-at-a-glance.md)
 - [Momentum](momentum.md)
-
-## Moment 2 · Characters
 - [Archetypes](archetypes.md)
 - [Masteries](masteries.md)
 - [Threads and Knowledge](threads-and-knowledge.md)
@@ -17,13 +16,13 @@
 - [Creating a Character](creating-a-character.md)
 - [Advancement](advancement.md)
 
-## Moment 3 · Narrative Play
+## Narrative Play
 - [Narrative Actions](narrative-actions.md)
 - [Clocks](clocks.md)
 - [Interludes](interludes.md)
 - [Downtime](downtime.md)
 
-## Moment 4 · Combat
+## Combat
 - [The Shape of a Fight](the-shape-of-a-fight.md)
 - [Maneuvers and Reactions](maneuvers-and-reactions.md)
 - [Attacking](attacking.md)
@@ -34,7 +33,7 @@
 - [Bonds in Combat](bonds-in-combat.md)
 - [Limit Breaks](limit-breaks.md)
 
-## Moment 5 · Missions and Campaigns
+## Missions and Campaigns
 - [Running the Game](running-the-game.md)
 - [The Mission Loop](the-mission-loop.md)
 - [Merits and Tiers of Play](merits-and-tiers-of-play.md)
@@ -43,3 +42,10 @@
 ## Appendices
 - [Appendix A · Tags](tags.md)
 - [Appendix B · Glossary](glossary.md)
+
+
+
+## XXX Holding Pen
+
+- [The Loop of Play](the-loop-of-play.md)
+- [How to Use This Book](how-to-use-this-book.md)
