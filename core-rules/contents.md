@@ -1,7 +1,7 @@
 - [Introduction](introduction.md)
 
 ## Basic Concepts
-- [Attributes and Cores](attributes-and-cores.md)
+- [Attributes](attributes.md)
 - [Rolling Dice](rolling-dice.md)
 - [Patterns](patterns.md)
 
