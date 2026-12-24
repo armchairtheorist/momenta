@@ -1,8 +1,4 @@
-# Momenta Core Rules — Contents
-
-
-## Prologue · Welcome
-- [What Is Momenta?](what-is-momenta.md)
+- [Introduction](introduction.md)
 - [The Loop of Play](the-loop-of-play.md)
 - [How to Use This Book](how-to-use-this-book.md)
 
