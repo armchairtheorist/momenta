@@ -60,3 +60,10 @@
 /* Tables sit at the left edge of the text column instead of centred */
 .content table { margin: 0; }
 .content table th { text-align: left; }
+
+/* Space between blocks: tables, code blocks and boxes get the same gap above and below */
+.content .table-wrapper,
+.content pre,
+.content blockquote { margin: 1.5em 0; }
+.content blockquote > :first-child { margin-top: 0; }
+.content blockquote > :last-child { margin-bottom: 0; }
