@@ -8,26 +8,34 @@ Besides counting successes when rolling, **dice patterns** that emerge from the 
 
 Some special abilities may also define their own special dice patterns.
 
-Each d6 in the dice pool may only be **allocated** to a single pattern. This includes all dice in the dice pool, including spark dice. 
+## Triggering Flourishes
+
+To trigger a flourish, individual die values from the rolled dice pool are **assigned to a dice pattern**. All dice in the dice pool are eligible to be assigned, including spark dice. However, each die in the pool can only be assigned to a single pattern, which triggers a single flourish.
 
 > [!TIP]
 >
-> A 5d6 roll shows the following values: `2`, `3`, `5`, `5`, `5`
+> Mira rolls an attack, and she has the following flourishes available at her disposal:
 >
-> - You can pick out one double (`5`, `5`)
-> - Or a triple (`5`, `5`, `5`)
-> - But you cannot pick out both the double and the triple, as that will require allocating two of the `5` to more than one pattern.
+> - Critical Hit, which triggers on a triple.
+> - Venom Strike, which also triggers on a triple.
+> - Distracting Strike, which triggers on a double.
+>
+> If she rolls 5d6 with the following values: `2`, `3`, `5`, `5`, `5`
+>
+> - She can trigger Distracting Strike using the double (`5`, `5`).
+> - Or she can trigger either Critical Hit or Venom Strike using the triple (`5`, `5`, `5`). However, she cannot trigger both, since every assigned pattern can only trigger a single flourish.
+> - Similarly, if she chooses to trigger Distracting Strike, she will not be able to trigger either of the other two flourishes. Essentially, she is chosing to use the double and forgo the triple.
 >
 
-Flourishes can be applied multiple times to a single action roll, as long as there are enough allocated dice patterns.
+The same flourish can be applied multiple times to a single action roll, as long as there are enough assigned patterns.
 
 > [!TIP]
 >
-> A 5d6 roll of `1`, `1`, `4`, `5`, `5` will result in two doubles, and a flourish mapped to a double pattern can be applied twice, if allowed.
+> A 5d6 roll of `1`, `1`, `4`, `5`, `5` results in two doubles, and a flourish triggered by a double pattern can be applied twice, unless the flourish says otherwise.
 
-Allocation of rolled dice values to patterns is always optional.
+Triggering of flourishes is always optional.
 
-Dice patterns and flourishes do not apply to dice pools with 0 dice.
+Flourishes do not apply to dice pools with 0 dice.
 
 > [!NOTE]
 >
@@ -46,13 +54,13 @@ Dice patterns and flourishes do not apply to dice pools with 0 dice.
 > | 8d6  | 100%   | 88%    | 35%  |
 >
 
-## Success Requirement
+## Trigger Requirement
 
-By default, a flourish can only be applied if the action roll itself has at least **1 effective success**.
+By default, a flourish can only be triggered if the action roll itself results in **1+ success**. This is in addition to meeting the dice pattern requirement for triggering the flourish.
 
-Some flourishes may specify a higher number of effective successes required for the flourish to apply.
+Some flourishes may specify a higher number of successes that is required for the flourish to trigger.
 
-If the success requirement is not met, the flourish will not apply.
+If the action roll doesn't meet the number of successes required, the flourish will not trigger.
 
 ## Basic Flourishes
 
@@ -61,17 +69,23 @@ All characters have the following basic flourishes available by default.
 ```
 [FLOURISH] Critical Hit
 Scope: Attack rolls
-Pattern: Triple
-Requirement: 1 effective success
+Trigger: Triple or Quad
 
-Gain 1 additional success.
+Triple - Gain 1 additional success. Quad - Gain 2 additional successes.
+```
+
+```
+[FLOURISH] Turning Point
+Scope: Action rolls during combat scenes
+Trigger: Triple, 3+ successes
+
+Gain 1 Momentum.
 ```
 
 ```
 [FLOURISH] Great Success
 Scope: Action rolls during narrative scenes
-Pattern: Double
-Requirement: 1 effective success
+Trigger: Double, 2+ successes
 
 If the result of the action roll is "Success", then it is upgraded into "Success with a Bonus". If the result of the roll is "Success at a Cost", then it is upgraded into "Success".
 ```
@@ -79,19 +93,9 @@ If the result of the action roll is "Success", then it is upgraded into "Success
 ```
 [FLOURISH] Effortless
 Scope: Action rolls during narrative scenes
-Pattern: Triple
-Requirement: 2 effective success
+Trigger: Triple, 2+ successes
 
 If the result of the action roll is "Success" or better, recover 1 Resolve.
-```
-
-```
-[FLOURISH] Momentous
-Scope: Action rolls
-Pattern: Triple
-Requirement: 3 effective successes
-
-Gain 1 Momentum.
 ```
 
 Other flourishes may be acquired through archetypes, masteries, and other special abilities.
