@@ -51,7 +51,7 @@ To resolve an opposition roll:
 - Roll the action roll next, and count the number of successes.
 - Subtract the opposition roll's successes from the action roll's successes (minimum 0 successes).
 
-A strong opposition roll can effectively negate an action roll by zeroing out all of its successe
+A strong opposition roll can effectively negate an action roll by zeroing out all of its successes.
 
 ## Attack Rolls
 

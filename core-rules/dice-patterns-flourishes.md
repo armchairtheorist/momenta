@@ -24,7 +24,7 @@ To trigger a flourish, individual die values from the rolled dice pool are **ass
 >
 > - She can trigger Distracting Strike using the double (`5`, `5`).
 > - Or she can trigger either Critical Hit or Venom Strike using the triple (`5`, `5`, `5`). However, she cannot trigger both, since every assigned pattern can only trigger a single flourish.
-> - Similarly, if she chooses to trigger Distracting Strike, she will not be able to trigger either of the other two flourishes. Essentially, she is chosing to use the double and forgo the triple.
+> - Similarly, if she chooses to trigger Distracting Strike, she will not be able to trigger either of the other two flourishes. Essentially, she is choosing to use the double and forgo the triple.
 >
 
 The same flourish can be applied multiple times to a single action roll, as long as there are enough assigned patterns.
@@ -39,7 +39,7 @@ Flourishes do not apply to dice pools with 0 dice.
 
 > [!NOTE]
 >
-> Here are the reference probabilities for different dice patterns to trigger based on dice pool sizes, factoring in spark dice:
+> Here are the reference probabilities for different dice patterns to appear based on dice pool sizes, factoring in spark dice:
 >
 > | Pool | Double | Triple | Quad |
 > | ---- | ------ | ------ | ---- |
@@ -60,8 +60,6 @@ By default, a flourish can only be triggered if the action roll itself results i
 
 Some flourishes may specify a higher number of successes that is required for the flourish to trigger.
 
-If the action roll doesn't meet the number of successes required, the flourish will not trigger.
-
 ## Basic Flourishes
 
 All characters have the following basic flourishes available by default.
@@ -71,12 +69,13 @@ All characters have the following basic flourishes available by default.
 Scope: Attack rolls
 Trigger: Triple or Quad
 
-Triple - Gain 1 additional success. Quad - Gain 2 additional successes.
+Triple - Gain 1 additional success.
+Quad - Gain 2 additional successes.
 ```
 
 ```
 [FLOURISH] Turning Point
-Scope: Action rolls during combat scenes
+Scope: Action rolls during combat scenes (applies to all action rolls, including defense rolls)
 Trigger: Triple, 3+ successes
 
 Gain 1 Momentum.
@@ -85,7 +84,7 @@ Gain 1 Momentum.
 ```
 [FLOURISH] Great Success
 Scope: Action rolls during narrative scenes
-Trigger: Double, 2+ successes
+Trigger: Triple, 2+ successes
 
 If the result of the action roll is "Success", then it is upgraded into "Success with a Bonus". If the result of the roll is "Success at a Cost", then it is upgraded into "Success".
 ```
