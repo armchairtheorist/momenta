@@ -70,3 +70,7 @@
 
 /* Bigger font size */
 .content main { font-size: 1.08em; }
+
+/* Sidebar: pages sit indented under their group title (Basic Concepts, Characters, ...),
+   by the same amount as the catalog's sub-pages. Pages above the first group stay flush. */
+.chapter > li.part-title ~ li.chapter-item { padding-inline-start: 20px; }
