@@ -74,3 +74,6 @@
 /* Sidebar: pages sit indented under their group title (Basic Concepts, Characters, ...),
    by the same amount as the catalog's sub-pages. Pages above the first group stay flush. */
 .chapter > li.part-title ~ li.chapter-item { padding-inline-start: 20px; }
+
+/* Entry blocks: long lines wrap inside the box instead of scrolling sideways */
+.content pre > code { white-space: pre-wrap; overflow-wrap: break-word; }
