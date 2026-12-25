@@ -67,3 +67,6 @@
 .content blockquote { margin: 1.5em 0; }
 .content blockquote > :first-child { margin-top: 0; }
 .content blockquote > :last-child { margin-bottom: 0; }
+
+/* Bigger font size */
+.content main { font-size: 1.08em; }
