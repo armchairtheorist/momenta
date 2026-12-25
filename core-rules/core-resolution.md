@@ -2,11 +2,11 @@
 
 The core resolution mechanic in *Momenta* is the **action roll**, which involves building a d6 dice pool based on a chosen **attribute**, and modifying the dice pool with **modifiers** that add or remove dice from the pool.
 
-Roll the pool of d6s, and each die that shows a **5 or 6 is a success**. The number of successes determines the result of the action roll, with higher number of successes generally equating to a better result.
+Roll the pool of d6s, and each die that shows a **5 or 6 is a success**. The number of successes determines the result of the action roll, with a higher number of successes generally equating to a better result.
 
 > [!IMPORTANT]
 >
-> *Momenta* only requires **d6 dice** to play. But it's recommended to have a lot of d6 dice, since the core resolution mechanic is based on building and rolling d6 dice pools.
+> *Momenta* only requires **d6 dice** to play. But it's recommended to have a lot of d6s, since the core resolution mechanic is based on building and rolling d6 dice pools. Ten d6s per player should be a comfortable amount.
 
 > [!IMPORTANT]
 >
@@ -29,9 +29,9 @@ If a dice pool results in rolling 0 dice or fewer:
 
 ## Spark Dice
 
-For every **6 that is rolled**, it counts as a success, and you can roll **one additional d6** as a **spark die**, which adds to the dice pool. If the spark die also shows a 6, then you can continue rolling additional spark dice.
+Every 6 you roll counts as a success, and it also "sparks" - **roll one additional d6**, called a **spark die**, and add it to the dice pool. A spark die that shows a 6 will spark again, so a lucky roll can keep going.
 
-Spark dice do not trigger when you are rolling a dice pool with 0 dice.
+Spark dice apply to every action roll, but do not trigger if your action roll has a dice pool with 0 dice.
 
 > [!TIP]
 >
@@ -41,24 +41,6 @@ Spark dice do not trigger when you are rolling a dice pool with 0 dice.
 >
 > In total, we now have 3 successes (2 from the original roll, and 1 more from the spark dice), and our dice pool has effectively increased from 3d6 to 5d6.
 
-> [!NOTE]
->
-> Typical dice pool sizes: 2–4 for starting characters, 4–6 for veterans, and 7+ for legends.
->
-> Here are the reference probabilities for different dice pool sizes, factoring in spark dice:
->
-> | Pool | 0 success | 1 success | 2 success | 3+ success |
-> | ---- | --------- | --------- | --------- | ---------- |
-> | 0d6  | 89%       | 11%       | -         | -          |
-> | 1d6  | 67%       | 28%       | 5%        | 1%         |
-> | 2d6  | 44%       | 37%       | 14%       | 5%         |
-> | 3d6  | 30%       | 37%       | 22%       | 12%        |
-> | 4d6  | 20%       | 33%       | 26%       | 21%        |
-> | 5d6  | 13%       | 27%       | 27%       | 32%        |
-> | 6d6  | 9%        | 22%       | 27%       | 43%        |
-> | 7d6  | 6%        | 17%       | 24%       | 53%        |
-> | 8d6  | 4%        | 13%       | 21%       | 62%        |
-
 ## Opposition Rolls
 
 Sometimes, another character will have the opportunity to oppose your action roll with their own action roll. Their action roll is called an **opposition roll**.
@@ -67,11 +49,11 @@ To resolve an opposition roll:
 
 - Roll the opposition roll first, and count the number of successes.
 - Roll the action roll next, and count the number of successes.
-- Subtract the opposition roll's successes from the action roll's successes; the result (minimum 0 successes) is considered the action roll's effective number of successes.
+- Subtract the opposition roll's successes from the action roll's successes; the result (minimum 0 successes) is considered the action roll's **effective successes**.
 
 ## Attack Rolls
 
-**Attack rolls (a.k.a. attacks)** are action rolls made to inflict harm or other undesirable effect on a target.
+**Attack rolls (a.k.a. attacks)** are action rolls made to inflict harm or other undesirable effects on a target.
 
 Usually, the target of the attack can oppose the roll with a defensive measure, which is called a **defense roll**.
 
@@ -82,4 +64,21 @@ Usually, the target of the attack can oppose the roll with a defensive measure, 
 - Luck rolls **do not apply any modifiers**.
 - Special abilities that change the number of sucessess of action rolls (e.g. Momentous Feats) **do not apply to luck rolls**.
 - Luck rolls **cannot be opposed**. However, in some cases a luck roll may itself serve as an opposition roll to another action roll.
-- Luck rolls can trigger spark dice.
+
+> [!NOTE]
+>
+> Typical dice pool sizes: 2–4 for starting characters, 4–6 for veterans, and 7+ for legends.
+>
+> Here are the reference probabilities for different dice pool sizes, factoring in spark dice:
+>
+> | Pool | 0 successes | 1 success | 2 successes | 3+ successes |
+> | ---- | ----------- | --------- | ----------- | ------------ |
+> | 0d6  | 89%         | 11%       | -           | -            |
+> | 1d6  | 67%         | 28%       | 5%          | 1%           |
+> | 2d6  | 44%         | 37%       | 14%         | 5%           |
+> | 3d6  | 30%         | 37%       | 22%         | 12%          |
+> | 4d6  | 20%         | 33%       | 26%         | 21%          |
+> | 5d6  | 13%         | 27%       | 27%         | 32%          |
+> | 6d6  | 9%          | 22%       | 27%         | 43%          |
+> | 7d6  | 6%          | 17%       | 24%         | 53%          |
+> | 8d6  | 4%          | 13%       | 21%         | 62%          |
