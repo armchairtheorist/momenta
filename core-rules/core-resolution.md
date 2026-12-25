@@ -33,6 +33,8 @@ If a dice pool results in rolling 0 dice or fewer:
 
 For every **6 that is rolled**, it counts as a success, and you can roll **one additional d6** as a bonus, which adds to the dice pool. If this bonus die also shows a 6, then you can continue rolling bonus dice.
 
+Bonus dice do not trigger when you are rolling a dice pool with 0 dice.
+
 > [!TIP]
 >
 > A dice pool of 3d6 yields `2`, `5`, and `6`.
