@@ -2,7 +2,7 @@
 
 ## Basic Concepts
 - [Attributes](attributes.md)
-- [Rolling Dice](rolling-dice.md)
+- [Core Resolution](core-resolution.md)
 - [Patterns](patterns.md)
 
 ## Characters
