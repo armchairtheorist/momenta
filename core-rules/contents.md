@@ -5,7 +5,7 @@
 - [Core Resolution](core-resolution.md)
 - [Dice Patterns and Flourishes](dice-patterns-flourishes.md)
 
-## Characters
+## Character Creation
 - [Characters at a Glance](characters-at-a-glance.md)
 - [Momentum](momentum.md)
 - [Archetypes](archetypes.md)

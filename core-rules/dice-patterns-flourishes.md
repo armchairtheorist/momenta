@@ -77,8 +77,8 @@ Quad - Gain 2 additional successes.
 
 ```
 [FLOURISH] Turning Point
-Scope: Action rolls during combat scenes (applies to all action rolls, including defense rolls)
-Trigger: Triple, 3+ successes
+Scope: Action rolls
+Trigger: Double, 4+ successes
 
 Gain 1 Momentum.
 ```
