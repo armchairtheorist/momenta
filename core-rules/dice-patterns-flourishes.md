@@ -82,7 +82,7 @@ Scope: Action rolls during narrative scenes
 Pattern: Triple
 Requirement: 2 effective success
 
-If the result of the action roll is "Success", recover 1 Resolve.
+If the result of the action roll is "Success" or better, recover 1 Resolve.
 ```
 
 ```
