@@ -64,17 +64,19 @@ Usually, the target of the attack can oppose the roll with a defensive measure, 
 **Luck rolls (a.k.a. testing your luck)** are action rolls that use the LUCK attribute. Luck rolls are treated differently from other action rolls:
 
 - Luck rolls **do not apply any modifiers**.
-- Special abilities that change the number of sucessess of action rolls (e.g. Momentous Feats) **do not apply to luck rolls**.
+- Special abilities that change the number of successes of action rolls (e.g. Momentous Feats) **do not apply to luck rolls**.
 - Luck rolls **cannot be opposed**. However, in some cases a luck roll may itself serve as an opposition roll to another action roll.
 
+## Dice Pool Sizes
+
+Typical dice pool sizes are 2–4 for starting characters, 4–6 for veterans, and 7+ for legends.
+
 > [!NOTE]
->
-> Typical dice pool sizes: 2–4 for starting characters, 4–6 for veterans, and 7+ for legends.
 >
 > Here are the reference probabilities for different dice pool sizes, factoring in spark dice:
 >
 > | Pool | 0 successes | 1 success | 2 successes | 3+ successes |
-> | ---- | ----------- | --------- | ----------- | ------------ |
+>| ---- | ----------- | --------- | ----------- | ------------ |
 > | 0d6  | 89%         | 11%       | -           | -            |
 > | 1d6  | 67%         | 28%       | 5%          | 1%           |
 > | 2d6  | 44%         | 37%       | 14%         | 5%           |

@@ -33,7 +33,7 @@ The same flourish can be applied multiple times to a single action roll, as long
 >
 > A 5d6 roll of `1`, `1`, `4`, `5`, `5` results in two doubles, and a flourish triggered by a double pattern can be applied twice, unless the flourish says otherwise.
 
-Triggering of flourishes is always optional.
+Triggering of flourishes is always optional. If multiple flourishes are triggered and the ordering matters, then the character can **choose the order** that the flourishes take effect.
 
 Flourishes do not apply to dice pools with 0 dice.
 
@@ -59,6 +59,8 @@ Flourishes do not apply to dice pools with 0 dice.
 By default, a flourish can only be triggered if the action roll itself results in **1+ success**. This is in addition to meeting the dice pattern requirement for triggering the flourish.
 
 Some flourishes may specify a higher number of successes that is required for the flourish to trigger.
+
+Trigger requirements are checked **after resolving opposition rolls**.
 
 ## Basic Flourishes
 
