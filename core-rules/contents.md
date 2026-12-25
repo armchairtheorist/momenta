@@ -3,7 +3,7 @@
 ## Basic Concepts
 - [Attributes](attributes.md)
 - [Core Resolution](core-resolution.md)
-- [Dice Patterns and Flourishes](dice-patternsflourishes.md)
+- [Dice Patterns and Flourishes](dice-patterns-flourishes.md)
 
 ## Characters
 - [Characters at a Glance](characters-at-a-glance.md)
