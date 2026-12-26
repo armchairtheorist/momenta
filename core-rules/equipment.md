@@ -1,101 +1,108 @@
 # Equipment
 
+Characters can carry three kinds of equipment:
+
+- **Gear** - Weapons, armor, and spell foci, limited by **gear slots**.
+- **Wondrous items** - Magical items with special benefits, limited by **wondrous item slots**.
+- **Consumables** - Single-use items, tracked as **consumable points** rather than as individual items.
+
+> [!IMPORTANT]
+>
+> Standard adventuring gear is not tracked. It is assumed that every character has reasonable access to any piece of mundane adventuring gear, and thus it doesn't have to be accounted for on their character sheet. Similarly, players who receive McGuffins, maps, or other plot-specific items are assumed to just be carrying them without needing to be accounted for on their character sheet.
+
 ## Gear
 
-Your **gear slots** (see **Characters at a Glance**) can be used to equip **weapons**, **armor**, or **spell foci** (for spellcasting archetypes that grant access to it). Characters can freely choose the combination of gear they want to equip, but they can only equip **one armor** at a time.
+Every character starts out with **3 gear slots**, which can be used to equip **weapons**, **armor**, or **spell foci**.
 
-The kind of weapons, armor, or spell foci that a character can equip will be dependent on the archetypes that they have. By default, characters only have access to **Light weapons**, and **Standard armor**.
+Characters can freely choose the combination of gear they want to equip, but they can only equip **one armor** at a time.
 
-## Weapons
+By default, characters only have access to **Light weapons** and **Standard armor**. Martial archetypes may grant access to other kinds of weapons and armor, and spellcasting archetypes will grant access to spell foci.
 
-Weapons are gear that are used for attacking in combat. All weapons follow the following general template:
+### Weapons
 
-```
-[WEAPON] Weapon Name (Tags)
-Weight Class: Light / Medium / Heavy / Superheavy
-Attribute: POW, AGI, POW/AGI, or others
-
-Effect:
-- 0s: damage effect
-- 1s: damage effect
-- 2s: damage effect
-- 3+: damage effect
-```
-
-Example weapon:
+Weapons are gear that are used for attacking in combat. Here is an example weapons stat block:
 
 ```
-[WEAPON] Mace (Crushing, Melee 1)
-Weight Class: Medium
+[WEAPON] Longsword
+Tags: Slashing/Piercing, Melee 1, Deflect
+Class: Medium
 Attribute: POW
-
-Effect:
-- 0s: 2 damage
-- 1s: 7 damage
-- 2s: 13 damage
-- 3+: 20 damage
+Damage: 5S + 2
 ```
 
-Weapons take up a **number of gear slots** depending on their **weight class**:
+Explanation:
 
-- **Light**, **Medium** and **Heavy** weapons - Takes **1 gear slot** to equip.
-- **Superheavy** weapons - Takes **2 gear slots** to equip.
+- **Tags** descibe the mechanical characteristics and traits of the weapons, including the damage type.
 
-## Multiple Damage Types
+- There are four weapon **classes**:
 
-Some weapons may have their damage type tag listed as **X/Y**. This means that for every attack, the weapon may either be of damage type X or damage type Y, but never both at the same time. The choice is made by the attacker when the attack is being made.
+  - **Light**, **Medium**, **Heavy** - these weapons require **1 gear slot** to equip.
 
-Example: A magical rapier of fire may have its damage type listed as **Slashing/Piercing, Fire**. This means that for every attack, the attacker can decide whether the attack should be a Slashing attack or a Piercing attack. Regardless, the attack will always carry the Fire damage type.
+  - **Superheavy** weapons - these weapons require **2 gear slots** to equip.
 
-## Combination Weapons
+- The **attribute** determines which attribute to use to make an attack roll with this weapon, usually either POW or AGI.
 
-A combination weapon is two or more weapon parts that share the **Combo** tag and must be equipped together. Each part is a full weapon (with its own weight class, tags, attribute, and effect) and can be used to attack independently. The assembled combination weapon occupies **one fewer gear slot than the sum of its parts (minimum 1)**.
+  - If the attribute is written as POW/AGI, then the character can choose which attribute to use for attacks.
 
-Example: A combination weapon (e.g., "Gun-Sword") consists of two medium parts, each of which will usually cost 1 gear slot by themselves. Together, a character can equip this combination weapon using only 1 gear slot. If a combination weapon (e.g., "Cannon-Sword") consists of a superheavy part (costs 2 slots) + a medium part (costs 1 slot), then the combination weapon can be equipped with only 2 gear slots.
+- **Damage** is calculated based on a formula, where *S* represents the number of successes on the attack roll.
+
+> [!IMPORTANT]
+>
+> For a full list of available weapons, refer to the [Weapons Catalog](../catalog/equipment/weapons.md).
+
+#### Combination Weapons
+
+A combination weapon is two or more weapon parts that share the **Combo** tag and must be equipped together. Each part is a full weapon (with its own weight class, tags, attribute, and damage) and can be used to attack independently. The assembled combination weapon occupies **one fewer gear slot than the sum of its parts (minimum 1)**.
+
+> [!TIP]
+>
+> A "Gun-Sword" combination weapon consists of two medium parts, each of which usually costs 1 gear slot to equip. Together, a character can equip this combination weapon using only 1 slot instead of 2.
+>
+> A "Cannon-Sword" combination weapon that consists of a superheavy part (usually costs 2 slots) + a medium part (1 slot) can be equipped with only 2 slots instead of 3.
 
 The individual parts of a combination weapon can be disabled separately.
 
-## Improvised Weapons
+#### Improvised Weapons
 
-If the character wants to use an improvised weapon, the GM will assign a weapon profile that best matches the nature of the improvised weapon. However, attacking with the improvised weapon takes a **-1d penalty**, and the weapon will deal **half damage** (minimum 1). Every character can at most only have one improvised weapon at a time, but it does not take up any gear slots. **Superheavy weapons** profiles cannot be used for improvised weapons.
+If the combat scene requires the character to use an improvised weapon, the GM will choose an existing weapon as a template that best matches the nature of the improvised weapon. Improvised weapons behave exactly like the chosen weapon template, but it deals **half damage** (minimum 1).
 
-## Unarmed Attack
+A character can at most be using/holding one improvised weapon at a time (doesn't take up gear slots).
+
+Superheavy weapons cannot be used as templates for improvised weapons.
+
+#### Unarmed Attack
 
 By default, all characters will have the **Unarmed Attack** weapon always equipped. This does not take up any gear slots.
 
 ```
-[WEAPON] Unarmed Attack (Crushing, Melee 1)
-Weight Class: Light
+[WEAPON] Unarmed Attack
+Tags: Crushing, Melee 1
+Class: Light
 Attribute: POW/AGI
-
-Effect:
-- 0s: 1 damage
-- 1s: 3 damage
-- 2s: 6 damage
-- 3+: 9 damage
+Damage: 3S + 1
 ```
 
-## Armor
+### Armor
 
-Armor is gear that is used for protection. All characters can only **equip at most one armor** at a time, no matter how many gear slots they have. All armor follows the following general template:
-
-```
-[ARMOR] Armor Name (Standard / Martial)
-
-Effect: protection effect
-Penalty: penalty, if any
-```
-
-Example armor:
+Armor is gear that is used for protection. All characters can only equip at most one armor at a time, no matter how many gear slots they have. Here is an example armor stat block:
 
 ```
-[ARMOR] Chain Shirt (Martial)
+[ARMOR] Chain Shirt
+Class: Martial
 
 Effect: +2 Guard
 Penalty: none
 ```
 
-All characters have access to Standard armor. Martial armor requires certain path archetypes (e.g., Warrior) to access.
+Explanation:
+
+- There are two armor **classes** - **Standard** and **Martial**.
+- The **effect** describes the protection effect, usually in the form of offering additional Guard or resistances.
+- The **penalty** describes any penalties for equipping the armor. This usually applies to heavier armor, which incurs a penalty modifier to AGI action rolls.
+
+> [!IMPORTANT]
+>
+> For a full list of available armor, refer to the [Armor Catalog](../catalog/equipment/armor.md).
 
 ## Spell Focus
 
@@ -105,45 +112,66 @@ There is no limit to the number of spell foci that a character can equip, as lon
 
 If a spellcaster attempts to cast a spell without a spell focus equipped (e.g., if it is lost, disabled, stolen, or deliberately removed), the spellcasting roll takes a **-1d penalty**.
 
-All spellcasting archetypes will receive a **basic spell focus** with no special abilities; it simply enables casting at full effectiveness.
+All spellcasting archetypes will receive a **basic spell focus** with no special abilities; it simply enables casting at full effectiveness while equipped.
+
+> [!IMPORTANT]
+>
+> For a full list of available spell foci, refer to the [Spell Focus Catalog](../catalog/equipment/spell-focus.md).
 
 ## Wondrous Items
 
-Wondrous items are unique, magical items that grant the wielder special abilities or bonuses. Wondrous items are unlike normal gear, and need to be equipped into a **wondrous item slot**. See **Characters at a Glance** for how many wondrous item slots a character has.
+Wondrous items are **unique magical items** that grant the wielder special abilities or bonuses. Wondrous items are unlike normal gear, and need to be equipped into a **wondrous item slot**.
+
+Every character has a number of **wonderous item slots equal to their MIND aspect value**. If their MIND is 0, then they are not mentally strong enough to tackle the strain from using a wondrous item.
+
+Starting characters don't receive any wondrous items; they are earned and discovered through adventure.
+
+> [!IMPORTANT]
+>
+> For a full list of available wondrous items, refer to the [Wondrous Items Catalog](../catalog/equipment/wondrous-items.md).
 
 ## Consumables
 
-Consumables are **single-use items** that can be used for healing, buffing, de-buffing, or even attacking. It is assumed that adventurers are generally well prepared and always in possession of a good mix of consumables for most situations. In Momenta, we do not track individual consumables, but instead use **consumable points**.
+Consumables are **single-use items** that can be used for healing, buffing, de-buffing, or even attacking. Adventurers are assumed to be generally well prepared and always in possession of a good mix of consumables for most situations. Consumables are not tracked individually, but instead are represented using **consumable points**.
 
-To use a consumable, a character will mark off a consumable point, and they can apply the effect of any of the consumables that are on the common consumables catalog. It is assumed that adventurers will have access to all of the common consumables.
+All characters start out with **2 consumable points**.
 
-As the characters go on adventures, they may discover and gain access to special and rare consumables that they can use.
+To use a consumable, a character will mark off a consumable point, and they can apply the effect of any consumable that they have access to.
+
+By default, all characters have access to **common consumables**. As characters go on adventures, they may discover and gain access to special and rare consumables.
+
+> [!IMPORTANT]
+>
+> For a full list of available consumables, refer to the [Consumables Catalog](../catalog/equipment/consumables.md).
 
 ## Disabling Equipment
 
-There could be abilities or events that cause a character's equipment to be disabled. Disabled equipment still resides on the character sheet, but they just cannot be used until the cause of the disabling is rectified:
+There could be abilities or events that cause a character's equipment to be disabled. Disabled equipment still resides on the character sheet, but they do not grant any passive benefits, and cannot be used until the cause of the disabling is rectified:
 
 - Disabled **weapons** cannot be used for attacks or to deflect.
-- Disabled **armor** do not offer their protection effect any more. However, the armor penalty (if it exists) still applies.
+- Disabled **armor** do not offer their protection effect any more. However, the armor penalty (if any) still applies.
 - Disabled **spell focus** do not count towards a spellcaster having a spell focus equipped anymore (-1d penalty on spellcasting rolls).
 - Disabled **wondrous items** do not grant their active nor passive benefits anymore.
-- If a character's **consumables** are disabled, they keep their consumable points, but they can no longer spend it for consumable effects anymore.
+- If something causes a character's **consumables** to be disabled, they mark off a consumable point.
 
-## Untracked Equipment
+## Step 5 - Choose Equipment
 
-Standard adventuring gear is not tracked on the character sheet. It is assumed that every character has reasonable access to any piece of mundane adventuring gear, and thus it doesn't have to be accounted for on the character's stat block.
-
-Similarly, players who receive McGuffins, maps, or other plot-specific items are assumed to just be carrying them without needing to be accounted for on the character's stat block.
-
-## List of Equipment
-
-For a full list of equipment, refer to the separate document: `Momenta — Equipment Catalog`.
-
-
-
-## Choose Equipment
-
-**Step 7** - The character can pick gear to fill out their 3 starting gear slots. The gear that they can choose is based on what their chosen archetypes provide access to.
+The character can pick gear to fill out their 3 starting gear slots. The gear that they can choose is based on what their chosen archetypes provide access to.
 
 > [!TIP]
-> For Mira's 3 gear slots, she will choose two weapons - a **Rapier** and a **Shortbow**, and a **Chain Shirt** armor for protection.
+>
+> Mira is a Warrior, so aside from Light weapons, she also can equip Medium, Heavy, and Superheavy weapons. For armor, she can use both Standard and Martial armor.
+>
+> For Mira's 3 gear slots, chooses the following:
+>
+> 1. **Rapier** for close quarters combat.
+> 2. **Shortbow** for ranged attacks.
+> 3. **Chain Shirt** for protection.
+>
+> She does not start with any wondrous items, although her MIND 1 allows her to equip one.
+>
+> Mira starts out with 2 consumable points.
+
+------
+
+Next, we will flesh out a bit more about Mira's backstory, and create her [Threads](threads.md).

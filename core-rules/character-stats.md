@@ -123,20 +123,6 @@ To determine which of two creatures are **bigger** or **smaller** based on their
 (Smaller) 1T < 1S < 1M < 1L < 2 < 3 < 4 (Larger)
 ```
 
-## Equipment
-
-Characters carry three kinds of equipment. The full rules are in **Equipment**; the numbers below are derived stats.
-
-- **Gear** - Weapons, armor, and spell foci, limited by **gear slots**.
-- **Wondrous items** - Magical items with special benefits, limited by **wondrous item slots**.
-- **Consumables** - Single-use items, tracked as **consumable points** rather than as individual items.
-
-```
-Gear Slots = 3
-Wondrous Item Slots = MIND
-Consumable Points = 2
-```
-
 ## Threads and Bonds
 
 **Threads** are chapters of a character's life; **Bonds** are the relationships a character develops through play. Both are used mainly in narrative play, and strong Bonds change what characters can do in combat. See **Threads and Knowledge** and **Bonds**.

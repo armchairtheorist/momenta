@@ -149,3 +149,11 @@ Example: Kira deals 20 damage with the holy flaming axe (Slashing, Radiant, Fire
 Any attack that affects an area (including spells) automatically gains the **Imprecise** and **Seeking** tags.
 
 In addition, any creatures that are within the area of effect are affected, even if they are **Hidden**. An area attack affects the space, not a chosen target.
+
+
+
+## Multiple Damage Types
+
+Some weapons may have their damage type tag listed as **X/Y**. This means that for every attack, the weapon may either be of damage type X or damage type Y, but never both at the same time. The choice is made by the attacker when the attack is being made.
+
+Example: A magical rapier of fire may have its damage type listed as **Slashing/Piercing, Fire**. This means that for every attack, the attacker can decide whether the attack should be a Slashing attack or a Piercing attack. Regardless, the attack will always carry the Fire damage type.

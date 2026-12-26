@@ -44,7 +44,7 @@ By default, **masteries in bonus mastery slots can also be retrained**, unless e
 
 > [!NOTE]
 >
-> The retraining rules are deliberately generous, because *Momenta* is designed to encourage players to try out different playstyles and builds. Allowing players to freely reconfigure their abilities during downtime may not make sense for some tables, so for GMs that prefer a more grounded campaign, feel free to limit or ban retraining.
+> The retraining rules are deliberately generous, because *Momenta* is designed to encourage players to try out different playstyles and builds. Allowing players to freely reconfigure their abilities during downtime may not make sense for some tables, so GMs that prefer a more grounded campaign can choose to limit or ban retraining.
 
 ## Step 4 - Choose Masteries
 
