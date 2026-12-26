@@ -28,16 +28,16 @@ Every character must **choose an ancestry archetype**. Their ancestry archetype 
 >
 > The Half-Elf archetype gives her a SPD of 5, SEN of 10, and SIZE of 1M, as well as access to the General, Human, and Elf mastery domains.
 >
-> With one rank of Half-Elf R1, she also gains +1 Max Vitality, +1 Max Strain, and Low-Light Vision.
+> With one rank of Half-Elf, she also gains +1 Max Vitality, +1 Max Strain, and Low-Light Vision.
 
 For the remaining 2 ranks, the character can **freely distribute** them across any path archetypes. The 2 ranks can be invested into a single path archetype (R2), or split among two path archetypes (R1 each). Alternatively, they can also be further invested into their ancestry archetype. Any combination is legal, as long as all of their starting archetype ranks add up to their starting CR.
 
 > [!TIP]
-> Mira wants to dedicate herself to martial combat, so she spends her 2 additional starting ranks into the **Warrior** path archetype. The Warrior archetype has a prerequisite of BODY 2, which Mira clears easily with her BODY 3
+> Mira wants to dedicate herself to martial combat, so she spends her 2 additional starting ranks into the **Warrior** path archetype. The Warrior archetype has a prerequisite of BODY 2, which Mira clears easily with her BODY 3.
 >
 > Two ranks of Warrior gives her Martial Training, Deflect, Counterattack, Focused Strike, and access to the Martial and Warrior mastery domains. She also gains an additional +2 Max Vitality and +2 Max Guard.
 >
-> Mira's final list of archetypes: Half-Elf R1, Warrior R2
+> Mira's final list of archetypes: Half-Elf R1, Warrior R2.
 
 For a full list of available archetypes, refer to the [Archetypes Catalog](../catalog/archetypes/index.md).
 
