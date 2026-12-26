@@ -7,7 +7,9 @@ Masteries represent special abilities, boons, or other beneficial effects that c
 
 Some masteries may also have a **CR prerequisite**. In order for a character to equip a mastery, they must meet the prerequisite (if any), and they must have access to at least one of the domains that the mastery belongs to (access to mastery domains are granted by the character's archetypes).
 
-For a full list of masteries, refer to the [Masteries Catalog](../catalog/masteries/index.md).
+> [!IMPORTANT]
+>
+> For a full list of masteries, refer to the [Masteries Catalog](../catalog/masteries/index.md).
 
 ## Mastery Slots
 
@@ -28,7 +30,9 @@ Not all mastery slots need to be filled with masteries; the player can always ch
 
 Masteries may belong to **mastery sets**. If a character has equipped **all of the masteries** in a mastery set, they will also gain additional benefits provided by that mastery set.
 
-For a full list of mastery sets, refer to the [Mastery Set Catalog](../catalog/masteries/mastery-sets.md).
+> [!IMPORTANT]
+>
+> For a full list of mastery sets, refer to the [Mastery Set Catalog](../catalog/masteries/mastery-sets.md).
 
 ## Retraining Masteries
 

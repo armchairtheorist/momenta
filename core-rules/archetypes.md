@@ -14,6 +14,10 @@ Every rank that is invested into an archetype grants bonuses and abilities. Each
 | **Path Archetype** | Warrior, Scholar, Rogue, Barbarian, Channeler | These represent your basic starting professions and jobs. They may have attribute prerequisites, but they will always be obtainable by a starting character.<br /><br />Path archetypes are **capped at 3 ranks**. |
 | **Advanced Archetype** | Magic Knight, Ninja, Fallen One | These are specialist archetypes with steeper prerequisites, usually requiring higher attribute minimums and one or more path or ancestry archetypes **realized**.<br /><br />Specialist archetypes may have a **cap of 3 or more ranks**. |
 
+> [!IMPORTANT]
+>
+> For a full list of available archetypes, refer to the [Archetypes Catalog](../catalog/archetypes/index.md).
+
 ## Realizing an Archetype
 
 An archetype at its **maximum rank** is considered as **realized**. Realizing an archetype unlocks its most powerful capstone abilities, and qualifies you to equip its Limit Breaks. Realized archetypes usually also act as prerequisites for more advanced specialist archetypes.
@@ -38,8 +42,6 @@ For the remaining ranks, the character can **freely distribute** them across any
 > Two ranks of Warrior give her Martial Training, Deflect, Counterattack, Focused Strike, and access to the Martial and Warrior mastery domains. She also gains an additional +2 Max Vitality and +2 Max Guard.
 >
 > Mira's final list of archetypes: Half-Elf R1, Warrior R2.
-
-For a full list of available archetypes, refer to the [Archetypes Catalog](../catalog/archetypes/index.md).
 
 ------
 
