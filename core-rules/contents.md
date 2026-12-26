@@ -47,5 +47,6 @@
 
 ## XXX Holding Pen
 
+- [Combination Weapons](combination-weapons.md)
 - [The Loop of Play](the-loop-of-play.md)
 - [How to Use This Book](how-to-use-this-book.md)
