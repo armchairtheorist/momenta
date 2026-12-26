@@ -18,7 +18,7 @@ Every rank that is invested into an archetype grants bonuses and abilities. Each
 
 An archetype at its **maximum rank** is considered as **realized**. Realizing an archetype unlocks its most powerful capstone abilities, and qualifies you to equip its Limit Breaks. Realized archetypes usually also act as prerequisites for more advanced specialist archetypes.
 
-## Step 3 - Determine Archetypes
+## Step 3 - Choose Archetypes
 
 Every character must **choose an ancestry archetype**. Their ancestry archetype will take up at least one of their starting ranks. The ancestry archetype will determine their SPD, SEN, and SIZE stats.
 
