@@ -1,5 +1,33 @@
 # Characters at a Glance
 
+## Finishing Touches
+
+**Step 10** - Calculate all of your character's derived stats, including Max Vitality, Max Strain, Max Vigor, Max Guard, and so forth.
+
+> [!TIP]
+> For Mira, here are her character stats:
+>
+> | Stat                | Value                                  | Calculation                                                  |
+> | ------------------- | -------------------------------------- | ------------------------------------------------------------ |
+> | Max Vitality        | 21                                     | (BODY + 3) x 3<br />+1 from R1 Half-Elf<br />+1 from R1 Warrior<br />+1 from R2 Warrior |
+> | Max Strain          | 5                                      | MIND + SOUL + 3<br />+1 from R1 Half-Elf                     |
+> | Wound Slots         | 3                                      | Default starting value                                       |
+> | Burden Slots        | 3                                      | Default starting value                                       |
+> | Resolve             | 8                                      | SOUL + 8                                                     |
+> | Max Vigor           | Max Vigor: 7<br />Regain (per turn): 4 | Max Vigor = default starting value of 7<br />Regain (per turn) = 3 + (BODY / 2) |
+> | Max Guard           | 4                                      | +2 from Chain Shirt<br />+1 from R1 Warrior<br />+1 from R2 Warrior |
+> | SPD                 | 5                                      | From Half-Elf ancestry archetype                             |
+> | SEN                 | 10                                     | From Half-Elf ancestry archetype                             |
+> | SIZE                | 1M (takes up 1 square)                 | From Half-Elf ancestry archetype                             |
+> | Gear Slots          | 3                                      | Default starting value                                       |
+> | Wondrous Item Slots | 1                                      | MIND                                                         |
+> | Consumable Points   | 2                                      | Default starting value                                       |
+> | Max Bonds           | 3                                      | SOUL + 3                                                     |
+
+
+
+
+
 ## Vitality
 
 Vitality represents a character's physical health. During combat, attacks cause damage, which is deducted from the character's Vitality. If damage reduces a character's Vitality to **0 or below**, the character will receive a **Wound**, and their Vitality is restored back to full. If the character has too many Wounds, they risk becoming **Defeated**.

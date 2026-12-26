@@ -62,3 +62,15 @@ Also, each time a Bond changes its intensity, its holder may rewrite the descrip
 If the number of Bonds you are holding is already at max, and a new one demands room, you may **release** a bond at any time. Released Bonds lose all accumulated Strands, and they are not refunded to the player. Releasing a **Bond 3 or higher** will require a **narrative scene**, where the character describes or explains why their perspective or feelings have changed.
 
 Releasing an **Unbreakable Bond** is a defining story beat, the kind of scene a campaign is remembered by. The name is a dare, not a rule (especially since Unbreakable Bonds no longer count towards the maximum number of Bonds that a character can hold).
+
+
+
+## Choose Bonds
+
+**Step 9** - The character can allocate 3 Strands across any number of Bonds, subject to the GM's approval of targets.
+
+> [!TIP]
+> Mira will allocate all 3 Strands towards a Bond with Kira:
+>
+> - Bond 2 (Kira) - "I am forever indebted to him for saving my life during a moment of my weakness."
+

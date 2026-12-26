@@ -19,3 +19,21 @@ An archetype at its **maximum rank** is considered as **realized**. Realizing an
 ## List of Archetypes
 
 For a full list of archetypes, refer to the separate document: `Momenta — Archetypes Catalog`.
+
+
+
+
+
+## Determine Archetypes
+
+**Step 4** - Every character must **choose an ancestry archetype**. Their ancestry archetype will take up at least one of their 3 starting ranks. The ancestry archetype will determine their SPD, SEN, and SIZE stats.
+
+> [!TIP]
+> We choose the **Half-Elf** ancestry archetype for Mira, which suits her skirmisher concept. She has a SPD of 5, SEN of 10, and SIZE of 1M.
+
+**Step 5** - For the remaining 2 starting ranks, the character can freely distribute them across any **path archetypes**. The 2 ranks can be invested into a single path archetype (rank 2), or split among two path archetypes (rank 1 each). Or, they can also be invested into further ranking up their ancestry archetype. Any combination is legal, as long as all of their starting archetype ranks add up to their starting rank of 3.
+
+> [!TIP]
+> Mira wants to dedicate herself to martial combat, so she spends her 2 additional starting ranks into the **Warrior** path archetype.
+>
+> Mira's final archetypes: Half-Elf R1, Warrior R2

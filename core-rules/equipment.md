@@ -138,3 +138,12 @@ Similarly, players who receive McGuffins, maps, or other plot-specific items are
 ## List of Equipment
 
 For a full list of equipment, refer to the separate document: `Momenta — Equipment Catalog`.
+
+
+
+## Choose Equipment
+
+**Step 7** - The character can pick gear to fill out their 3 starting gear slots. The gear that they can choose is based on what their chosen archetypes provide access to.
+
+> [!TIP]
+> For Mira's 3 gear slots, she will choose two weapons - a **Rapier** and a **Shortbow**, and a **Chain Shirt** armor for protection.

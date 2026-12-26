@@ -6,15 +6,15 @@
 - [Dice Patterns and Flourishes](dice-patterns-flourishes.md)
 
 ## Character Creation
-- [Characters at a Glance](characters-at-a-glance.md)
-- [Momentum](momentum.md)
+- [Character Basics](character-basics.md)
 - [Archetypes](archetypes.md)
 - [Masteries](masteries.md)
-- [Threads and Knowledge](threads-and-knowledge.md)
-- [Bonds](bonds.md)
 - [Equipment](equipment.md)
-- [Creating a Character](creating-a-character.md)
-- [Advancement](advancement.md)
+- [Threads](threads.md)
+- [Bonds](bonds.md)
+- [Character Stats](character-stats.md)
+- [Character Advancement](character-advancement.md)
+- [Momentum](momentum.md)
 
 ## Narrative Play
 - [Narrative Actions](narrative-actions.md)

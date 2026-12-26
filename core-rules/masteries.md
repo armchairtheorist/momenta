@@ -41,3 +41,20 @@ By default, **masteries in bonus mastery slots can also be retrained**, unless e
 ## List of Masteries
 
 For a full list of masteries and mastery sets, refer to the separate document: `Momenta — Masteries Catalog`.
+
+
+
+## Choose Masteries
+
+**Step 6** - The character has a number of mastery slots that can be filled with masteries (special abilities, boons, or features). See **Masteries** for the full rules.
+
+> [!TIP]
+> Based on her Core values, she has the following number of mastery slots based on **mastery type** - 3 body mastery slots, 1 mind mastery slot, and 0 soul mastery slots. In addition, she has 1 wildcard mastery slot that can be used to slot masteries of any type. Total of 5 slots.
+>
+> Since she is a Half-Elf and a Warrior, she can pick her masteries from the following **mastery domains**: General, Human, Elf, Martial, Warrior
+>
+> She picks the following masteries:
+>
+> - Body mastery slots (3) - **Lightning Reflexes** (Body/General), **Combat Reflexes** (Body/Martial), **Bloodlust** (Body/Martial)
+> - Mind mastery slots (1) - **Overwatch** (Mind/Warrior)
+> - Wildcard mastery slot (1) - **Visualization** (Mind/Warrior)

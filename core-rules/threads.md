@@ -51,3 +51,17 @@ Action rolls that require clear language understanding may suffer a penalty if t
 | Partial barrier                                    | -1d                            |
 | Full barrier                                       | -2d                            |
 | Language-bound task without any language knowledge | GM may rule task as impossible |
+
+
+
+## Write Threads
+
+**Step 8** - The character starts out with 3 Threads, representing different chapters of the character's life, and each written as a short provenance phrase. The Threads should be plausibly aligned with the character's concept line.
+
+> [!TIP]
+> Based on Mira's concept line, she has three Threads representing her backstory before becoming an adventurer:
+>
+> 1. "Raised in the Pearl Court of Exantria"
+> 2. "Last student of the crown blademaster, Maestro Corvine"
+> 3. "Three years on the smugglers' roads under a false name"
+
