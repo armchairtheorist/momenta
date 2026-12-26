@@ -10,9 +10,9 @@ Every rank that is invested into an archetype grants bonuses and abilities. Each
 
 | Type | Examples | Description |
 |---|---|---|
-| **Ancestry Archetype** | Human, Dwarf, Half-Elf, Elf | This represents your species, which is chosen at character creation. Every character can only have one ancestry archetype.<br /><br />Most ancestry archetypes are **capped at 3 ranks** (although exotic ancestries may have a higher cap). |
+| **Ancestry Archetype** | Human, Dwarf, Half-Elf, Elf | This represents your species, which is chosen at character creation. A character can only have one ancestry archetype.<br /><br />Most ancestry archetypes are **capped at 3 ranks** (although exotic ancestries may have a higher cap). |
 | **Path Archetype** | Warrior, Scholar, Rogue, Barbarian, Channeler | These represent your basic starting professions and jobs. They may have attribute prerequisites, but they will always be obtainable by a starting character.<br /><br />Path archetypes are **capped at 3 ranks**. |
-| **Specialist Archetype** | Magic Knight, Ninja, Fallen One | These are advanced archetypes with steeper prerequisites, usually requiring higher attribute minimums and one or more path or ancestry archetypes **realized**.<br /><br />Specialist archetypes may have a **cap of 3 or more ranks**. |
+| **Advanced Archetype** | Magic Knight, Ninja, Fallen One | These are specialist archetypes with steeper prerequisites, usually requiring higher attribute minimums and one or more path or ancestry archetypes **realized**.<br /><br />Specialist archetypes may have a **cap of 3 or more ranks**. |
 
 ## Realizing an Archetype
 
@@ -20,7 +20,7 @@ An archetype at its **maximum rank** is considered as **realized**. Realizing an
 
 ## Step 3 - Determine Archetypes
 
-Every character must **choose an ancestry archetype**. Their ancestry archetype will take up at least one of their 3 starting ranks. The ancestry archetype will determine their SPD, SEN, and SIZE stats.
+Every character must **choose an ancestry archetype**. Their ancestry archetype will take up at least one of their starting ranks. The ancestry archetype will determine their SPD, SEN, and SIZE stats.
 
 > [!TIP]
 >
@@ -30,12 +30,12 @@ Every character must **choose an ancestry archetype**. Their ancestry archetype 
 >
 > With one rank of Half-Elf, she also gains +1 Max Vitality, +1 Max Strain, and Low-Light Vision.
 
-For the remaining 2 ranks, the character can **freely distribute** them across any path archetypes. The 2 ranks can be invested into a single path archetype (R2), or split among two path archetypes (R1 each). Alternatively, they can also be further invested into their ancestry archetype. Any combination is legal, as long as all of their starting archetype ranks add up to their starting CR.
+For the remaining ranks, the character can **freely distribute** them across any path archetypes. For a starting CR3 character, the 2 remaining ranks can be invested into a single path archetype (R2), or split among two path archetypes (R1 each). Alternatively, they can also be further invested into their ancestry archetype. Any combination is legal, as long as all of their starting archetype ranks add up to their starting CR.
 
 > [!TIP]
 > Mira wants to dedicate herself to martial combat, so she spends her 2 additional starting ranks into the **Warrior** path archetype. The Warrior archetype has a prerequisite of BODY 2, which Mira clears easily with her BODY 3.
 >
-> Two ranks of Warrior gives her Martial Training, Deflect, Counterattack, Focused Strike, and access to the Martial and Warrior mastery domains. She also gains an additional +2 Max Vitality and +2 Max Guard.
+> Two ranks of Warrior give her Martial Training, Deflect, Counterattack, Focused Strike, and access to the Martial and Warrior mastery domains. She also gains an additional +2 Max Vitality and +2 Max Guard.
 >
 > Mira's final list of archetypes: Half-Elf R1, Warrior R2.
 
