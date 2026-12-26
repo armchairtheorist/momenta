@@ -1,14 +1,12 @@
 # Character Basics
 
-Character creation in *Momenta* is designed to be fun and engaging, allowing players to experiment with different character concepts and playstyles and choose from a wide variety of player options.
-
-> [!TIP]
->
-> We will go through the full character creation process, and try to build Mira, the Half-Elf skirmisher.
+We will go through the full character creation process and build Mira, the Half-Elf skirmisher.
 
 ## Step 0 - Determine Starting Character Rank
 
-The GM decides the **starting rank** of the party, based on the desired **campaign difficulty level**. Most standard "Heroic" campaigns will start at **Character Rank 3 (CR3)**. For a "Cinematic" campaign, the GM may decide to start at **CR5** instead.
+**Character rank (CR)** represents the overall experience of a character. As characters grow wiser and stronger throughout their adventures, they increase their CR.
+
+The GM decides the **starting CR** of the party, based on the desired **campaign difficulty level**. Most standard "Heroic" campaigns will start at **Character Rank 3 (CR3)**. For a "Cinematic" campaign, the GM may decide to start at **CR5** instead.
 
 > [!TIP]
 >
@@ -20,7 +18,7 @@ Every character starts out with a one-sentence description of their **character 
 
 > [!TIP]
 > 
-> Mira's character concept: "*An exiled princess that is, hunting the ones who drove her family from the throne.*"
+> Mira's character concept: "*An exiled princess hunting those who drove her family from the throne.*"
 
 ## Step 2 - Assign Attributes
 
@@ -60,4 +58,4 @@ The **equilibrium rule** states that the difference between your **highest** and
 
 ------
 
-Next, we will select archetypes for Mira.
+Next, we will select [archetypes](archetypes.md) for Mira.
