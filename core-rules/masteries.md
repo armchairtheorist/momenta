@@ -5,7 +5,9 @@ Masteries represent special abilities, boons, or other beneficial effects that c
 - **Mastery type** - Either **body**, **mind**, or **soul**, corresponding to the three aspects.
 - **Mastery domain** - A mastery must belong to at least one domain, and some masteries may belong to multiple domains.
 
-Some masteries may also have a **CR prerequisite**. In order for a character to equip a mastery, they must meet the prerequisite (if any), and they must have access to at least one of the domains that the mastery belongs to (access to mastery domains are granted by the character's archetypes).
+Some masteries may also have **prerequisites**, such as a minimum CR or attribute.
+
+In order for a character to equip a mastery, they must meet the prerequisites (if any), and they must have access to at least one of the domains that the mastery belongs to (access to mastery domains is granted by the character's archetypes). A mastery can only be equipped once.
 
 > [!IMPORTANT]
 >
@@ -15,12 +17,12 @@ Some masteries may also have a **CR prerequisite**. In order for a character to 
 
 Masteries are slotted into **mastery slots**. Mastery slots are typed, and can only equip masteries of the right type. Wildcard mastery slots can contain masteries of any type.
 
-| Mastery Slot Type | How many?                                                    |
-| ----------------- | ------------------------------------------------------------ |
-| Body              | BODY aspect value                                            |
-| Mind              | MIND aspect value                                            |
-| Soul              | SOUL aspect value                                            |
-| Wildcard          | 1 at CR3, 2 at CR5, and an additional +1 slot for every full 5 character ranks |
+| Mastery Slot Type | How many?                                  |
+| ----------------- | ------------------------------------------ |
+| Body              | BODY aspect value                          |
+| Mind              | MIND aspect value                          |
+| Soul              | SOUL aspect value                          |
+| Wildcard          | 1, plus 1 for every 5 full character ranks |
 
 Some archetype abilities or special equipment may grant you **bonus mastery slots**. These bonus slots will usually come with restrictions on what kind of masteries can be equipped.
 
@@ -42,25 +44,23 @@ By default, **masteries in bonus mastery slots can also be retrained**, unless e
 
 > [!NOTE]
 >
-> Some may feel that allowing players to freely reconfigure their abilities during downtime may not make sense. However, *Momenta* is designed around encouraging players to try out different playstyles, and it's no fun for players to play characters that they built wrongly, which is why it has fairly liberal retraining rules.
->
-> However, for GMs that prefer a more realistic campaign, feel free to limit or ban retraining.
+> The retraining rules are deliberately generous, because *Momenta* is designed to encourage players to try out different playstyles and builds. Allowing players to freely reconfigure their abilities during downtime may not make sense for some tables, so for GMs that prefer a more grounded campaign, feel free to limit or ban retraining.
 
 ## Step 4 - Choose Masteries
 
-Calculate the number of body, mind, soul, and wildcard mastery slots available to the starting character (based on their attributes and CR), and choose masteries from mastery domains they have access to (based on their archetypes).
+Calculate the number of body, mind, soul, and wildcard mastery slots available to the starting character (based on their aspects and CR), and choose masteries from mastery domains they have access to (based on their archetypes).
 
 > [!TIP]
 >
 > Based on her aspect values and starting CR, Mira has the following number of mastery slots at her disposal:
 >
-> - Body mastery slots - 3
-> - Mind mastery slot - 1
-> - Soul mastery slots - 0
-> - Wildcard mastery slots - 1
+> - Body mastery slots - 3 (based on BODY 3)
+> - Mind mastery slots - 1 (based on MIND 1)
+> - Soul mastery slots - 0 (based on SOUL 0)
+> - Wildcard mastery slots - 1 (based on CR3; if she was CR5, she will have 2)
 > - Total mastery slots - 5
 >
-> Since she is has the Half-Elf and Warrior archetypes, she can pick her masteries from the following domains: General, Human, Elf, Martial, Warrior.
+> Since she has the Half-Elf and Warrior archetypes, she can pick her masteries from the following domains: General, Human, Elf, Martial, Warrior.
 >
 > She picks the following masteries:
 >
