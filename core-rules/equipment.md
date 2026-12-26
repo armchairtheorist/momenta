@@ -101,7 +101,7 @@ There is no limit to the number of spell foci that a character can equip, as lon
 
 If a spellcaster attempts to cast a spell without a spell focus equipped (e.g., if it is lost, disabled, stolen, or deliberately removed), the spellcasting roll takes a **-1d penalty**.
 
-All spellcasting archetypes by default will have access to a **basic spell focus** with no special abilities; it simply enables casting at full effectiveness while equipped.
+Every spellcasting archetype grants access to a **basic spell focus**. It has no special abilities and takes up 1 gear slot like any other focus; it simply lets you cast without the -1d penalty.
 
 > [!IMPORTANT]
 >
@@ -140,7 +140,7 @@ By default, all characters have access to **common consumables**. As characters 
 There could be abilities or events that cause a character's equipment to be disabled. Disabled equipment still resides on the character sheet, but they do not grant any passive benefits, and cannot be used until the cause of the disabling is rectified:
 
 - Disabled **weapons** cannot be used for attacks or to deflect.
-- Disabled **armor** does not offer their protection effect any more. However, the armor penalty (if any) still applies.
+- Disabled **armor** does not offer its protection effect any more. However, the armor penalty (if any) still applies.
 - A disabled **spell focus** does not count towards a spellcaster having a spell focus equipped anymore (-1d penalty on spellcasting rolls).
 - Disabled **wondrous items** do not grant their active nor passive benefits anymore.
 - If something causes a character's **consumables** to be disabled, they mark off a consumable point.
