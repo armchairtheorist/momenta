@@ -15,13 +15,10 @@
 - [Character Stats](character-stats.md)
 
 ## Playing the Game
-
 - [The Loop of Play](the-loop-of-play.md)
-
 - [Momentum](momentum.md)
 
 ## Narrative Scenes
-
 - [Narrative Actions](narrative-actions.md)
 - [Clocks](clocks.md)
 - [Interludes](interludes.md)
@@ -50,5 +47,4 @@
 - [Appendix B · Glossary](glossary.md)
 
 ## XXX Holding Pen
-
 - [Combination Weapons](combination-weapons.md)
