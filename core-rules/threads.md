@@ -1,6 +1,6 @@
 # Threads
 
-A **thread** is a short phrase that describes a chapter of a character's life, or a particular experience they have. Threads help determine what a character knows, and can also be invoked during narrative rolls to get a **+2d bonus to the roll**.
+A **thread** is a short phrase that describes a chapter of a character's life, or a particular experience they had. Threads help determine what a character knows, and can also be invoked during narrative rolls to get a **+2d bonus to the roll**.
 
 All characters begin with **3 threads**, which must be written during character creation. Since threads are freeform phrases and can potentially be anything, they have to be ratified by the GM.
 
@@ -14,11 +14,11 @@ All characters begin with **3 threads**, which must be written during character 
 
 > [!IMPORTANT]
 >
-> What makes a good thread?
+> Guidelines for players and GMs on what makes a good thread:
 >
-> 1. **There is a story behind it.** The GM can ask the player how the character acquired the thread, and there should be a backstory supporting it. While "*Never forgets a face*" may pass as a thread, a better thread would be: "*Spent ten years matching faces to ledgers in Varga's counting house.*"
-> 2. **Big enough to recur, small enough to have gaps.** Threads should not be relevant in all situations. If it seems like a thread can be invoked for every narrative roll (e.g. "*All-knowing demigod*", "*Perfectionist*"), then the GM should require that the focus of the thread be made narrower.
-> 3. **Details add flavor.** "*The best baker in Eastville*" is more interesting to roleplay instead of "*Expert baker*".
+> 1. **There is a story behind it.** There should be a backstory supporting how the character acquired the thread. While "*Never forgets a face*" may pass as a thread, a better thread would be: "*Spent ten years matching faces to ledgers in Varga's counting house.*"
+> 2. **Big enough to recur, small enough to have gaps.** Threads should not be relevant in all situations. If it seems like a thread can be invoked for every narrative roll (e.g. "*All-knowing demigod*", "*Perfectionist*"), then the focus of the thread should be made narrower. A good rule of thumb is to ask: "Are there three common adventuring situations where this thread would not help?" If the answer is no, then the thread is too broad.
+> 3. **Details add flavor.** "*The best baker in Eastville*" is more interesting to roleplay than "*Expert baker*", even though both give the same +2d bonus when invoked.
 > 4. **It is related to the concept line.** Threads should be chosen to flesh out the backstory of the character concept.
 
 ## Earned Threads
@@ -26,11 +26,11 @@ All characters begin with **3 threads**, which must be written during character 
 Threads can be **earned** throughout the course of adventuring in two ways:
 
 - Completing a personal project during downtime.
-- GMs may choose to reward threads to characters upon the completion of a defining story beat. This can either be awarded to individual characters, or given as a shared award to the whole party (e.g. *"Survived Sorrowmaw, the ancient dragon"*).
+- GMs may choose to award threads to characters upon the completion of a defining story beat. This can either be awarded to individual characters, or given as a shared award to the whole party (e.g. *"Survived Sorrowmaw, the ancient dragon"*).
 
 > [!NOTE]
 >
-> For calibration purposes, the GM should target for every character to gain **1-2 new threads per tier of play**.
+> For calibration purposes, the GM should aim for every character to gain **1-2 new threads per tier of play**.
 
 ## Rewriting Threads
 

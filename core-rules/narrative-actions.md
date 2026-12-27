@@ -83,3 +83,8 @@ The GM can either ratify the player's declaration, or makes adjustments as requi
 
 > [!NOTE]
 > The reason this costs Momentum is because this is considered *authorship spend*. We want to encourage player creativity during narrative play, but we also want to enforce the fact that editing the world is not free.
+
+
+
+- **What magic can do.** A caster's Arts and Resonances set what is plausible, the way a Thread sets what a character knows.
+- **What it costs and adds.** I'd say no Vigor cost and no automatic bonus; otherwise every caster has a free fourth Thread.
