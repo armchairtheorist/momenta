@@ -1,6 +1,6 @@
 # Threads
 
-A **thread** is a short phrase that describes a chapter of a character's life, or a particular experience they have. Threads help determine what a character knows, and can also be invoked during narrative rolls to get a bonus to the roll.
+A **thread** is a short phrase that describes a chapter of a character's life, or a particular experience they have. Threads help determine what a character knows, and can also be invoked during narrative rolls to get a **+2d bonus to the roll**.
 
 All characters begin with **3 threads**, which must be written during character creation. Since threads are freeform phrases and can potentially be anything, they have to be ratified by the GM.
 
@@ -17,8 +17,8 @@ All characters begin with **3 threads**, which must be written during character 
 > What makes a good thread?
 >
 > 1. **There is a story behind it.** The GM can ask the player how the character acquired the thread, and there should be a backstory supporting it. While "*Never forgets a face*" may pass as a thread, a better thread would be: "*Spent ten years matching faces to ledgers in Varga's counting house.*"
-> 2. **Big enough to recur, small enough to have gaps.** Threads should not be relevant in all situations. If it seems like a thread can be invoked for every narrative roll (e.g. "*All-knowing demigod*"), then the GM should require that the focus of the thread be made narrower.
-> 3. **Superlatives and detail add flavor.** "*The best baker in Eastville*" is more interesting to roleplay instead of "*Expert baker*".
+> 2. **Big enough to recur, small enough to have gaps.** Threads should not be relevant in all situations. If it seems like a thread can be invoked for every narrative roll (e.g. "*All-knowing demigod*", "*Perfectionist*"), then the GM should require that the focus of the thread be made narrower.
+> 3. **Details add flavor.** "*The best baker in Eastville*" is more interesting to roleplay instead of "*Expert baker*".
 > 4. **It is related to the concept line.** Threads should be chosen to flesh out the backstory of the character concept.
 
 ## Earned Threads
