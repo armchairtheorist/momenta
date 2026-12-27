@@ -1,6 +1,6 @@
 # Attributes
 
-Characters have six **attributes**, each representing a different raw ability. Attribute values are whole numbers (minimum: 0) that range between 0-6, with 7+ possible for legendary characters.
+Characters have six **attributes**, each representing a different raw ability. Attribute values are whole numbers (minimum 0) that range between 0-6, with 7+ possible for legendary characters.
 
 **POW (Power)**
 
@@ -54,4 +54,4 @@ Characters also have three **aspects**, representing the foundation that everyth
 
 > [!TIP]
 >
-> If a character has a POW value of 2 and an AGI value of 1, then they will have a BODY value of 3.
+> A character with POW 2 and AGI 1 has BODY 3.
