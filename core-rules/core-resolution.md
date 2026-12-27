@@ -78,7 +78,7 @@ Most action rolls made during narrative scenes will be narrative rolls, and occa
 **Luck rolls (a.k.a. testing your luck)** are action rolls that use the LUCK attribute. Luck rolls are treated differently from other action rolls:
 
 - Luck rolls **do not apply any modifiers**.
-- Special abilities that change the number of successes of action rolls (e.g. Momentous Feats) **do not apply to luck rolls**.
+- Abilities that change the number of successes (e.g. Momentous Feats, invoking bonds) **do not apply to luck rolls**.
 - Luck rolls **cannot be opposed**. However, in some cases a luck roll may itself serve as an opposition roll to another action roll.
 
 ## Dice Pool Sizes
