@@ -13,16 +13,21 @@
 - [Threads](threads.md)
 - [Bonds](bonds.md)
 - [Character Stats](character-stats.md)
-- [Character Advancement](character-advancement.md)
+
+## Playing the Game
+
+- [The Loop of Play](the-loop-of-play.md)
+
 - [Momentum](momentum.md)
 
-## Narrative Play
+## Narrative Scenes
+
 - [Narrative Actions](narrative-actions.md)
 - [Clocks](clocks.md)
 - [Interludes](interludes.md)
 - [Downtime](downtime.md)
 
-## Combat
+## Combat Scenes
 - [The Shape of a Fight](the-shape-of-a-fight.md)
 - [Maneuvers and Reactions](maneuvers-and-reactions.md)
 - [Attacking](attacking.md)
@@ -37,16 +42,13 @@
 - [Running the Game](running-the-game.md)
 - [The Mission Loop](the-mission-loop.md)
 - [Merits and Tiers of Play](merits-and-tiers-of-play.md)
+- [Character Advancement](character-advancement.md)
 - [Building Encounters](building-encounters.md)
 
 ## Appendices
 - [Appendix A · Tags](tags.md)
 - [Appendix B · Glossary](glossary.md)
 
-
-
 ## XXX Holding Pen
 
 - [Combination Weapons](combination-weapons.md)
-- [The Loop of Play](the-loop-of-play.md)
-- [How to Use This Book](how-to-use-this-book.md)
