@@ -79,7 +79,7 @@ Gain 1 additional success on a Triple, and 2 additional successes on a Quad.
 Scope: Spell rolls
 Trigger: Double
 
-Recover 1 Vigor spent on casting the spell; with 3+ successes, recover 2 Vigor instead. Only Vigor spent on casting the spell can be recovered in this manner.
+Recover 1 Vigor spent on casting the spell. This flourish can only be applied once per spell, and only Vigor spent on casting the spell can be recovered in this manner.
 ```
 
 ```

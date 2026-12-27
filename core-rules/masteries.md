@@ -46,7 +46,7 @@ By default, **masteries in bonus mastery slots can also be retrained**, unless e
 >
 > The retraining rules are deliberately generous, because *Momenta* is designed to encourage players to try out different playstyles and builds. Allowing players to freely reconfigure their abilities during downtime may not make sense for some tables, so GMs that prefer a more grounded campaign can choose to limit or ban retraining.
 
-## Building Mira // Step 4 - Choose Masteries
+## Step 4 - Choose Masteries
 
 Calculate the number of body, mind, soul, and wildcard mastery slots available to the starting character (based on their aspects and CR), and choose masteries from mastery domains they have access to (based on their archetypes).
 

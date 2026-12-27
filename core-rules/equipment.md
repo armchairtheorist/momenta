@@ -138,7 +138,7 @@ Sometimes, a character's equipment may become disabled. Disabled equipment still
 
 If something causes a character's **consumables** to be disabled, they just mark off and lose a consumable point.
 
-## Building Mira // Step 5 - Choose Equipment
+## Step 5 - Choose Equipment
 
 The character can pick gear to fill out their 3 starting gear slots. The gear that they can choose is based on what their chosen archetypes provide access to.
 

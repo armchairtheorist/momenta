@@ -57,19 +57,21 @@ A strong opposition roll can effectively negate an action roll by zeroing out al
 
 ### Attack Rolls
 
-**Attack rolls (a.k.a. attacks)** are action rolls made to inflict harm or other undesirable effects on a target.
+**Attack rolls (a.k.a. attacks)** are action rolls made during combat scenes to inflict harm or other undesirable effects on a target.
 
 The target of the attack can usually oppose the roll with a defensive measure, which is called a **defense roll**.
 
 ### Spell Rolls
 
-**Spell rolls** are action rolls made when casting a spell. Spell rolls that inflict harm or other undesirable effects on a target are also considered attack rolls.
+**Spell rolls** are action rolls made during combat scenes to cast a spell. Spell rolls that inflict harm or other undesirable effects on a target are also considered attack rolls.
 
 The target of a spell attack can usually oppose the roll with a defense roll.
 
 ### Narrative Rolls
 
-Narrative rolls are action rolls made to resolve narrative actions. All action rolls made during narrative scenes are narrative rolls, and occassionally the GM may require characters to make narrative rolls during combat scenes as well.
+Narrative rolls are action rolls made to resolve narrative actions, and yield one of the five narrative action results (Success with a Bonus, Success, Success at a Cost, Failure, Catastrophic Failure).
+
+Most action rolls made during narrative scenes will be narrative rolls, and occasionally the GM may require characters to make narrative rolls during combat scenes as well.
 
 ### Luck Rolls
 
