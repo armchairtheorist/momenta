@@ -2,9 +2,7 @@
 
 A **bond** represents the relationship that a player character has with another character, either a **fellow party member** or a **named NPC of consequence** (subject to GM approval of the target). Having a strong bond with another character unlocks mechanical benefits for both combat scenes and narrative scenes. Bonds are **one-directional** (your bond target may not hold you in the same regard), but in the case when both sides of a relationship hold bonds toward each other at a high enough intensity, they unlock unique abilities and benefits.
 
-The **maximum number of bonds** a character can hold at any given time is determined by their SOUL:
-
-- Max Bonds = SOUL + 3
+The **maximum number of bonds** a character can hold at any given time is equal to their **SOUL + 3**.
 
 ## Writing Bonds
 
@@ -69,7 +67,9 @@ During character creation, characters start with **3 strands** to allocate acros
 >
 > Mira will allocate all 3 strands towards a bond with Kira. 3 strands will automatically start the bond off at Bond 2 (Rooted). The bond is written as follows:
 >
-> - Bond 2 towards Kira - "*I am forever indebted to him for saving my life during a moment of my weakness.*"
+> - Bond 2 towards Kira (3 strands) - "*I am forever indebted to him for saving my life during a moment of my weakness.*"
+>
+> Because Mira has SOUL 0, the maximum number of bonds she can have is 3.
 
 ------
 

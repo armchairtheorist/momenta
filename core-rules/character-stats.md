@@ -1,124 +1,95 @@
-# Characters at a Glance
-
-## Finishing Touches
-
-**Step 10** - Calculate all of your character's derived stats, including Max Vitality, Max Strain, Max Vigor, Max Guard, and so forth.
-
-> [!TIP]
-> For Mira, here are her character stats:
->
-> | Stat                | Value                                  | Calculation                                                  |
-> | ------------------- | -------------------------------------- | ------------------------------------------------------------ |
-> | Max Vitality        | 21                                     | (BODY + 3) x 3<br />+1 from R1 Half-Elf<br />+1 from R1 Warrior<br />+1 from R2 Warrior |
-> | Max Strain          | 5                                      | MIND + SOUL + 3<br />+1 from R1 Half-Elf                     |
-> | Wound Slots         | 3                                      | Default starting value                                       |
-> | Burden Slots        | 3                                      | Default starting value                                       |
-> | Resolve             | 8                                      | SOUL + 8                                                     |
-> | Max Vigor           | Max Vigor: 7<br />Regain (per turn): 4 | Max Vigor = default starting value of 7<br />Regain (per turn) = 3 + (BODY / 2) |
-> | Max Guard           | 4                                      | +2 from Chain Shirt<br />+1 from R1 Warrior<br />+1 from R2 Warrior |
-> | SPD                 | 5                                      | From Half-Elf ancestry archetype                             |
-> | SEN                 | 10                                     | From Half-Elf ancestry archetype                             |
-> | SIZE                | 1M (takes up 1 square)                 | From Half-Elf ancestry archetype                             |
-> | Gear Slots          | 3                                      | Default starting value                                       |
-> | Wondrous Item Slots | 1                                      | MIND                                                         |
-> | Consumable Points   | 2                                      | Default starting value                                       |
-> | Max Bonds           | 3                                      | SOUL + 3                                                     |
-
-
-
-
+# Character Stats
 
 ## Vitality
 
-Vitality represents a character's physical health. During combat, attacks cause damage, which is deducted from the character's Vitality. If damage reduces a character's Vitality to **0 or below**, the character will receive a **Wound**, and their Vitality is restored back to full. If the character has too many Wounds, they risk becoming **Defeated**.
+**Vitality** represents a character's physical health. During combat scenes, attacks cause damage which is deducted from the character's Vitality. If damage reduces a character's Vitality to **0 or below**, the character will receive a **Wound**, and their Vitality is restored back to full. If the character has too many Wounds, they risk becoming **Defeated**.
 
-A character's Vitality may never exceed their **Max Vitality**.
-
-```
-Max Vitality = (BODY + 3) × 3
-```
+A character's **Max Vitality** is calculated as **(BODY + 3) × 3**. Their Vitatilty can never exceed ther Max Vitality.
 
 ## Strain
 
-Besides physical damage, a character may also gain mental and spiritual stress called Strain. Strain may be caused by powerful enemy attacks, witnessing horror, or even voluntarily taken to power certain abilities. If a character gains enough Strain to **reach or exceed** their **Max Strain**, they suffer a **Burden**, and their Strain is cleared. If a character is carrying too many Burdens, they risk becoming **Lost**.
+Besides physical damage, a character may also gain mental and spiritual stress called **Strain**. Strain may be caused by powerful enemy attacks, witnessing horror, or even voluntarily taken to power certain abilities. 
 
-```
-Max Strain = MIND + SOUL + 3
-```
+A character's **Max Strain** is calculated as **MIND + SOUL + 3**. If a character gains enough Strain to **reach or exceed** their Max Strain, they suffer a **Burden**, and their Strain is cleared. If a character is carrying too many Burdens, they risk becoming **Lost**.
 
 ## Wounds and Burdens
 
-Characters have **Wound slots**, which represents the maximum number of Wounds that they can receive. If all of their slots are filled, and they need to take another Wound, then they become **Defeated** immediately.
+Characters have **Wound slots**, which represents the maximum number of Wounds that they can receive. If all of their slots are filled, and they need to take another Wound, they become **Defeated** immediately.
 
 Similarly, characters have **Burden slots**, and if a character needs to gain a Burden when all of their slots are already filled, then they become **Lost** immediately.
 
-```
-Wound Slots = 3
-Burden Slots = 3
-```
+All characters start with **3 Wound slots** and **3 Burden slots**.
 
 ## Resolve
 
-Resolve is a strategic resource that represents a character's innate resilience, a character's personal capacity to recover, push on, and endure. Characters can use Resolve during a mission to recover lost Vitality, clear Wounds, and remove Burdens.
+**Resolve** is a strategic resource that represents a character's innate resilience, focus, and ability to endure. Resolve has many uses, and characters can use Resolve to invoke bonds, recover lost Vitality, clear Wounds, and remove Burdens. Resolve is refreshed during **downtime**.
 
-```
-Resolve = SOUL + 8
-```
-
-Resolve is refreshed during **downtime**.
+A character's **Max Resolve** is equal to their **SOUL + 8**. Their Resolve can never exceed their Max Resolve.
 
 ## Vigor
 
-Vigor represents a character's pool of "action points", that can be spent during combat turns on maneuvers. Some Vigor is restored at the beginning of every turn, but it can never exceed the character's **Max Vigor**.
+**Vigor** represents a character's pool of "action points", that can be spent during combat turns on maneuvers. Some Vigor is refreshed at the beginning of every turn, but it never exceeds the character's **Max Vigor**.
 
-```
-Max Vigor = 7
-```
+All characters start with Max Vigor **equal to 7**, and as characters rank up, their Max Vigor will increase.
 
-As characters rank up, their Max Vigor will increase.
+Characters refresh Vigor at the beginning of each turn equal to **3 + (BODY / 2)**.
 
 ## Guard
 
-Guard is an abstract representation of a character's armor and passive defenses, and helps absorb damage. Like Vitality, it is a depletable resource. Whenever a character takes damage, **subtract it from Guard first**. Only after Guard is 0, then damage reduces Vitality.
+**Guard** is an abstract representation of a character's armor and passive defenses, and it helps absorb damage. Like Vitality, it is a depletable resource. Whenever a character takes damage, **subtract it from Guard first**. Only after Guard reaches 0, then the remaining damage reduces Vitality.
 
-At the beginning of every turn, a character's Guard is replenished to its **Max Guard** value, which for most starting characters, start at 0.
+At the beginning of every turn, if the character's Guard is less than their **Max Guard**, then their Guard is automatically replenished to their Max Guard (i.e. replenished to full).
 
-```
-Max Guard = 0
-```
+Most characters start with **Max Guard of 0**, unless they have the Warrior archetype. Equipping armor or certain masteries may also increase a character's Max Guard. Max Guard gained from different sources are added together.
 
-Equipping armor will increase a character's Max Guard. Certain abilities and masteries may also increase Max Guard. Guard gained from different sources are added together.
+Unlike other stats, a character's **Guard may temporarily exceed Max Guard**. When that happens, it is called **Over-Guard**. A character with Over-Guard will not have their Guard replenished to its Max Guard value at the beginning of the turn (since it would not be less than their Max Guard).
 
-A character's Guard value may temporarily exceed their Max Guard. When that happens, it is called **Over-Guard**. A character with Over-Guard will not have their Guard replenished to its Max Guard value at the beginning of the turn.
+## Ancestry Stats - Speed (SPD), Senses (SEN), and SIZE
 
-> **What Guard stops, and what it doesn't.** Guard absorbs **Vitality damage from attacks** before your Vitality is touched. Guard does **not** absorb: **Strain damage** (mental harm ignores armor and Guard alike); **untyped damage** (falling, drowning, and other environmental harm — these are not attacks); damage from attacks or effects with the **Penetrating** tag (including all damage from **Wracked** conditions); or any damage that is not from an attack. Resistance and weakness apply only to the damage that gets past Guard.
+The character's ancestry archetype determines the following character stats:
 
-## Speed
+**SPD** represents how many spaces (either squares or hexes) a character can travel every time they take the **Move** maneuver. Most ancestries will have values **between 4 to 6**.
 
-Speed (SPD) is a stat representing how many squares (or hexes) a character can travel every time they take the **Move** maneuver. It is determined by the character's **ancestry archetype**, and the value generally ranges between 4 to 6.
+> [!NOTE]
+>
+> Grid-based combat in *Momenta* can be played on either **square** or **hex** maps. For convenience, we will refer to only "spaces" in the rules text when it comes to movement and ranges, but know that it applies to both squares and hexes.
 
-> Combat in Momenta can be played on either **square** or **hex** maps. For convenience, we will refer to only squares in the core rules when it comes to movement, but it is applicable to hexes as well.
+**SEN** represents the effective range in spaces that a character can generally perceive without penalty. Typical values range **between 10-15**.
 
-## Senses
+Lastly, **SIZE** represents how physically big the character is, and most characters will be **some variation of Size 1**. The number in the SIZE stat determines the number of spaces the character occupies on the map.
 
-Senses (SEN) is a stat representing the effective range in squares that a character can generally perceive without penalty. Like SPD, it is also determined by the character's **ancestry archetype**, with typical values ranging between 10-15.
+| SIZE          | Description | Footprint          | Examples               |
+| ------------- | ----------- | ------------------ | ---------------------- |
+| 1T (smallest) | Tiny        | 1 space            | Sprites                |
+| 1S            | Small       | 1 space            | Halflings, Goblins     |
+| 1M            | Medium      | 1 space            | Humans, Elves, Dwarves |
+| 1L            | Large       | 1 space            | Minotaurs, Lizardfolk  |
+| 2             | Huge        | 2x2 spaces         | Ogres, Centaurs        |
+| 3             | Giant       | 3x3 spaces         | Giants                 |
+| 4+ (biggest)  | Gargantuan  | 4x4 spaces or more | Dragons                |
 
-## Size
+## Step 8 - Finishing Touches
 
-Size (SIZE) is a stat representing how big the character is, and is determined by the character's **ancestry archetype**. Most characters will be some variation of Size 1. The number in the SIZE represents the number of squares the character occupies on the map.
+Calculate the character’s derived stats, including Max Vitality, Max Strain, Max Resolve, Max Vigor, Max Guard, and so forth.
 
-| SIZE | Description | Footprint   | Examples               |
-| ---- | ----------- | ----------- | ---------------------- |
-| 1T   | Tiny        | 1 square    | Sprites                |
-| 1S   | Small       | 1 square    | Halflings, Goblins     |
-| 1M   | Medium      | 1 square    | Humans, Elves, Dwarves |
-| 1L   | Large       | 1 square    | Minotaurs, Lizardfolk  |
-| 2    | Huge        | 2x2         | Ogres, Centaurs        |
-| 3    | Giant       | 3x3         | Giants                 |
-| 4+   | Gargantuan  | 4x4 or more | Dragons                |
-
-To determine which of two creatures are **bigger** or **smaller** based on their respective SIZE stat:
-
-```
-(Smaller) 1T < 1S < 1M < 1L < 2 < 3 < 4 (Larger)
-```
+> [!TIP]
+>
+> For Mira, here are her final character stats:
+>
+> | Stat                            | Value | Calculation                                                  |
+> | :------------------------------ | :---- | :----------------------------------------------------------- |
+> | Max Vitality                    | 21    | (BODY + 3) x 3<br />+1 from Half-Elf R1<br />+1 from Warrior R1<br />+1 from Warrior R2 |
+> | Max Strain                      | 5     | MIND + SOUL + 3<br />+1 from Half-Elf R1                     |
+> | Wound Slots                     | 3     | Default starting value                                       |
+> | Burden Slots                    | 3     | Default starting value                                       |
+> | Resolve                         | 8     | SOUL + 8                                                     |
+> | Max Vigor                       | 7     | Default starting value                                       |
+> | Vigor refresh (per turn)        | 4     | 3 + (BODY / 2)                                               |
+> | Max Guard                       | 4     | +2 from Chain Shirt<br />+1 from Warrior R1<br />+1 from Warrior R2 |
+> | SPD                             | 5     | From Half-Elf ancestry archetype                             |
+> | SEN                             | 10    | From Half-Elf ancestry archetype                             |
+> | SIZE                            | 1M    | From Half-Elf ancestry archetype                             |
+> | Equipment - Gear Slots          | 3     | Default starting value                                       |
+> | Equipment - Wondrous Item Slots | 1     | MIND                                                         |
+> | Equipment - Consumable Points   | 2     | Default starting value                                       |
+> | Max Bonds                       | 3     | SOUL + 3                                                     |

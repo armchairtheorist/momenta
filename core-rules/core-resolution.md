@@ -69,7 +69,7 @@ The target of a spell attack can usually oppose the roll with a defense roll.
 
 ### Narrative Rolls
 
-Narrative rolls are action rolls made to resolve narrative actions, and yield one of the five narrative action results (Success with a Bonus, Success, Success at a Cost, Failure, Catastrophic Failure).
+**Narrative rolls** are action rolls made to resolve narrative actions, and yield one of the five narrative action results (Success with a Bonus, Success, Success at a Cost, Failure, Catastrophic Failure).
 
 Most action rolls made during narrative scenes will be narrative rolls, and occasionally the GM may require characters to make narrative rolls during combat scenes as well.
 

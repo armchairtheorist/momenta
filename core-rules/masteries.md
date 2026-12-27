@@ -2,7 +2,7 @@
 
 Masteries represent special abilities, boons, or other beneficial effects that characters can equip as part of their character loadout. Masteries are organized by type and domain:
 
-- **Mastery type** - Either **body**, **mind**, or **soul**, corresponding to the three aspects.
+- **Mastery type** - Either **Body**, **Mind**, or **Soul**, corresponding to the three aspects.
 - **Mastery domain** - A mastery must belong to at least one domain, and some masteries may belong to multiple domains.
 
 Some masteries may also have **prerequisites**, such as a minimum CR or attribute.
@@ -17,12 +17,12 @@ In order for a character to equip a mastery, they must meet the prerequisites (i
 
 Masteries are slotted into **mastery slots**. Mastery slots are typed, and can only equip masteries of the right type. Wildcard mastery slots can contain masteries of any type.
 
-| Mastery Slot Type | How many?                                  |
-| ----------------- | ------------------------------------------ |
-| Body              | BODY aspect value                          |
-| Mind              | MIND aspect value                          |
-| Soul              | SOUL aspect value                          |
-| Wildcard          | 1, plus 1 for every 5 full character ranks |
+| Type     | How many slots?                                         |
+| -------- | ------------------------------------------------------- |
+| Body     | BODY                                                    |
+| Mind     | MIND                                                    |
+| Soul     | SOUL                                                    |
+| Wildcard | 1 + 1 more at every 5 character ranks (CR5, CR10, etc.) |
 
 Some archetype abilities or special equipment may grant you **bonus mastery slots**. These bonus slots will usually come with restrictions on what kind of masteries can be equipped.
 

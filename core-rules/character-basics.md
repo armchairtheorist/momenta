@@ -6,7 +6,7 @@ We will go through the full character creation process and build Mira, the Half-
 
 **Character rank (CR)** represents the overall experience of a character. As characters grow wiser and stronger throughout their adventures, they increase their CR.
 
-The GM decides the **starting CR** of the party, based on the desired **campaign difficulty level**. Most standard "Heroic" campaigns will start at **Character Rank 3 (CR3)**. For a "Cinematic" campaign, the GM may decide to start at **CR5** instead.
+The GM decides the **starting CR** of the party, based on the desired **campaign difficulty level**. Most standard "Heroic" campaigns will start at **character rank 3 (CR3)**. For a "Cinematic" campaign, the GM may decide to start at **CR5** instead.
 
 > [!TIP]
 >

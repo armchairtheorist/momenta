@@ -103,7 +103,7 @@ Every spellcasting archetype grants access to a **basic spell focus**. It has no
 
 Wondrous items are **unique magical items** that grant the wielder special abilities or bonuses. Wondrous items are unlike normal gear, and need to be equipped into a **wondrous item slot**.
 
-Every character has a number of **wondrous item slots equal to their MIND aspect value**. If their MIND is 0, then they are not mentally strong enough to tackle the strain from using a wondrous item.
+Every character has a number of wondrous item slots equal to their **MIND**. If their MIND is 0, then they are not mentally strong enough to tackle the strain from using a wondrous item.
 
 Starting characters don't receive any wondrous items; they are earned and discovered through adventure.
 
