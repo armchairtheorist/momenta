@@ -1,4 +1,4 @@
-# Attributes
+# Attributes and Aspects
 
 Characters have six **attributes**, each representing a different raw ability. Attribute values are whole numbers (minimum 0) that range between 0-6, with 7+ possible for legendary characters.
 

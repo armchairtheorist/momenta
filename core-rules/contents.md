@@ -1,7 +1,7 @@
 - [Introduction](introduction.md)
 
 ## Basic Concepts
-- [Attributes](attributes.md)
+- [Attributes and Aspects](attributes-aspects.md)
 - [Core Resolution](core-resolution.md)
 - [Dice Patterns and Flourishes](dice-patterns-flourishes.md)
 
