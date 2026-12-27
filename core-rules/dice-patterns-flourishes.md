@@ -71,8 +71,15 @@ All characters have the following basic flourishes available by default.
 Scope: Attack rolls
 Trigger: Triple or Quad
 
-Triple - Gain 1 additional success.
-Quad - Gain 2 additional successes.
+Gain 1 additional success on a Triple, and 2 additional successes on a Quad.
+```
+
+```
+[FLOURISH] Effortless Spell
+Scope: Spell rolls
+Trigger: Double
+
+Recover 1 Vigor spent on casting the spell; with 3+ successes, recover 2 Vigor instead. Only Vigor spent on casting the spell can be recovered in this manner.
 ```
 
 ```
@@ -85,15 +92,15 @@ Gain 1 Momentum.
 
 ```
 [FLOURISH] Great Success
-Scope: Action rolls for narrative actions
+Scope: Narrative rolls
 Trigger: Triple, 2+ successes
 
 If the result of the action roll is "Success", then it is upgraded into "Success with a Bonus". If the result of the roll is "Success at a Cost", then it is upgraded into "Success".
 ```
 
 ```
-[FLOURISH] Effortless
-Scope: Action rolls for narrative actions
+[FLOURISH] Resolute Success
+Scope: Narrative rolls
 Trigger: Triple, 2+ successes
 
 If the result of the action roll is "Success" or better, recover 1 Resolve.

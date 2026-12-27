@@ -53,19 +53,25 @@ To resolve an opposition roll:
 
 A strong opposition roll can effectively negate an action roll by zeroing out all of its successes.
 
-## Attack Rolls
+## Types of Action Rolls
+
+### Attack Rolls
 
 **Attack rolls (a.k.a. attacks)** are action rolls made to inflict harm or other undesirable effects on a target.
 
-Usually, the target of the attack can oppose the roll with a defensive measure, which is called a **defense roll**.
+The target of the attack can usually oppose the roll with a defensive measure, which is called a **defense roll**.
 
-## Spell Rolls
+### Spell Rolls
 
 **Spell rolls** are action rolls made when casting a spell. Spell rolls that inflict harm or other undesirable effects on a target are also considered attack rolls.
 
-The target of a spell attack can usually oppose the roll, and the spell will indicate what kind of opposition roll to use.
+The target of a spell attack can usually oppose the roll with a defense roll.
 
-## Luck Rolls
+### Narrative Rolls
+
+Narrative rolls are action rolls made to resolve narrative actions. All action rolls made during narrative scenes are narrative rolls, and occassionally the GM may require characters to make narrative rolls during combat scenes as well.
+
+### Luck Rolls
 
 **Luck rolls (a.k.a. testing your luck)** are action rolls that use the LUCK attribute. Luck rolls are treated differently from other action rolls:
 

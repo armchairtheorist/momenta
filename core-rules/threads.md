@@ -1,67 +1,65 @@
-# Threads and Knowledge
+# Threads
 
-A Thread is a chapter of your character's life, written as a short provenance phrase: *"Raised in the Ashmark War College", "Twenty years keeping ledgers in Varga's counting-house", "Field medic on the Ashen March".* Every hero's mantle is woven from the threads of their past.
+A **thread** is a short phrase that describes a chapter of a character's life, or a particular experience they have. Threads help determine what a character knows, and can also be invoked during narrative rolls to get a bonus to the roll.
 
-Every Thread does **two jobs**:
+All characters begin with **3 threads**, which must be written during character creation. Threads can be anything, and has to be ratified by the GM.
 
-1. **Knowledge** - a character should simply *know* what someone who lived that chapter would reasonably know.
-2. **Action rolls** - a relevant Thread can be invoked to improve an action roll (see **Narrative Actions**).
+> [!TIP]
+>
+> Some good examples of threads:
+>
+> - "*Graduated top of class from the Ashmark War College*"
+> - "*Hired to catch casino cheaters with a keen eye for detail*"
+> - "*Trained as an animal handler in a traveling circus*"
 
-## Thread Guidelines
+> [!IMPORTANT]
+>
+> What makes a good thread?
+>
+> 1. **There is a story behind it.** The GM can ask the player how the character aquired the thread, and there should be a backstory supporting it. While "*Never forgets a face*" may pass as a thread, a better thread would be: "*Spent ten years matching faces to ledgers in Varga's counting house.*"
+> 2. **Big enough to recur, small enough to have gaps.** Threads should not be relevant in all situations. If it seems like a thread can be invoked for every narrative roll (e.g. "*All-knowing demigod*"), then the GM should require that the focus of the thread be made narrower.
+> 3. **Superlatives and detail add flavor.** "*The best baker in Eastville*" is more interesting to roleplay instead of "*Expert baker*".
+> 4. **It is related to the concept line.** Threads should be chosen to flesh out the backstory of the character concept.
 
-Characters begin with **3 Threads**, each ratified by the GM against this test:
+## Earned Threads
 
-1. **A story lives behind it.** The GM can ask *"how did you come by that?"* and the answer is a story, not a shrug. Trait-shaped Threads are legal if they have roots: *"Never forgets a face"* passes when the answer is *"twenty years matching faces to ledgers in Varga's counting-house."*
-2. **Big enough to recur, small enough to have gaps.** If you can't name three adjacent things it *doesn't* cover, it's too broad. "*Warrior*" fails; "*Raised in the Ashmark War College*" knows tactics and drill but not sailing, poison, or courts.
-3. **Superlatives are flavor.** "*The best baker in East Swineland*" adds the same +2d bonus as just "*a baker*", but the former is infinitely more interesting to roleplay, and should be encouraged.
-4. **Is it compatible with the concept line?** Threads should be chosen to flesh out the backstory of the character concept, and not just for mechanical optimization of narrative play.
+Threads can be **earned** throughout the course of adventuring in two ways:
 
-## Gaining Threads
-
-Threads are **earned** through the following:
-
-- **Completing a Personal Project** aimed at gaining a new Thread. The time spent on the project clock *is* the story of how you came by this new experience.
-- **GM reward at a defining story beat**. This can either be awarded to individual characters, or given as a shared award to the whole party that lived through a defining experience in the game (i.e., *"Survived the Sorrowmaw"*).
+- Completing a personal project during downtime.
+- GMs may choose to reward threads to characters upon the completion of a defining story beat. This can either be awarded to individual characters, or given as a shared award to the whole party (e.g. *"Survived Sorrowmaw, the ancient dragon"*).
 
 > [!NOTE]
-> For calibration purposes, we should expect roughly **one new Thread per tier of play**. As characters advance and grow and become richer in their experiences, each Thread should be worth a little less than the last.
+>
+> For calibration purposes, the GM should target for every character to gain **1-2 new threads per tier of play**.
 
 ## Rewriting Threads
 
-Threads cannot be retrained, swapped, or refunded; you cannot retrain your past. However, with GM consent, a player may propose to **editorially rewrite** a Thread that isn't working at the table into something else that is more usable.
+Once earned, threads cannot be retrained. However, if a player feels that a thread is not working, they can propose to **rewrite** a thread into something else that is more usable, with the GM's consent.
 
+## What a Character Knows
 
+Action rolls are generally not required for knowledge checks. Instead, the GM will make a simple determination on the fly on what the character's knowledge level is for any subject in the world:
 
-## Knowledge and Languages
+- **Expert** - a character is an expert in a subject if they have a thread that plausibly justifies it.
+- **Familiar** - a character may not have an applicable thread, but their concept line plausibly provides the character with exposure to the subject.
+- **Unfamiliar** - otherwise, a character does not know any more about this subject than anyone else.
 
-In Momenta, there are generally no rolls required for knowledge checks. For every subject matter in the world, the GM will make a simple determination based on the character's knowledge level:
+**Languages are governed by the same framework**; all characters are assumed to be an expert in **Common**, which represents the prevalent language that almost everyone speaks in the world. All other languages that exist in the world are treated as separate subjects.
 
-- **Expert** - a character can be considered an expert in a subject if they have a Thread that reasonably covers it.
-- **Familiar** - a character may not have an applicable Thread, but their concept line and backstory plausibly provides the character with exposure to the subject.
-- **Unfamiliar** - a character does not know any more about this subject than anyone else in the world would.
+Specialized knowledge or languages could also be granted from specific archetypes or masteries.
 
-Languages are governed by the same framework; all characters are assumed to be Expert in **Common**, which represents the prevalent language that almost everyone speaks in the world. For additional languages, it will depend on the character's Threads and concept line.
+## Building Mira // Step 6 - Write Threads
 
-Specialized knowledge or languages could also be granted from archetypes or masteries.
-
-Action rolls that require clear language understanding may suffer a penalty if the GM adjudicates that there is some kind of language barrier in place.
-
-| Barrier                                            | Penalty                        |
-| -------------------------------------------------- | ------------------------------ |
-| Partial barrier                                    | -1d                            |
-| Full barrier                                       | -2d                            |
-| Language-bound task without any language knowledge | GM may rule task as impossible |
-
-
-
-## Write Threads
-
-**Step 8** - The character starts out with 3 Threads, representing different chapters of the character's life, and each written as a short provenance phrase. The Threads should be plausibly aligned with the character's concept line.
+The character writes their 3 starting threads, based on their character concept line.
 
 > [!TIP]
-> Based on Mira's concept line, she has three Threads representing her backstory before becoming an adventurer:
 >
-> 1. "Raised in the Pearl Court of Exantria"
-> 2. "Last student of the crown blademaster, Maestro Corvine"
-> 3. "Three years on the smugglers' roads under a false name"
+> Based on Mira's concept line, she has three threads representing her backstory before she became an adventurer:
+>
+> 1. "*Raised in the Pearl Court of Exantria*"
+> 2. "*Last student of the crown blademaster, Maestro Corvine*"
+> 3. "*Three years on the smugglers' roads under a false name*"
 
+------
+
+Next, we will decide what [bonds](bonds.md) Mira should have.

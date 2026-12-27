@@ -14,7 +14,7 @@ The GM decides the **starting CR** of the party, based on the desired **campaign
 
 ## Building Mira // Step 1 - Name and Concept Line
 
-Every character starts out with a **name**, and an one-sentence description of their character concept which is called the **concept line**. The concept line helps determine what kind of knowledge the character possesses, and also acts as a reference anchor for the rest of the character creation process.
+Every character starts out with a **name**, and an one-sentence description of their character concept which is called the **concept line**. The concept line helps determine what a character knows, and acts as a reference anchor for the rest of the character creation process.
 
 > [!TIP]
 >
