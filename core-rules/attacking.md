@@ -157,3 +157,13 @@ In addition, any creatures that are within the area of effect are affected, even
 Some weapons may have their damage type tag listed as **X/Y**. This means that for every attack, the weapon may either be of damage type X or damage type Y, but never both at the same time. The choice is made by the attacker when the attack is being made.
 
 Example: A magical rapier of fire may have its damage type listed as **Slashing/Piercing, Fire**. This means that for every attack, the attacker can decide whether the attack should be a Slashing attack or a Piercing attack. Regardless, the attack will always carry the Fire damage type.
+
+
+
+#### Improvised Weapons
+
+If the combat scene requires the character to use an improvised weapon, the GM will choose an existing weapon as a template that best matches the nature of the improvised weapon. Improvised weapons behave exactly like the chosen weapon template, but it deals **half damage** (minimum 1).
+
+A character can at most be using/holding one improvised weapon at a time (doesn't take up gear slots).
+
+Superheavy weapons cannot be used as templates for improvised weapons.

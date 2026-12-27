@@ -52,14 +52,6 @@ Explanation:
 >
 > For a full list of available weapons, refer to the [Weapons Catalog](../catalog/equipment/weapons.md).
 
-#### Improvised Weapons
-
-If the combat scene requires the character to use an improvised weapon, the GM will choose an existing weapon as a template that best matches the nature of the improvised weapon. Improvised weapons behave exactly like the chosen weapon template, but it deals **half damage** (minimum 1).
-
-A character can at most be using/holding one improvised weapon at a time (doesn't take up gear slots).
-
-Superheavy weapons cannot be used as templates for improvised weapons.
-
 #### Unarmed Attack
 
 By default, all characters will have the **Unarmed Attack** weapon always equipped. This does not take up any gear slots.
@@ -137,13 +129,14 @@ By default, all characters have access to **common consumables**. As characters 
 
 ## Disabling Equipment
 
-There could be abilities or events that cause a character's equipment to be disabled. Disabled equipment still resides on the character sheet, but they do not grant any passive benefits, and cannot be used until the cause of the disabling is rectified:
+Sometimes, a character's equipment may become disabled. Disabled equipment still resides on the character sheet, but they do not grant any passive benefits, and cannot be used until the cause of the disabling is rectified:
 
 - Disabled **weapons** cannot be used for attacks or to deflect.
 - Disabled **armor** does not offer its protection effect any more. However, the armor penalty (if any) still applies.
 - A disabled **spell focus** does not count towards a spellcaster having a spell focus equipped anymore (-1d penalty on spellcasting rolls).
 - Disabled **wondrous items** do not grant their active nor passive benefits anymore.
-- If something causes a character's **consumables** to be disabled, they mark off a consumable point.
+
+If something causes a character's **consumables** to be disabled, they just mark off and lose a consumable point.
 
 ## Building Mira // Step 5 - Choose Equipment
 
