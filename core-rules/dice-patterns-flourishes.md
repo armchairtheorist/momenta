@@ -85,7 +85,7 @@ Gain 1 Momentum.
 
 ```
 [FLOURISH] Great Success
-Scope: Action rolls during narrative scenes
+Scope: Action rolls for narrative actions
 Trigger: Triple, 2+ successes
 
 If the result of the action roll is "Success", then it is upgraded into "Success with a Bonus". If the result of the roll is "Success at a Cost", then it is upgraded into "Success".
@@ -93,7 +93,7 @@ If the result of the action roll is "Success", then it is upgraded into "Success
 
 ```
 [FLOURISH] Effortless
-Scope: Action rolls during narrative scenes
+Scope: Action rolls for narrative actions
 Trigger: Triple, 2+ successes
 
 If the result of the action roll is "Success" or better, recover 1 Resolve.

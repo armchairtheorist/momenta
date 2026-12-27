@@ -145,7 +145,7 @@ There could be abilities or events that cause a character's equipment to be disa
 - Disabled **wondrous items** do not grant their active nor passive benefits anymore.
 - If something causes a character's **consumables** to be disabled, they mark off a consumable point.
 
-## Step 5 - Choose Equipment
+## Building Mira // Step 5 - Choose Equipment
 
 The character can pick gear to fill out their 3 starting gear slots. The gear that they can choose is based on what their chosen archetypes provide access to.
 

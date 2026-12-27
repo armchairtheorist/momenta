@@ -59,6 +59,12 @@ A strong opposition roll can effectively negate an action roll by zeroing out al
 
 Usually, the target of the attack can oppose the roll with a defensive measure, which is called a **defense roll**.
 
+## Spell Rolls
+
+**Spell rolls** are action rolls made when casting a spell. Spell rolls that inflict harm or other undesirable effects on a target are also considered attack rolls.
+
+The target of a spell attack can usually oppose the roll, and the spell will indicate what kind of opposition roll to use.
+
 ## Luck Rolls
 
 **Luck rolls (a.k.a. testing your luck)** are action rolls that use the LUCK attribute. Luck rolls are treated differently from other action rolls:
