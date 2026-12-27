@@ -122,11 +122,3 @@ To determine which of two creatures are **bigger** or **smaller** based on their
 ```
 (Smaller) 1T < 1S < 1M < 1L < 2 < 3 < 4 (Larger)
 ```
-
-## Threads and Bonds
-
-**Threads** are chapters of a character's life; **Bonds** are the relationships a character develops through play. Both are used mainly in narrative play, and strong Bonds change what characters can do in combat. See **Threads and Knowledge** and **Bonds**.
-
-```
-Max Bonds = SOUL + 3
-```

@@ -23,18 +23,19 @@ Momentum **persists across interludes** within a mission and is **reset to 0 at 
 
 ## Gaining Momentum
 
-| Achievement                                                  | Momentum                |
-| ------------------------------------------------------------ | ----------------------- |
-| Defeat a **Grunt** or **Regular** enemy                      | none                    |
-| Defeat an **Elite** enemy                                    | +1                      |
-| Defeat a **Champion** enemy                                  | +2                      |
-| Defeat a **Nemesis** enemy                                   | +3                      |
-| Finish an encounter by achieving the **main encounter objective** | +3                      |
-| Achieve a **side encounter objective** (i.e., encounter challenge) | +1                      |
-| Perform a **cinematic or heroic act** that swings the combat in the Allies' favor | +1 (GM discretion)      |
-| Inflict the **Broken** condition on an enemy                 | +1                      |
-| Remove the **Defeated** or **Lost** condition from an ally   | +1                      |
-| The party successfully overcomes a **narrative challenge** during an **interlude** | +1 / +2 (GM discretion) |
+| Achievement                                                  | Momentum                         |
+| ------------------------------------------------------------ | -------------------------------- |
+| Defeat a **Grunt** or **Regular** enemy                      | none                             |
+| Defeat an **Elite** enemy                                    | +1                               |
+| Defeat a **Champion** enemy                                  | +2                               |
+| Defeat a **Nemesis** enemy                                   | +3                               |
+| Finish an encounter by achieving the **main encounter objective** | +3                               |
+| Achieve a **side encounter objective** (i.e., encounter challenge) | +1                               |
+| Perform a **cinematic or heroic act** that swings the combat in the Allies' favor | +1 (GM discretion)               |
+| Inflict the **Broken** condition on an enemy                 | +1                               |
+| Remove the **Defeated** or **Lost** condition from an ally   | +1                               |
+| The party successfully overcomes a **narrative challenge** during an **interlude** | +1 / +2 (GM discretion)          |
+| Roll 4+ successes on an action roll                          | +1, once per character per scene |
 
 Other archetype abilities or masteries may also grant additional ways to gain Momentum.
 

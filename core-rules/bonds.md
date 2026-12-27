@@ -1,76 +1,77 @@
 # Bonds
 
-A **Bond** is a relationship that has become a part of who you are, written as a freeform descriptor, nurtured through play, and strong enough to change what you can do. If Threads are considered chapters and lived experiences of your past, Bonds are the chapters and new experiences still being written.
+A **bond** represents the relationship that a player character has with another character, either a **fellow player member** or a **named NPC of consequence**. Having a strong bond with another character unlocks mechanical benefits for both combat scenes and narrative scenes. Bonds are **one-directional** (your bond target may not hold you in the same regard), but in the case when both sides of a relationship hold bonds toward each other at a high enough intensity, they unlock unique abilities and benefits.
 
-## Holding Bonds
+The **maximum number of bonds** a character can hold at any given time is determined by their SOUL:
 
-- You can hold up to your **Max Bonds** at a time (see **Characters at a Glance**).
-- Bonds represent relationships between the player character and another **character**, either a fellow PC, or a named NPC of
-  consequence (for enemies, only **Champion** and **Nemesis**-class villains should qualify). With GM approval, a Bond may instead target an **institution**, **place**, or even a **treasured object** (e.g., a fallen kingdom, a father's sword).
-- Bonds are **one-directional**. Your Bond toward someone is yours alone, and may not be reciprocated. In the case when both sides of a relationship hold Bonds toward each other at a high enough intensity, they may unlock new abilities and benefits.
-- During character creation, you start with **3 Strands** (see below) to allocate across any number of Bonds, subject to the GM's approval of targets.
+- Max Bonds = SOUL + 3
 
-> **GM Note:** While not mandatory, it is highly encouraged that at least one of the starting Bonds is towards a fellow party member.
+## Writing Bonds
 
-## Describing Bonds
+Bonds are written as a short phrase, similar to how threads are written. A bond will name what the relationship is in the character's own terms. Bonds can be built on affection, loyalty, rivalry, mistrust, or anything in between.
 
-Every Bond is described with a **freeform descriptor**, written like a Thread: a short phrase naming what this relationship is, in your character's own terms. There is no fixed list of Bond types. Whenever certain abilities care about a Bond's *flavor*, apply the Threads fiction-first test: if the descriptor plausibly qualifies, it qualifies.
+Unlike threads, bonds do not need to be ratified by the GM, and the player can be as creative as they want in describing their character's relationship with other characters. However, when bonds are invoked for mechanical benefits, the player will need to explain how the bond applies, and the GM will need to adjudicate.
 
-Some example Bond descriptors:
+> [!TIP]
+>
+> Some good examples of bonds:
+>
+> - A character's bond towards a villain NPC - "*My one and only rival, and the only one allowed to beat me.*"
+> - A character's bond towards a feline party member - "*I find her cat ears cute, and I'm curious about her kind.*"
+> - A character's bond towards the leader of their party - "*He saved my life, and I owe him my loyalty.*"
+>
 
-- Towards a character - "My one and only rival, and the only one allowed to beat me."
-- Towards a character - "I find her cat ears cute, and I'm curious about her kind."
-- Towards a treasured object - "I must protect this sword at all costs; the fate of my kingdom depends on it."
+## Bond Intensity
 
-Bonds can be built on affection, loyalty, rivalry, mistrust, or anything in between. The rules treat them all the same — the fiction is what differs. Whenever you invoke a Bond, you explain how it applies, and the GM adjudicates whether the explanation holds.
+Each bond is measured by its **intensity**, and it grows by accumulating **strands**. When describing bonds, you can say either **Bond 2** or **Rooted Bond**, which is equivalent in meaning. By default, every character has Bond 0 towards everyone else, which means no bond is in place.
 
-## Growing a Bond
-
-Bonds are measured by their intensity level, and they grow by accumulating **Strands**. By default, a Bond intensity of 0 means that there is no Bond in place.
-
-| Intensity       | Total Strands Needed | Description                                                  |
-| --------------- | -------------------- | ------------------------------------------------------------ |
-| 1 - Fleeting    | 1                    | You may invoke the Bond (instead of a Thread) for a **Momentous Development** if you can explain how the Bond applies. You may also **Invoke** the Bond on action rolls, in narrative play or in combat, by spending 1 Resolve (see **Bonds in Combat**). |
-| 2 - Rooted      | 3                    | You may **Assist** the target's narrative rolls without having a relevant Thread. You can also choose to **Carry** them during **group rolls**. You gain the **Stay With Me!** maneuver toward the target (see **Bonds in Combat**). |
-| 3 - Enduring    | 6                    | For the purposes of determining whether your character possesses knowledge, you are considered to be **Familiar** with all subject matters central to the target's life or existence. If two characters hold **mutual Bond 3** toward each other, they may perform **Tandem Maneuvers** during combat. |
-| 4 - Profound    | 10                   | You and the target (if it is a creature, or any other entity that can reasonably communicate) can communicate simple intentions without needing to speak or verbalize within SEN distance (GM adjudicates on what is considered a simple intention). If two characters hold **mutual Bond 4** toward each other, they may perform **Combo Limit Breaks**, and gain the **Come Back to Me!** maneuver toward each other (see **Bonds in Combat**). |
-| 5 - Unbreakable | 15+                  | Unbreakable Bonds no longer count towards the maximum number of Bonds that a character can hold. In addition, whenever you **Assist** on an action roll and the result is a Catastrophic Failure, it will resolve as a Failure instead. Some **Combo Limit Breaks** may require **Bond 5** as a prerequisite. |
-
-When describing Bonds, you can say a **Bond 2** or a **Rooted Bond**, which mean the same thing.
-
-Once a Bond becomes an **Unbreakable Bond**, it no longer counts towards the maximum number of Bonds that a character can hold.
+| Intensity       | Cumulative Strands | Benefits                                                     |
+| --------------- | ------------------ | ------------------------------------------------------------ |
+| 1 - Fleeting    | 1                  | The bond can be **invoked** for a narrative roll by spending 1 Resolve, **adding 1 success** to the roll.<br /><br />The bond can be used for a **Momentous Development** instead of a thread. |
+| 2 - Rooted      | 3                  | The character can **Carry** their bond target during **group narrative rolls**.<br /><br />The character gains the **Stay With Me!** maneuver which can be used on their bond target during combat scenes. |
+| 3 - Enduring    | 6                  | The character is considered to be at least **Familiar** with any subject that is central to the bond target's life or existence.<br /><br />If two characters hold **mutual Bond 3**, they may perform **Tandem Maneuvers** during combat scenes. |
+| 4 - Profound    | 10                 | The character and the bond target can **communicate simple intentions** without needing to speak or verbalize, as long as they can visually see each other (GM adjudicates on what is considered a simple intention).<br /><br />If two characters hold **mutual Bond 4**, they may perform **Tandem Limit Breaks** during combat scenes. <br /><br />If two characters hold **mutual Bond 4**, they also gain the **Come Back to Me!** maneuver which can be used on each other during combat scenes. |
+| 5 - Unbreakable | 15+                | The bond **no longer count towards the maximum number of bonds** that a character can hold.<br /><br />Some **Tandem Limit Breaks** require **mutual Bond 5** as a prerequisite. |
 
 ## Earning Strands
 
+Strands are earned whenever opportunities to strengthen the bond between the character and the bond target occur.
+
 | Situation                                                    | Strands                 |
 | ------------------------------------------------------------ | ----------------------- |
-| A **Bond Vignette** interlude scene that resolves meaningfully with the Bond target | +1                      |
-| A **Bond Montage** downtime action that resolves meaningfully with the Bond target | +2                      |
-| A **major story event** that centers the relationship between you and the Bond target: a rescue, betrayal, secret shared, promise kept or broken, realization, etc. | +1 / +2 (GM discretion) |
-| A **defining combat moment** between you and the Bond target: they save your life; you fall defending them; you finally wound your sworn enemy, etc. | +1 / +2 (GM discretion) |
+| Completing a **Vignette** involving the bond target which resolves meaningfully. | +2                      |
+| Completing a **story event** that centers around the relationship between you and the bond target. | +1 / +2 (GM discretion) |
+| A **defining combat moment** happens between you and the bond target (e.g. they save your life, you fall defending them, you finally wound your sworn enemy, etc.) | +1 / +2 (GM discretion) |
+| Failing to release a bond (GM adjudication).                 | +1                      |
 
 ## Changing Bond Intensity
 
-Whenever a character earns enough Strands to rank-up their Bond intensity with a target, the GM may wish to play out a **narrative scene** to describe or explain why the Bond has ranked-up.
+Bond intensity grows as strands are accumulated towards that bond.
 
-Similarly, there could be situations where a **Bond is strained** (usually as a consequence from narrative play). If that happens, the **Bond intensity decreases by 1**, and the character's number of Strands are adjusted to the minimum value of the new intensity level (Example: Going from Bond 4 to Bond 3 will reset the Strands value to 6).
+**Bonds can also become strained**, usually as a consequence from narrative play. If the GM decides that a bond is strained, then the **bond intensity decreases by 1**, and the number of cumulative strands are re-adjusted to the minimum value of the new intensity level. Any strands lost in this manner are lost permanently.
 
-Also, each time a Bond changes its intensity, its holder may rewrite the descriptor in a way that befits the fiction and represents the increased (or decreased) intensity, For example, "Rival" may become "Rival I'd bleed for".
+> [!TIP]
+>
+> Going from Bond 4 to Bond 3 will reset the number of cumulative strands for that bond back to 6.
+
+Each time a bond changes its intensity, its holder may rewrite the bond in a way that befits the fiction and represents the increased or decreased intensity (e.g. "*Rival*" may become "*Rival I'd bleed for*").
 
 ## Releasing Bonds
 
-If the number of Bonds you are holding is already at max, and a new one demands room, you may **release** a bond at any time. Released Bonds lose all accumulated Strands, and they are not refunded to the player. Releasing a **Bond 3 or higher** will require a **narrative scene**, where the character describes or explains why their perspective or feelings have changed.
+A character may choose to **release a bond** at any time. Released bonds lose all accumulated strands permanently. If a character is releasing a **Bond 3+**, the GM may require the character to play out a Vignette, where the character describes or explains why their perspective or feelings have changed. If the Vignette doesn't resolve meaningfully, the GM may disallow the bond to be released ("*my feelings for her are just too strong to simply forget*"), and instead the bond gains +1 strand.
 
-Releasing an **Unbreakable Bond** is a defining story beat, the kind of scene a campaign is remembered by. The name is a dare, not a rule (especially since Unbreakable Bonds no longer count towards the maximum number of Bonds that a character can hold).
+Releasing an **Unbreakable Bond** is a defining story beat, the kind of scene a campaign is remembered by.
 
+## Step 7 - Choose Bonds
 
-
-## Choose Bonds
-
-**Step 9** - The character can allocate 3 Strands across any number of Bonds, subject to the GM's approval of targets.
+During character creation, characters start with **3 strands** to allocate across any number of bonds. While not mandatory, it is highly encouraged that at least one of the starting bonds is towards a fellow party member.
 
 > [!TIP]
-> Mira will allocate all 3 Strands towards a Bond with Kira:
 >
-> - Bond 2 (Kira) - "I am forever indebted to him for saving my life during a moment of my weakness."
+> Mira will allocate all 3 strands towards a bond with Kira. 3 strands will automatically start the bond off at Bond 2 (Rooted). The bond is written as follows:
+>
+> - Bond 2 towards Kira - "*I am forever indebted to him for saving my life during a moment of my weakness.*"
 
+------
+
+Finally, it's time to put the finishing touches on Mira's character and fill in the rest of her [character stats](charact).

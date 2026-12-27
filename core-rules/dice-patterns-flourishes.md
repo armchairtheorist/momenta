@@ -83,14 +83,6 @@ Recover 1 Vigor spent on casting the spell. This flourish can only be applied on
 ```
 
 ```
-[FLOURISH] Turning Point
-Scope: Action rolls
-Trigger: Double, 4+ successes
-
-Gain 1 Momentum.
-```
-
-```
 [FLOURISH] Great Success
 Scope: Narrative rolls
 Trigger: Triple, 2+ successes
