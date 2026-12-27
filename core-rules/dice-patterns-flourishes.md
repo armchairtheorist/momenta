@@ -6,40 +6,40 @@ Besides counting successes when rolling, **dice patterns** that emerge from the 
 - **Triple** - three dice showing the same value.
 - **Quadruple (Quad for short)** - four dice showing the same value.
 
-Some special abilities may also define their own special dice patterns.
+Special abilities may also define their own unique dice patterns.
 
 ## Triggering Flourishes
 
-To trigger a flourish, individual die values from the rolled dice pool are **assigned to a dice pattern**. All dice in the dice pool are eligible to be assigned, including spark dice. However, each die in the pool can only be assigned to a single pattern, which triggers a single flourish.
+To trigger a flourish, individual die values from the dice pool are **assigned to a dice pattern**. All dice in the pool are eligible to be assigned, including spark dice. Each die in the pool can only be assigned to a single pattern, which triggers a single flourish.
 
 > [!TIP]
 >
-> Mira rolls an attack, and she has the following flourishes available at her disposal:
+> Mira has these flourishes at her disposal:
 >
-> - Critical Hit, which triggers on a triple.
-> - Venom Strike, which also triggers on a triple.
-> - Distracting Strike, which triggers on a double.
+> - Critical Hit, which triggers on a Triple.
+> - Venom Strike, which also triggers on a Triple.
+> - Distracting Strike, which triggers on a Double.
 >
-> If she rolls 5d6 with the following values: `2`, `3`, `5`, `5`, `5`
+> Mira makes a 5d6 attack roll which yields: `2`, `3`, `5`, `5`, `5`.
 >
-> - She can trigger Distracting Strike using the double (`5`, `5`).
-> - Or she can trigger either Critical Hit or Venom Strike using the triple (`5`, `5`, `5`). However, she cannot trigger both, since every assigned pattern can only trigger a single flourish.
-> - Similarly, if she chooses to trigger Distracting Strike, she will not be able to trigger either of the other two flourishes. Essentially, she is choosing to use the double and forgo the triple.
+> - She can trigger Distracting Strike using the Double (`5`, `5`).
+> - Or she can trigger either Critical Hit or Venom Strike using the Triple (`5`, `5`, `5`). But she can't trigger both, since every assigned pattern can only trigger a single flourish, and there is only one Triple.
+> - If she chooses to trigger Distracting Strike instead, she can't trigger either of the other two, since she is choosing the Double over the Triple.
 >
 
-The same flourish can be applied multiple times to a single action roll, as long as there are enough assigned patterns.
+The same flourish can be applied multiple times to a single action roll, as long as there are enough assigned patterns, and the flourish doesn't forbid it.
 
 > [!TIP]
 >
-> A 5d6 roll of `1`, `1`, `4`, `5`, `5` results in two doubles, and a flourish triggered by a double pattern can be applied twice, unless the flourish says otherwise.
+> 5d6 dice pool yields: `1`, `1`, `4`, `5`, `5`.
+>
+> There are two Doubles, and a flourish triggered by a Double can be applied twice here, unless the flourish description says otherwise.
 
-Triggering of flourishes is always optional. If multiple flourishes are triggered and the ordering matters, then the player can **choose the order** that the flourishes take effect.
-
-Flourishes do not apply to dice pools with 0 dice.
+Triggering flourishes is optional. If multiple flourishes trigger on a single roll, and the sequence of the flourishes triggering matters, then the player can **choose the order** that the flourishes take effect. Flourishes do not apply to dice pools with 0 dice or fewer.
 
 > [!NOTE]
 >
-> Here are the reference probabilities for different dice patterns to appear based on dice pool sizes, factoring in spark dice:
+> Reference probabilities for different dice patterns based on dice pool sizes, factoring in spark dice:
 >
 > | Pool | Double | Triple | Quad |
 > | ---- | ------ | ------ | ---- |
@@ -54,17 +54,17 @@ Flourishes do not apply to dice pools with 0 dice.
 > | 8d6  | 100%   | 88%    | 35%  |
 >
 
-## Trigger Requirement
+## Trigger Requirements
 
-By default, a flourish can only be triggered if the action roll itself results in **1+ success**. This is in addition to meeting the dice pattern requirement for triggering the flourish.
+A flourish can only be triggered if the action roll itself results in **1+ success**. Some flourishes may specify a higher number of successes required for triggering.
 
-Some flourishes may specify a higher number of successes that is required for the flourish to trigger.
+Trigger requirements are checked **after resolving opposition rolls**, so a strong opposition roll may prevent even a large dice pool from triggering any flourishes.
 
-Trigger requirements are checked **after resolving opposition rolls**. Successes gained from one flourish count toward the trigger requirements of any flourish triggered after it.
+If a flourish adds additional sucesses to the action roll (e.g. Critical Hit), the successes gained **count toward trigger requirements** of any flourish triggered after it.
 
 ## Basic Flourishes
 
-All characters have the following basic flourishes available by default.
+All characters have the following basic flourishes available. Other flourishes can be acquired through archetypes, masteries, and other special abilities.
 
 ```
 [FLOURISH] Critical Hit
@@ -97,5 +97,3 @@ Trigger: Triple, 2+ successes
 
 If the result of the action roll is "Success" or better, recover 1 Resolve.
 ```
-
-Other flourishes may be acquired through archetypes, masteries, and other special abilities.
