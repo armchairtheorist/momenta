@@ -1,23 +1,56 @@
 # Attributes
 
-Every character has six **attributes**, each representing a different raw ability of the character. Attribute values are whole numbers that usually range between 0-6, with values of 7+ possible for high-powered or legendary characters. Attribute values cannot be lower than 0.
+Characters have six **attributes**, each representing a different raw ability. Attribute values are whole numbers (minimum: 0) that range between 0-6, with 7+ possible for legendary characters.
 
-| Attribute           | Description                           | What it affects                                              |
-| ------------------- | ------------------------------------- | ------------------------------------------------------------ |
-| POW<br />(Power)    | Raw physical force                    | Attacks with heavy and forceful weapons, feats of strength   |
-| AGI<br />(Agility)  | Speed and precision of movement       | Attacks with light and ranged weapons, Dodge, balance, reflexes, manual dexterity |
-| REA<br />(Reason)   | Mental horsepower                     | Spellcasting (Scholars), logic, study, solving puzzles       |
-| INS<br />(Insight)  | Awareness and intuition               | Spellcasting (Channelers), noticing and sensing things, reading people |
-| PRE<br />(Presence) | Force of personality asserted outward | Commanding, deceiving, intimidating or persuading others, shaking off fear |
-| LUCK                | Fortune's lean                        | Testing your luck                                            |
+**POW (Power)**
 
-Besides the six attributes, every character also has three **aspects**, the foundations that everything else about them is built on. The value of each aspect is the sum of its two corresponding attributes.
+- Represents **raw physical force**.
+- Used for attacks with heavy and forceful weapons; feats of strength.
 
-| Aspect | Derived from | What it affects                                         |
-| ------ | ------------ | ------------------------------------------------------- |
-| BODY   | POW + AGI    | Vitality, Vigor refresh, Body mastery slots             |
-| MIND   | REA + INS    | Strain, Surges, wondrous item slots, Mind mastery slots |
-| SOUL   | PRE + LUCK   | Strain, Momentum, Resolve, bonds, Soul mastery slots    |
+**AGI (Agility)**
+
+- Represents **speed and precision of movement**.
+- Used for attacks with light and ranged weapons; Dodge; balance; reflexes; manual dexterity.
+
+**REA (Reason)**
+
+- Represents **mental horsepower**.
+
+- Used for spellcasting; logical deduction; solving puzzles; studying and learning things.
+
+**INS (Insight)**
+
+- Represents **awareness and intuition**.
+- Used for spellcasting; noticing and sensing things; reading people.
+
+**PRE (Presence)**
+
+- Represents **force of personality asserted outwards**.
+- Used for commanding, deceiving, intimidating, or pursuading others; shaking off fear.
+
+**LUCK**
+
+- Represents **fortune's lean**.
+- Used for testing one's luck; tempting fate.
+
+------
+
+Characters also have three **aspects**, representing the foundation that everything else about them is built on.
+
+**BODY**
+
+- Derived from: **POW + AGI**.
+- Affects Vitality; Vigor; Body mastery slots.
+
+**MIND**
+
+- Derived from: **REA + INS**.
+- Affects Strain; Surges; Wonderous Items; Mind mastery slots.
+
+**SOUL**
+
+- Derived from: **PRE + LUCK**.
+- Affects Strain; Momentum; Resolve; Bonds; Soul mastery slots.
 
 > [!TIP]
 >
