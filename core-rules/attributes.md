@@ -35,7 +35,7 @@ Characters have six **attributes**, each representing a different raw ability. A
 
 ------
 
-Characters also have three **aspects**, representing the foundation that everything else about them is built on.
+Characters also have three **aspects**, representing the three foundational pillars that everything about them is built on.
 
 **BODY**
 
@@ -54,4 +54,4 @@ Characters also have three **aspects**, representing the foundation that everyth
 
 > [!TIP]
 >
-> A character with POW 2 and AGI 1 has BODY 3.
+> A character with **POW 2** and **AGI 1** will have **BODY 3**.
