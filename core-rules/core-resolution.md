@@ -31,7 +31,7 @@ If a dice pool results in rolling 0 dice or fewer:
 
 Every **6 that is rolled** counts as a success, and it also "sparks" - **roll one additional d6**, called a **spark die**, and add it to the dice pool. A spark die that shows a 6 will spark again, so a lucky roll can keep going.
 
-Spark dice apply to every action roll, but it does not apply to action rolls that have a dice pool with 0 dice or fewer.
+Spark dice apply to every action roll, but they do not apply to action rolls that have a dice pool with 0 dice or fewer.
 
 > [!TIP]
 >

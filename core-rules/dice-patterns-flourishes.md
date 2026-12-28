@@ -60,7 +60,7 @@ A flourish can only be triggered if the action roll itself results in **1+ succe
 
 Trigger requirements are checked **after resolving opposition rolls**, so a strong opposition roll may prevent even a large dice pool from triggering any flourishes.
 
-If a flourish adds additional sucesses to the action roll (e.g. Critical Hit), the successes gained **count toward trigger requirements** of any flourish triggered after it.
+If a flourish adds successes to the action roll (e.g. Critical Hit), the successes gained **count toward trigger requirements** of any flourish triggered after it.
 
 ## Basic Flourishes
 

@@ -15,7 +15,6 @@ Characters have six **attributes**, each representing a different raw ability. A
 **REA (Reason)**
 
 - Represents **mental horsepower**.
-
 - Used for spellcasting; logical deduction; solving puzzles; studying and learning things.
 
 **INS (Insight)**
@@ -26,12 +25,12 @@ Characters have six **attributes**, each representing a different raw ability. A
 **PRE (Presence)**
 
 - Represents **force of personality asserted outwards**.
-- Used for commanding, deceiving, intimidating, or pursuading others; shaking off fear.
+- Used for commanding, deceiving, intimidating, or persuading others; shaking off fear.
 
 **LUCK**
 
 - Represents **fortune's lean**.
-- Used for testing one's luck; tempting fate.
+- Used for testing one's luck
 
 ------
 
@@ -45,7 +44,7 @@ Characters also have three **aspects**, representing the three foundational pill
 **MIND**
 
 - Derived from: **REA + INS**.
-- Affects Strain; Surges; Wonderous Items; Mind mastery slots.
+- Affects Strain; Surges; Wondrous Items; Mind mastery slots.
 
 **SOUL**
 
