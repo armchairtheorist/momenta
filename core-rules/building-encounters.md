@@ -1,6 +1,6 @@
 # Building Encounters
 
-In Momenta, combat encounters are won by **completing their objectives**, and not by killing everything on the map. Sometimes the objective *is* to "defeat them all," but the moment it's anything else (e.g., protect the cart, hold the door, reach the ritual before it finishes, etc.), the fight changes shape, because the party can no longer solve it by focusing fire on one enemy at a time. Encounter difficulty in Momenta is an **attention economy**: rosters set the price, but objectives decide how the party is allowed to pay. Losing doesn't mean a TPK, but it usually means the objective died while the heroes lived, and they have to accept the consequences of the failure to the overall mission, as well as their Momentum.
+In *CrossCut*, combat encounters are won by **completing their objectives**, and not by killing everything on the map. Sometimes the objective *is* to "defeat them all," but the moment it's anything else (e.g., protect the cart, hold the door, reach the ritual before it finishes, etc.), the fight changes shape, because the party can no longer solve it by focusing fire on one enemy at a time. Encounter difficulty in *CrossCut* is an **attention economy**: rosters set the price, but objectives decide how the party is allowed to pay. Losing doesn't mean a TPK, but it usually means the objective died while the heroes lived, and they have to accept the consequences of the failure to the overall mission, as well as their Momentum.
 
 ## Encounter Objectives
 
@@ -123,4 +123,4 @@ Feel free to reskin any enemy in the pre-generated enemy catalog. To turn the **
 
 ## List of Enemies
 
-For a full list of pre-generated enemies, refer to the separate document: `Momenta — Pre-Generated Enemies`. Additional rules on running enemies are also there.
+For a full list of pre-generated enemies, refer to the separate document: `CrossCut — Pre-Generated Enemies`. Additional rules on running enemies are also there.

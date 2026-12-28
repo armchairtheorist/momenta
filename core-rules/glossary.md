@@ -129,6 +129,8 @@ Every game term, one line each, with a pointer to the chapter that defines it. T
 - **Realized** — An archetype at its third rank. *[Archetypes](archetypes.md)*
 - **Reflexive** — A tag: the weapon can make Forestall reactions. *[Appendix A · Tags](tags.md)*
 - **Regular** — A challenge class: standard enemies that roll but never clear roll-to-clear conditions. *[Building Encounters](building-encounters.md)*
+- **Relic** — A magical item equipped into a relic slot. *[Equipment](equipment.md)*
+- **Relic slot** — A derived stat: how many relics you can equip. *[Equipment](equipment.md)*
 - **Repertoire** — The Arts and Resonances a caster knows. *[Spellcasting](spellcasting.md)*
 - **Resistance, weakness** — Halving or doubling the damage of a type that gets past Guard. *[Attacking](attacking.md)*
 - **Resolve** — Personal grit, spent to push yourself, invoke Bonds, and recover; restored at downtime. *[Characters at a Glance](characters-at-a-glance.md)*
@@ -174,8 +176,6 @@ Every game term, one line each, with a pointer to the chapter that defines it. T
 - **Vulnerable** — A condition that gives the next attack roll against you extra dice. *[Conditions and States](conditions-and-states.md)*
 - **Weight class** — A weapon's size — Light, Medium, Heavy, Superheavy — which sets gear-slot cost and who can wield it. *[Equipment](equipment.md)*
 - **Wildcard slot** — A mastery slot that accepts any mastery type. *[Characters at a Glance](characters-at-a-glance.md)*
-- **Wondrous item** — A magical item equipped into a wondrous item slot. *[Equipment](equipment.md)*
-- **Wondrous item slot** — A derived stat: how many wondrous items you can equip. *[Characters at a Glance](characters-at-a-glance.md)*
 - **Wound** — Filled when Vitality reaches zero; each Wound rolls a consequence. *[Damage, Wounds, and Burdens](damage-wounds-and-burdens.md)*
 - **Wracked** — A condition that deals typed damage at the end of each of your turns. *[Conditions and States](conditions-and-states.md)*
 - **Zero-dice rule** — What happens when a pool would be zero dice: roll two and keep the lowest. *[Rolling Dice](rolling-dice.md)*

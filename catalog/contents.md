@@ -1,4 +1,4 @@
-# Momenta Catalog — Contents
+# CrossCut Catalog — Contents
 
 Page order and sidebar grouping for the catalog. A linked line is a page;
 an unlinked line is a group label. To add a page, add the file and one line here.
@@ -24,7 +24,7 @@ an unlinked line is a group label. To add a page, add the file and one line here
   - [Weapons](equipment/weapons.md)
   - [Armor](equipment/armor.md)
   - [Spell Focus](equipment/spell-focus.md)
-  - [Wondrous Items](equipment/wondrous-items.md)
+  - [Relics](equipment/relics.md)
   - [Consumables](equipment/consumables.md)
 - [Spellcasting](spellcasting/index.md)
   - [Arts](spellcasting/arts.md)

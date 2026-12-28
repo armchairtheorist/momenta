@@ -2,7 +2,7 @@
 
 | Domain  | Mastery            | Type | Slots | Effect                                                       |
 | ------- | ------------------ | ---- | ----- | ------------------------------------------------------------ |
-| General | Abundance          | BODY | 1     | +1 Wondrous Item slot.                                       |
+| General | Abundance          | BODY | 1     | +1 relic slot.                                               |
 | General | Alacrity           | BODY | 1     | +1 SPD.                                                      |
 | General | Athlete            | BODY | 1     | When **climbing** or **swimming**, you can Move and Shift as per normal, but every square while climbing or swimming is treated as difficult terrain. When doing a **horizontal jump**, you can traverse obstacles up to a length of half your SPD. When doing a **vertical jump**, you can jump a number of squares equal to twice your SIZE. |
 | General | Cauterize          | SOUL | 1     | Gain the **Cauterize** maneuver (Vigor 2):<br />Spend 1 Resolve and remove one Wound. You gain **Wracked 3 (Fire)**. |

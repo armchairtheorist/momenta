@@ -3,7 +3,7 @@
 Characters can carry three kinds of equipment:
 
 - **Gear** - Weapons, armor, and spell foci, limited by **gear slots**.
-- **Wondrous items** - Magical items with special benefits, limited by **wondrous item slots**.
+- **Relics** - Magical items with special benefits, limited by **relic slots**.
 - **Consumables** - Single-use items, tracked as **consumable points** rather than as individual items.
 
 > [!IMPORTANT]
@@ -91,25 +91,25 @@ Spellcasting archetypes (e.g., Scholar and Channeler) can use their gear slots t
 
 There is no limit to the number of spell foci that a character can equip, as long as they have enough gear slots. The effects of all equipped spell foci apply simultaneously. However, a character can benefit from only one copy of any given type of spell focus.
 
-If a spellcaster attempts to cast a spell without a spell focus equipped (e.g., if it is lost, disabled, stolen, or deliberately removed), the spellcasting roll takes a **-1d penalty**.
+If a spellcaster attempts to cast a spell without a spell focus equipped (e.g., if it is lost, disabled, stolen, or deliberately removed), the spell roll takes a **-1d penalty**.
 
-Every spellcasting archetype grants access to a **basic spell focus**. It has no special abilities and takes up 1 gear slot like any other focus; it simply lets you cast without the -1d penalty.
+Every spellcasting archetype grants access to a **basic spell focus**. It has no special abilities and takes up 1 gear slot like any other focus; it simply allows casting without the -1d penalty.
 
 > [!IMPORTANT]
 >
 > For a full list of available spell foci, refer to the [Spell Focus Catalog](../catalog/equipment/spell-focus.md).
 
-## Wondrous Items
+## Relics
 
-Wondrous items are **unique magical items** that grant the wielder special abilities or bonuses. Wondrous items are unlike normal gear, and need to be equipped into a **wondrous item slot**.
+Relics are **unique magical items** that grant the wielder special abilities or bonuses. Relics are unlike normal gear, and need to be equipped into a **relic slot**.
 
-Every character has a number of wondrous item slots equal to their **MIND**. If their MIND is 0, then they are not mentally strong enough to tackle the strain from using a wondrous item.
+Every character has a number of relic slots equal to their **MIND**. If their MIND is 0, then they are not mentally strong enough to tackle the strain from using a relic.
 
-Starting characters don't receive any wondrous items; they are earned and discovered through adventure.
+Starting characters don't receive any relics; they are earned and discovered through adventure.
 
 > [!IMPORTANT]
 >
-> For a full list of available wondrous items, refer to the [Wondrous Items Catalog](../catalog/equipment/wondrous-items.md).
+> For a full list of available relics, refer to the [Relics Catalog](../catalog/equipment/relics.md).
 
 ## Consumables
 
@@ -133,8 +133,8 @@ Sometimes, a character's equipment may become disabled. Disabled equipment still
 
 - Disabled **weapons** cannot be used for attacks or to deflect.
 - Disabled **armor** does not offer its protection effect any more. However, the armor penalty (if any) still applies.
-- A disabled **spell focus** does not count towards a spellcaster having a spell focus equipped anymore (-1d penalty on spellcasting rolls).
-- Disabled **wondrous items** do not grant their active nor passive benefits anymore.
+- A disabled **spell focus** does not count towards a spellcaster having a spell focus equipped anymore (-1d penalty on spell rolls).
+- Disabled **relics** do not grant their active nor passive benefits anymore.
 
 If something causes a character's **consumables** to be disabled, they just mark off and lose a consumable point.
 
@@ -152,10 +152,10 @@ The character can pick gear to fill out their 3 starting gear slots. The gear th
 > 2. **Shortbow** for ranged attacks.
 > 3. **Chain Shirt** for protection.
 >
-> She does not start with any wondrous items, although her MIND 1 allows her to equip one if she finds one.
+> She does not start with any relics, although her MIND 1 allows her to equip one if she finds one.
 >
 > Mira starts out with 2 consumable points.
 
 ------
 
-Next, we will flesh out a bit more about Mira's backstory, and create her [Threads](threads.md).
+Next, we will flesh out a bit more about Mira's backstory, and create her [threads](threads.md).

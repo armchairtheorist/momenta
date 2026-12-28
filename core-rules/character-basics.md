@@ -46,7 +46,7 @@ Once the attribute points are assigned, the three aspects (BODY, MIND, SOUL) are
 
 A being's body, mind, and soul are bound to one another. If one pulls too far ahead, the others must rise to anchor it.
 
-The **equilibrium rule** states that the difference between your **highest** and **lowest** aspects **cannot be greater than 4**.
+The **equilibrium rule** states that the difference between a character's **highest** and **lowest** aspects **cannot be greater than 4**.
 
 > [!TIP]
 >

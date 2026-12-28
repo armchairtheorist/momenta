@@ -27,4 +27,4 @@ A Limit Break can be activated in one of two ways:
 
 ## List of Limit Breaks
 
-For a full list of Limit Breaks, refer to the separate document: `Momenta — Limit Breaks Catalog`.
+For a full list of Limit Breaks, refer to the separate document: `CrossCut — Limit Breaks Catalog`.

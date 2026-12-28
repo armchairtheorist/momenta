@@ -1,6 +1,6 @@
 # The Mission Loop
 
-Momenta is a **mission-structured** game. A campaign proceeds as a series of missions, with each mission involving a handful of combats and narrative scenes. Characters advance by completing **mission objectives**, not by solely defeating enemies.
+*CrossCut* is a **mission-structured** game. A campaign proceeds as a series of missions, with each mission involving a handful of combats and narrative scenes. Characters advance by completing **mission objectives**, not by solely defeating enemies.
 
 ## Mission Arcs, Objectives, and Clock
 
@@ -35,7 +35,7 @@ The GM frames each mission as a **mission arc** - a set of objectives the party 
 
 ## Campaign Difficulty
 
-There are three default **campaign difficulty levels** in Momenta - The GM can choose which difficulty level to use for their campaign. Most games are on the standard "Heroic" difficulty level. Difficulty levels will impact starting rank, rate of advancement, and encounter building guidelines.
+There are three default **campaign difficulty levels** in *CrossCut* - The GM can choose which difficulty level to use for their campaign. Most games are on the standard "Heroic" difficulty level. Difficulty levels will impact starting rank, rate of advancement, and encounter building guidelines.
 
 | Campaign Difficulty | Feel   | Starting Character Rank (CR) | Rate of Advancement |
 | ------------------- | ------ | ---------------------------- | ------------------- |
@@ -44,4 +44,4 @@ There are three default **campaign difficulty levels** in Momenta - The GM can c
 | "Ultra"             | Hard   | 3                            | 7 merits / rank     |
 
 > [!NOTE]
-> In Momenta, the default difficulty level is "Heroic", and all of the balance, encounter building, and adventure pacing are based on that. As a general pacing guide, at "Heroic" difficulty level, a party should clear roughly **one tier of play (six character ranks) for every five missions**, or about 1.2 character ranks per mission.
+> In *CrossCut*, the default difficulty level is "Heroic", and all of the balance, encounter building, and adventure pacing are based on that. As a general pacing guide, at "Heroic" difficulty level, a party should clear roughly **one tier of play (six character ranks) for every five missions**, or about 1.2 character ranks per mission.

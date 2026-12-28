@@ -1,6 +1,6 @@
 # Spellcasting
 
-Spellcasting in Momenta is constructed at the moment of casting from two components:
+Spellcasting in *CrossCut* is constructed at the moment of casting from two components:
 
 - **Art** (the verb)
 - **Resonance** (the noun)
@@ -145,4 +145,4 @@ There are two notable maneuvers related to spellcasting that are worth highlight
 
 ## List of Arts and Resonances
 
-For a full list of Arts and Resonances, refer to the separate document: `Momenta — Spellcasting Catalog`.
+For a full list of Arts and Resonances, refer to the separate document: `CrossCut — Spellcasting Catalog`.

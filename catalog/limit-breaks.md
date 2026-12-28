@@ -1,6 +1,6 @@
-# Momenta — Limit Breaks Catalog
+# CrossCut — Limit Breaks Catalog
 
-Momenta is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This catalog contains the Limit Breaks stat blocks. It is intended to be used with the **Momenta Core Rules**.
+*CrossCut* is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This catalog contains the Limit Breaks stat blocks. It is intended to be used with the **CrossCut Core Rules**.
 
 All of the catalog examples are a *sample of the design space*, and not to be considered an exhaustive list.
 

@@ -2,7 +2,7 @@
 
 ## Merits
 
-**Merits** are Momenta's coarse, event-based advancement currency, awarded on **objective completion**. Merits accumulate across the entire mission, and are converted to ranks for character advancement.
+**Merits** are *CrossCut*'s coarse, event-based advancement currency, awarded on **objective completion**. Merits accumulate across the entire mission, and are converted to ranks for character advancement.
 
 | Ways to earn merits                                          | Amount     |
 | ------------------------------------------------------------ | ---------- |
@@ -15,7 +15,7 @@ Merits can be banked for character advancement during **downtime**. The number o
 
 ## Tiers of Play
 
-Momenta organizes 18 ranks of play (CR3 to CR20) plus open-ended Paragon play (CR21+) into four tiers of play:
+*CrossCut* organizes 18 ranks of play (CR3 to CR20) plus open-ended Paragon play (CR21+) into four tiers of play:
 
 | Tier of Play | Character Ranks | Party Identity                                               | Typical Attack Pool |
 | ------------ | --------------- | ------------------------------------------------------------ | ------------------- |

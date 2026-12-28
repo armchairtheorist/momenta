@@ -24,7 +24,7 @@ Masteries are slotted into **mastery slots**. Mastery slots are typed, and can o
 | Soul     | SOUL                                                    |
 | Wildcard | 1 + 1 more at every 5 character ranks (CR5, CR10, etc.) |
 
-Some archetype abilities or special equipment may grant you **bonus mastery slots**. These bonus slots will usually come with restrictions on what kind of masteries can be equipped.
+Some archetype abilities or special equipment may grant **bonus mastery slots**. These bonus slots will usually come with restrictions on what kind of masteries can be equipped.
 
 Not all mastery slots need to be filled with masteries; the player can always choose to not fill all their slots.
 
@@ -44,11 +44,11 @@ By default, **masteries in bonus mastery slots can also be retrained**, unless e
 
 > [!NOTE]
 >
-> The retraining rules are deliberately generous, because *Momenta* is designed to encourage players to try out different playstyles and builds. Allowing players to freely reconfigure their abilities during downtime may not make sense for some tables, so GMs that prefer a more grounded campaign can choose to limit or ban retraining.
+> The retraining rules are deliberately generous, because *CrossCut* is designed to encourage players to try out different playstyles and builds. Allowing players to freely reconfigure their abilities during downtime may not make sense for some tables, so GMs that prefer a more grounded campaign can choose to limit or ban retraining.
 
 ## Step 4 - Choose Masteries
 
-Calculate the number of body, mind, soul, and wildcard mastery slots available to the starting character (based on their aspects and CR), and choose masteries from mastery domains they have access to (based on their archetypes).
+Calculate the number of Body, Mind, Soul, and wildcard mastery slots available to the starting character (based on their aspects and CR), and choose masteries from mastery domains they have access to (based on their archetypes).
 
 > [!TIP]
 >

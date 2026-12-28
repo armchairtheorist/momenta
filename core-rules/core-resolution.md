@@ -1,12 +1,12 @@
 # Core Resolution
 
-The core resolution mechanic in *Momenta* is the **action roll**, which involves building a d6 dice pool based on a chosen **attribute**, and modifying the dice pool with **modifiers** that add or remove dice from the pool.
+The core resolution mechanic in *CrossCut* is the **action roll**, which involves building a d6 dice pool based on a chosen **attribute**, and modifying the dice pool with **modifiers** that add or remove dice from the pool.
 
 Roll the pool of d6s, and each die that shows a **5 or 6 is a success**. The number of successes determines the result of the action roll, with a higher number of successes generally equating to a better outcome.
 
 > [!IMPORTANT]
 >
-> *Momenta* only requires **d6 dice** to play. But it's recommended to have a lot of d6s, since the core resolution mechanic is based on building and rolling d6 dice pools. Ten d6s per player should be a comfortable amount.
+> *CrossCut* only requires **d6 dice** to play. But it's recommended to have a lot of d6s, since the core resolution mechanic is based on building and rolling d6 dice pools. Ten d6s per player should be a comfortable amount.
 
 > [!IMPORTANT]
 >
@@ -43,7 +43,7 @@ Spark dice apply to every action roll, but they do not apply to action rolls tha
 
 ## Opposition Rolls
 
-Sometimes, another character will have the opportunity to oppose your action roll with their own action roll. Their action roll is called an **opposition roll**.
+Sometimes, another character will have the opportunity to oppose an action roll with their own action roll. Their action roll is called an **opposition roll**.
 
 To resolve an opposition roll:
 
@@ -69,7 +69,7 @@ Like a normal attack, a spell attack can usually be opposed with a defense roll.
 
 ### Narrative Rolls
 
-**Narrative rolls** are action rolls made to resolve narrative actions, and yield one of the five narrative action results: Success with a Bonus, Success, Success at a Cost, Failure, Catastrophic Failure.
+**Narrative rolls** are action rolls made to resolve narrative actions, and yield one of the five narrative action results: "Success with a Bonus", "Success", "Success at a Cost", "Failure", "Catastrophic Failure".
 
 Most action rolls made during narrative scenes will be narrative rolls, and occasionally the GM may require characters to make narrative rolls during combat scenes as well.
 
@@ -78,12 +78,12 @@ Most action rolls made during narrative scenes will be narrative rolls, and occa
 **Luck rolls (a.k.a. testing your luck)** are action rolls that use the LUCK attribute. Luck rolls are treated differently from other action rolls:
 
 - Luck rolls **do not apply any modifiers**.
-- Abilities that change the number of successes (e.g. Momentous Feat, invoking bonds) **do not apply to luck rolls**.
+- Abilities that change the number of successes (e.g., Momentous Feat, invoking bonds) **do not apply to luck rolls**.
 - Luck rolls **cannot be opposed**. However, a luck roll may serve as an opposition roll to another action roll in certain situations.
 
 ## Dice Pool Sizes
 
-Typical dice pool sizes are 2–4 for starting characters, 4–6 for veterans, and 7+ for legends.
+Typical dice pool sizes are 2-4 for starting characters, 4-6 for veterans, and 7+ for legends.
 
 > [!NOTE]
 >

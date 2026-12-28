@@ -4,7 +4,7 @@
 
 **Vitality** represents a character's physical health. During combat scenes, attacks cause damage which is deducted from the character's Vitality. If damage reduces a character's Vitality to **0 or below**, the character will receive a **Wound**, and their Vitality is restored back to full. If the character has too many Wounds, they risk becoming **Defeated**.
 
-A character's **Max Vitality** is calculated as **(BODY + 3) × 3**. Their Vitality can never exceed ther Max Vitality.
+A character's **Max Vitality** is calculated as **(BODY + 3) × 3**. Their Vitality can never exceed their Max Vitality.
 
 ## Strain
 
@@ -14,7 +14,7 @@ A character's **Max Strain** is calculated as **MIND + SOUL + 3**. If a characte
 
 ## Wounds and Burdens
 
-Characters have **Wound slots**, which represents the maximum number of Wounds that they can receive. If all of their slots are filled, and they need to take another Wound, they become **Defeated** immediately.
+Characters have **Wound slots**, which represent the maximum number of Wounds that they can receive. If all of their slots are filled, and they need to take another Wound, they become **Defeated** immediately.
 
 Similarly, characters have **Burden slots**, and if a character needs to gain a Burden when all of their slots are already filled, then they become **Lost** immediately.
 
@@ -38,9 +38,9 @@ Characters refresh Vigor at the beginning of each turn equal to **3 + (BODY / 2)
 
 **Guard** is an abstract representation of a character's armor and passive defenses, and it helps absorb damage. Like Vitality, it is a depletable resource. Whenever a character takes Vitality damage, **subtract it from Guard first**. Only after Guard reaches 0, then the remaining damage reduces Vitality.
 
-At the beginning of every turn, if the character's Guard is less than their **Max Guard**, then their Guard is automatically replenished to their Max Guard (i.e. replenished to full).
+At the beginning of every turn, if the character's Guard is less than their **Max Guard**, then their Guard is automatically replenished to their Max Guard (i.e., replenished to full).
 
-Most characters start with **Max Guard of 0**, unless an archetype says otherwise. Equipping armor or certain masteries may also increase a character's Max Guard. Max Guard gained from different sources are added together.
+Most characters start with **Max Guard of 0**, unless an archetype says otherwise. Equipping armor or certain masteries may also increase a character's Max Guard. Max Guard gained from different sources is added together.
 
 Unlike other stats, a character's **Guard may temporarily exceed Max Guard**. When that happens, it is called **Over-Guard**. A character with Over-Guard will not have their Guard replenished to its Max Guard value at the beginning of the turn (since it would not be less than their Max Guard).
 
@@ -48,15 +48,15 @@ Unlike other stats, a character's **Guard may temporarily exceed Max Guard**. Wh
 
 The character's ancestry archetype determines the following character stats:
 
-**SPD** represents how many spaces (either squares or hexes) a character can travel every time they take the **Move** maneuver. Most ancestries will have values **between 4 to 6**.
+**SPD** represents how many spaces (either squares or hexes) a character can travel every time they take the **Move** maneuver. Most ancestries will have values **between 4 and 6**.
 
 > [!NOTE]
 >
-> Grid-based combat in *Momenta* can be played on either **square** or **hex** maps. For convenience, we will refer to only "spaces" in the rules text when it comes to movement and ranges, but know that it applies to both squares and hexes.
+> Grid-based combat in *CrossCut* can be played on either **square** or **hex** maps. For convenience, we will refer to only "spaces" in the rules text when it comes to movement and ranges, but know that it applies to both squares and hexes.
 
-**SEN** represents the effective range in spaces that a character can generally perceive without penalty. Typical values range **between 10-15**.
+**SEN** represents the effective range in spaces that a character can generally perceive without penalty. Typical values range **between 10 and 15**.
 
-Lastly, **SIZE** represents how physically big the character is, and most characters will be **some variation of Size 1**. The number in the SIZE stat determines the width, in spaces, of the square area that the character occupies.
+Lastly, **SIZE** represents how physically big the character is, and most characters will be **some variation of SIZE 1**. The number in the SIZE stat determines the width, in spaces, of the square area that the character occupies.
 
 | SIZE          | Description | Footprint          | Examples               |
 | ------------- | ----------- | ------------------ | ---------------------- |
@@ -78,7 +78,7 @@ Calculate the character’s derived stats, including Max Vitality, Max Strain, M
 >
 > | Stat                            | Value | Calculation                                                  |
 > | :------------------------------ | :---- | :----------------------------------------------------------- |
-> | Max Vitality                    | 21    | (BODY + 3) x 3<br />+1 from Half-Elf R1<br />+1 from Warrior R1<br />+1 from Warrior R2 |
+> | Max Vitality                    | 21    | (BODY + 3) × 3<br />+1 from Half-Elf R1<br />+1 from Warrior R1<br />+1 from Warrior R2 |
 > | Max Strain                      | 5     | MIND + SOUL + 3<br />+1 from Half-Elf R1                     |
 > | Wound Slots                     | 3     | Default starting value                                       |
 > | Burden Slots                    | 3     | Default starting value                                       |
@@ -90,10 +90,10 @@ Calculate the character’s derived stats, including Max Vitality, Max Strain, M
 > | SEN                             | 10    | From Half-Elf ancestry archetype                             |
 > | SIZE                            | 1M    | From Half-Elf ancestry archetype                             |
 > | Equipment - Gear Slots          | 3     | Default starting value                                       |
-> | Equipment - Wondrous Item Slots | 1     | MIND                                                         |
+> | Equipment - Relic Slots         | 1     | MIND                                                         |
 > | Equipment - Consumable Points   | 2     | Default starting value                                       |
 > | Max Bonds                       | 3     | SOUL + 3                                                     |
 
 ------
 
-That is it! The character creation process is complete, and you can see Mira's [full character sheet](../catalog/characters/mira).
+That is it! The character creation process is complete. See Mira's [full character sheet](../catalog/characters/mira.md) for the finished character.

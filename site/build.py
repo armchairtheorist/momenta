@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the Momenta rules site into ./book using mdBook.
+"""Builds the CrossCut rules site into ./book using mdBook.
 
     python3 site/build.py            build everything (what GitHub Pages publishes)
     python3 site/build.py --local    same, but keep ".html" in links so the
@@ -40,11 +40,11 @@ LEGACY_CATALOGS = [
 
 REDIRECT = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Momenta</title>
+<title>CrossCut</title>
 <link rel="canonical" href="{to}">
 <meta http-equiv="refresh" content="0; url={to}">
 <script>location.replace("{to}" + location.hash);</script>
-</head><body><p>Continue to <a href="{to}">the Momenta rules</a>.</p></body></html>
+</head><body><p>Continue to <a href="{to}">the CrossCut rules</a>.</p></body></html>
 """
 
 
@@ -133,7 +133,7 @@ def stage(label, tag=None):
     toml = open(os.path.join(SITE, "book.toml"), encoding="utf-8").read()
     open(os.path.join(dest, "book.toml"), "w", encoding="utf-8").write(toml.replace("{{version}}", label))
     os.makedirs(os.path.join(dest, "site"))
-    shutil.copy(os.path.join(SITE, "momenta.css"), os.path.join(dest, "site", "momenta.css"))
+    shutil.copy(os.path.join(SITE, "style.css"), os.path.join(dest, "site", "style.css"))
     return dest, first, first_catalog
 
 

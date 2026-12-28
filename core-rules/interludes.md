@@ -1,6 +1,6 @@
 # Interludes
 
-Momenta uses two rest periods: **interlude** (in between encounters within a mission) and **downtime** (in between missions).  There are no fixed durations for these periods, and the GM can narratively specify the duration as required by the story.
+*CrossCut* uses two rest periods: **interlude** (in between encounters within a mission) and **downtime** (in between missions).  There are no fixed durations for these periods, and the GM can narratively specify the duration as required by the story.
 
 ## Interlude
 
@@ -13,7 +13,7 @@ Any non-combat period within an active mission. The pause between encounters; th
 - The following combat-scoped conditions are removed:
   - All **auto-clear** and **roll-to-clear** conditions.
   - **Persistent** conditions: **Faltering**, **Unraveling**, **Defeated**, **Lost**, and **Vulnerable**.
-- **Narrative-anchored conditions do NOT clear automatically.** Cursed and similar conditions persist until the narrative source is resolved (a quest completed, a relic destroyed) or a specific ability removes them. The GM may also rule that an otherwise combat-scoped condition persists for narrative reasons (e.g., a Defeated character fatally stabbed, or a Lost character runs off and abandons the party). Afflictions are also not automatically cleared (see below).
+- **Narrative-anchored conditions do NOT clear automatically.** Cursed and similar conditions persist until the narrative source is resolved (a quest completed, a cursed idol destroyed) or a specific ability removes them. The GM may also rule that an otherwise combat-scoped condition persists for narrative reasons (e.g., a Defeated character fatally stabbed, or a Lost character runs off and abandons the party). Afflictions are also not automatically cleared (see below).
 
 - Player characters can choose to spend 1 Resolve to fully restore their Vitality.
 
@@ -21,7 +21,7 @@ Any non-combat period within an active mission. The pause between encounters; th
 
 - Restore any disabled equipment, unless the disabling effect states otherwise.
 
-- Equip any new gear or wondrous items, that the characters can find.
+- Equip any new gear or relics, that the characters can find.
 - Restock at least 1 consumable point (up to the character maximum, usually 2) and potentially more if the GM adjudicates so.
 
 **PHASE 2 - Interlude Scenes:**

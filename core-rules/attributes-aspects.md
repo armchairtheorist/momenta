@@ -1,6 +1,6 @@
 # Attributes and Aspects
 
-Characters have six **attributes**, each representing a different raw ability. Attribute values are whole numbers (minimum 0) that range between 0-6, with 7+ possible for legendary characters.
+Characters have six **attributes**, each representing a different raw ability. Attribute values are whole numbers (minimum 0) that range from 0 to 6, with 7+ possible for legendary characters.
 
 **POW (Power)**
 
@@ -30,7 +30,7 @@ Characters have six **attributes**, each representing a different raw ability. A
 **LUCK**
 
 - Represents **fortune's lean**.
-- Used for testing one's luck
+- Used for testing one's luck.
 
 ------
 
@@ -44,12 +44,12 @@ Characters also have three **aspects**, representing the three foundational pill
 **MIND**
 
 - Derived from: **REA + INS**.
-- Affects Strain; Surges; Wondrous Items; Mind mastery slots.
+- Affects Strain; Surges; relic slots; Mind mastery slots.
 
 **SOUL**
 
 - Derived from: **PRE + LUCK**.
-- Affects Strain; Momentum; Resolve; Bonds; Soul mastery slots.
+- Affects Strain; Momentum; Resolve; Max Bonds; Soul mastery slots.
 
 > [!TIP]
 >

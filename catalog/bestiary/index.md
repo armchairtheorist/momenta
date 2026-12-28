@@ -1,12 +1,12 @@
-# Momenta — Pre-Generated Enemies
+# CrossCut — Pre-Generated Enemies
 
-Momenta is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This catalog contains ready-to-run enemy stat blocks and overlay templates for the **Novice tier** of play. It is intended to be used with the **Momenta Core Rules** (see **Building Encounters** for the challenge-class rules that govern everything below).
+*CrossCut* is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This catalog contains ready-to-run enemy stat blocks and overlay templates for the **Novice tier** of play. It is intended to be used with the **CrossCut Core Rules** (see **Building Encounters** for the challenge-class rules that govern everything below).
 
 All of the catalog examples are a *sample of the design space*, and not to be considered an exhaustive list.
 
 ## Enemy Basics
 
-Enemies work differently than player characters in Momenta, with optimizations to speed up gameplay. They have a separate, streamlined **action economy**, and are also scaled across two dimensions - **Challenge Class** and **Tiers of Play**.
+Enemies work differently than player characters in *CrossCut*, with optimizations to speed up gameplay. They have a separate, streamlined **action economy**, and are also scaled across two dimensions - **Challenge Class** and **Tiers of Play**.
 
 > [!NOTE]
 > Authored stat blocks are sovereign; a baseline stat block may natively include Guard, defenses, or other features resembling class-menu abilities regardless of the menu's minimums — the minimum challenge class governs only what a **template** may add.

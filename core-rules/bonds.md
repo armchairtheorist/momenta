@@ -1,8 +1,8 @@
 # Bonds
 
-A **bond** represents the relationship that a player character has with another character, either a **fellow party member** or a **named NPC of consequence** (subject to GM approval of the target). Having a strong bond with another character unlocks mechanical benefits for both combat scenes and narrative scenes. Bonds are **one-directional** (your bond target may not hold you in the same regard), but in the case when both sides of a relationship hold bonds toward each other at a high enough intensity, they unlock unique abilities and benefits.
+A **bond** represents the relationship that a player character has with another character, either a **fellow party member** or a **named NPC of consequence** (subject to GM approval of the target). Having a strong bond with another character unlocks mechanical benefits for both combat scenes and narrative scenes. Bonds are **one-directional** (a character's bond target may not hold them in the same regard), but in the case when both sides of a relationship hold bonds toward each other at a high enough intensity, they unlock unique abilities and benefits.
 
-The **maximum number of bonds** a character can hold at any given time is equal to their **SOUL + 3**.
+A character's **Max Bonds** (the most bonds they can hold at any given time) is equal to their **SOUL + 3**.
 
 ## Writing Bonds
 
@@ -21,7 +21,7 @@ Unlike threads, bonds do not need to be ratified by the GM, and the player can b
 
 ## Bond Intensity
 
-Each bond is measured by its **intensity**, and it grows by accumulating **strands**. When describing bonds, you can say either **Bond 2** or **Rooted Bond**, which mean the same thing. By default, every character has Bond 0 towards everyone else, which means no bond is in place.
+Each bond is measured by its **intensity**, and it grows by accumulating **strands**. A bond can be described as either **Bond 2** or **Rooted Bond**, which mean the same thing. By default, every character has Bond 0 towards everyone else, which means no bond is in place.
 
 | Intensity       | Cumulative Strands | Benefits                                                     |
 | --------------- | ------------------ | ------------------------------------------------------------ |
@@ -29,7 +29,7 @@ Each bond is measured by its **intensity**, and it grows by accumulating **stran
 | 2 - Rooted      | 3                  | The character can **Carry** their bond target during **group narrative rolls**.<br /><br />The character gains the **Stay With Me!** maneuver which can be used on their bond target during combat scenes. |
 | 3 - Enduring    | 6                  | The character is considered to be at least **Familiar** with any subject that is central to the bond target's life or existence.<br /><br />If two characters hold **mutual Bond 3**, they may perform **Tandem Maneuvers** during combat scenes. |
 | 4 - Profound    | 10                 | The character and the bond target can **communicate simple intentions** without needing to speak or verbalize, as long as they can visually see each other (GM adjudicates on what is considered a simple intention).<br /><br />If two characters hold **mutual Bond 4**, they may perform **Tandem Limit Breaks** during combat scenes. <br /><br />If two characters hold **mutual Bond 4**, they also gain the **Come Back to Me!** maneuver which can be used on each other during combat scenes. |
-| 5 - Unbreakable | 15+                | The bond **no longer counts towards the maximum number of bonds** that a character can hold.<br /><br />The bond can be invoked for an action roll **after the roll** instead of before the roll.<br /><br />The character always knows whether their bond target is alive, and simple intentions can be communicated **across at any distance** without needing to see each other.<br /><br />Some **Tandem Limit Breaks** require **mutual Bond 5** as a prerequisite. |
+| 5 - Unbreakable | 15+                | The bond **no longer counts towards the character's Max Bonds**.<br /><br />The bond can be invoked for an action roll **after the roll** instead of before the roll.<br /><br />The character always knows whether their bond target is alive, and simple intentions can be communicated **at any distance** without needing to see each other.<br /><br />Some **Tandem Limit Breaks** require **mutual Bond 5** as a prerequisite. |
 
 ## Earning Strands
 
@@ -38,20 +38,20 @@ Strands are earned whenever opportunities to strengthen the bond between the cha
 | Situation                                                    | Strands                 |
 | ------------------------------------------------------------ | ----------------------- |
 | Completing a **Vignette** involving the bond target which resolves meaningfully. | +1                      |
-| Completing a **story event** that centers around the relationship between you and the bond target. | +1 / +2 (GM discretion) |
-| A **defining combat moment** happens between you and the bond target (e.g. they save your life, you fall defending them, you finally wound your sworn enemy, etc.) | +1 / +2 (GM discretion) |
+| Completing a **story event** that centers around the relationship between the character and the bond target. | +1 / +2 (GM discretion) |
+| A **defining combat moment** happens between the character and the bond target (e.g., the bond target saves the character's life, the character falls defending them, the character finally wounds their sworn enemy, etc.) | +1 / +2 (GM discretion) |
 
 ## Changing Bond Intensity
 
 Bond intensity grows as strands are accumulated towards that bond.
 
-**Bonds can also become strained**, usually as a consequence from narrative play. If the GM decides that a bond is strained, then the **bond intensity decreases by 1**, and the number of cumulative strands are re-adjusted to the minimum value of the new intensity level. Any strands lost in this manner are lost permanently.
+**Bonds can also become strained**, usually as a consequence from narrative play. If the GM decides that a bond is strained, then the **bond intensity decreases by 1**, and the number of cumulative strands is readjusted to the minimum value of the new intensity level. Any strands lost in this manner are lost permanently.
 
 > [!TIP]
 >
 > Going from Bond 4 to Bond 3 will reset the number of cumulative strands for that bond back to 6.
 
-Each time a bond changes its intensity, its holder may rewrite the bond in a way that befits the fiction and represents the increased or decreased intensity (e.g. "*Rival*" may become "*Rival I'd bleed for*").
+Each time a bond changes its intensity, its holder may rewrite the bond in a way that befits the fiction and represents the increased or decreased intensity (e.g., "*Rival*" may become "*Rival I'd bleed for*").
 
 ## Releasing Bonds
 
@@ -69,7 +69,7 @@ During character creation, characters start with **3 strands** to allocate acros
 >
 > - Bond 2 towards Kira (3 strands) - "*I am forever indebted to him for saving my life during a moment of my weakness.*"
 >
-> Because Mira has SOUL 0, the maximum number of bonds she can have is 3.
+> Because Mira has SOUL 0, her Max Bonds is 3.
 
 ------
 

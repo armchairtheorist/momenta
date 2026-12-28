@@ -1,6 +1,6 @@
 # Archetypes
 
-A character is a collection of **archetypes**, and your **character ranks are distributed among all of your archetypes**.
+A character is a collection of **archetypes**, and their **character ranks are distributed among all of their archetypes**.
 
 Players who focus their character build on breadth (having ranks in many archetypes) will widen their options (more abilities, more mastery domain access), and players who focus on depth (taking an archetype to its maximum rank) unlock the most powerful capstone abilities.
 
@@ -10,9 +10,9 @@ Every rank that is invested into an archetype grants bonuses and abilities. Each
 
 | Type | Examples | Description |
 |---|---|---|
-| **Ancestry Archetype** | Human, Dwarf, Half-Elf, Elf | This represents your species, which is chosen at character creation. A character can only have one ancestry archetype.<br /><br />Most ancestry archetypes are **capped at 3 ranks** (although exotic ancestries may have a higher cap). |
-| **Path Archetype** | Warrior, Scholar, Rogue, Barbarian, Channeler | These represent your basic starting professions and jobs. They may have attribute prerequisites, but they will always be obtainable by a starting character.<br /><br />Path archetypes are **capped at 3 ranks**. |
-| **Advanced Archetype** | Magic Knight, Ninja, Fallen One | These are specialist archetypes with steeper prerequisites, usually requiring higher attribute minimums and one or more path or ancestry archetypes **realized**.<br /><br />Specialist archetypes may have a **cap of 3 or more ranks**. |
+| **Ancestry Archetype** | Human, Dwarf, Half-Elf, Elf | This represents the character's species, which is chosen at character creation. A character can only have one ancestry archetype.<br /><br />Most ancestry archetypes are **capped at 3 ranks** (although exotic ancestries may have a higher cap). |
+| **Path Archetype** | Warrior, Scholar, Rogue, Barbarian, Channeler | These represent basic starting professions and jobs. They may have attribute prerequisites, but they will always be obtainable by a starting character.<br /><br />Path archetypes are **capped at 3 ranks**. |
+| **Advanced Archetype** | Magic Knight, Ninja, Fallen One | These are specialist archetypes with steeper prerequisites, usually requiring higher attribute minimums and one or more path or ancestry archetypes **realized**.<br /><br />Advanced archetypes may have a **cap of 3 or more ranks**. |
 
 > [!IMPORTANT]
 >
@@ -20,7 +20,7 @@ Every rank that is invested into an archetype grants bonuses and abilities. Each
 
 ## Realizing an Archetype
 
-An archetype at its **maximum rank** is considered as **realized**. Realizing an archetype unlocks its most powerful capstone abilities, and qualifies you to equip its Limit Breaks. Realized archetypes usually also act as prerequisites for more advanced specialist archetypes.
+An archetype at its **maximum rank** is considered as **realized**. Realizing an archetype unlocks its most powerful capstone abilities, and qualifies the character to equip its Limit Breaks. Realized archetypes usually also act as prerequisites for advanced archetypes.
 
 ## Step 3 - Choose Archetypes
 
