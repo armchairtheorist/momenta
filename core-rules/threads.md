@@ -1,6 +1,6 @@
 # Threads
 
-A **thread** is a short phrase that describes a chapter of a character's life, or a particular experience they had. Threads help determine what a character knows, and can also be invoked during narrative rolls to get a **+2d bonus to the roll**.
+A thread is a short phrase that describes a **chapter of a character's life**, or a particular experience they had. Threads help determine what a character knows, and can also be invoked during narrative rolls to get a **+2d bonus** to the roll.
 
 All characters begin with **3 threads**, which must be written during character creation. Since threads are freeform phrases and can potentially be anything, they have to be ratified by the GM.
 
@@ -23,7 +23,7 @@ All characters begin with **3 threads**, which must be written during character 
 
 ## Earned Threads
 
-Threads can be **earned** throughout the course of adventuring in two ways:
+Threads can be earned throughout the course of adventuring in two ways:
 
 - Completing a personal project during downtime.
 - GMs may choose to award threads to characters upon the completion of a defining story beat. This can either be awarded to individual characters, or given as a shared award to the whole party (e.g., "*Survived Sorrowmaw, the ancient dragon*").
@@ -34,9 +34,9 @@ Threads can be **earned** throughout the course of adventuring in two ways:
 
 ## Rewriting Threads
 
-Once earned, threads cannot be retrained. However, if a player feels that a thread is not working, they can propose to **rewrite** a thread into something else that is more usable, with the GM's consent.
+Once earned, threads cannot be retrained. However, if a player feels that a thread is not working, they can propose to rewrite a thread into something else that is more usable, with the GM's consent.
 
-## What a Character Knows
+## Knowledge
 
 Action rolls are generally not required for knowledge checks. Instead, the GM will make a simple determination on the fly on what the character's knowledge level is for any subject in the world:
 

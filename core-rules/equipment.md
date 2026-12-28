@@ -52,8 +52,6 @@ Explanation:
 >
 > For a full list of available weapons, refer to the [Weapons Catalog](../catalog/equipment/weapons.md).
 
-#### Unarmed Attack
-
 By default, all characters will have the **Unarmed Attack** weapon always equipped. This does not take up any gear slots.
 
 ```
@@ -87,13 +85,13 @@ Explanation:
 
 ### Spell Focus
 
-Spellcasting archetypes (e.g., Scholar and Channeler) can use their gear slots to equip a **spell focus** (plural: spell foci). This represents a trinket or gadget that helps the spellcaster with casting spells. It can take the shape of a wand, staff, amulet, crystal, spell book, holy symbol, tattoo, etc. - the flavor can be player chosen, but they share the same mechanics.
+Spellcasting archetypes (e.g., Scholar and Channeler) can use their gear slots to equip a spell focus (plural: spell foci). This represents a trinket or gadget that helps the spellcaster with casting spells. It can take the shape of a wand, staff, amulet, crystal, spell book, holy symbol, tattoo, etc. - the flavor can be player chosen, but they share the same mechanics.
 
 There is no limit to the number of spell foci that a character can equip, as long as they have enough gear slots. The effects of all equipped spell foci apply simultaneously. However, a character can benefit from only one copy of any given type of spell focus.
 
-If a spellcaster attempts to cast a spell without a spell focus equipped (e.g., if it is lost, disabled, stolen, or deliberately removed), the spell roll takes a **-1d penalty**.
+If a spellcaster attempts to **cast a spell without a spell focus equipped** (e.g., if it is lost, disabled, stolen, or deliberately removed), the spell roll takes a **-1d penalty**.
 
-Every spellcasting archetype grants access to a **basic spell focus**. It has no special abilities and takes up 1 gear slot like any other focus; it simply allows casting without the -1d penalty.
+Every spellcasting archetype grants access to a **basic spell focus**. It takes up 1 gear slot like any other spell focus, and it has no other special abilities; it simply allows casting without the spell roll penalty.
 
 > [!IMPORTANT]
 >
@@ -101,9 +99,9 @@ Every spellcasting archetype grants access to a **basic spell focus**. It has no
 
 ## Relics
 
-Relics are **unique magical items** that grant the wielder special abilities or bonuses. Relics are unlike normal gear, and need to be equipped into a **relic slot**.
+Relics are **unique magical items** that grant the wielder special abilities or bonuses. Relics are unlike normal gear, and need to be equipped into a relic slot.
 
-Every character has a number of relic slots equal to their **MIND**. If their MIND is 0, then they are not mentally strong enough to tackle the strain from using a relic.
+Every character has a number of **relic slots equal to their MIND**. If their MIND is 0, then they are not mentally strong enough to tackle the strain from using a relic.
 
 Starting characters don't receive any relics; they are earned and discovered through adventure.
 
@@ -113,7 +111,7 @@ Starting characters don't receive any relics; they are earned and discovered thr
 
 ## Consumables
 
-Consumables are **single-use items** that can be used for healing, buffing, de-buffing, or even attacking. Adventurers are assumed to be generally well prepared and always in possession of a good mix of consumables for most situations. Consumables are not tracked individually, but instead are represented using **consumable points**.
+Consumables are **single-use items** that can be used for healing, buffing, de-buffing, or even attacking. Adventurers are assumed to be generally well prepared and always in possession of a good mix of consumables for most situations. Consumables are not tracked individually, but instead are represented using consumable points.
 
 All characters start out with **2 consumable points**, which is also the maximum number of consumable points they can have (archetype abilities or masteries could increase this).
 

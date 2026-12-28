@@ -15,14 +15,12 @@ In order for a character to equip a mastery, they must meet the prerequisites (i
 
 ## Mastery Slots
 
-Masteries are slotted into **mastery slots**. Mastery slots are typed, and can only equip masteries of the right type. Wildcard mastery slots can contain masteries of any type.
+Masteries are slotted into mastery slots. Mastery slots are typed and can only hold masteries of the right type. Wildcard mastery slots can hold masteries of any type.
 
-| Type     | How many slots?                                         |
-| -------- | ------------------------------------------------------- |
-| Body     | BODY                                                    |
-| Mind     | MIND                                                    |
-| Soul     | SOUL                                                    |
-| Wildcard | 1 + 1 more at every 5 character ranks (CR5, CR10, etc.) |
+- Body mastery slots = BODY
+- Mind mastery slots = MIND
+- Soul master slots = SOUL
+- Wildcard mastery slots = 1 + 1 more at every 5 character ranks (CR5, CR10, etc.)
 
 Some archetype abilities or special equipment may grant **bonus mastery slots**. These bonus slots will usually come with restrictions on what kind of masteries can be equipped.
 
@@ -30,7 +28,7 @@ Not all mastery slots need to be filled with masteries; the player can always ch
 
 ## Mastery Sets
 
-Masteries may belong to **mastery sets**. If a character has equipped **all of the masteries** in a mastery set, they will also gain additional benefits provided by that mastery set.
+Masteries may belong to mastery sets. If a character has equipped **all of the masteries in a mastery set**, they will also gain additional benefits provided by that mastery set.
 
 > [!IMPORTANT]
 >

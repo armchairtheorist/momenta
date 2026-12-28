@@ -1,6 +1,6 @@
 # Attributes and Aspects
 
-Characters have six **attributes**, each representing a different raw ability. Attribute values are whole numbers (minimum 0) that range from 0 to 6, with 7+ possible for legendary characters.
+Characters have **six attributes**, each representing a different raw ability. Attribute values are whole numbers (minimum 0) that range from 0 to 6, with 7+ possible for legendary characters.
 
 **POW (Power)**
 
@@ -34,7 +34,7 @@ Characters have six **attributes**, each representing a different raw ability. A
 
 ------
 
-Characters also have three **aspects**, representing the three foundational pillars that everything about them is built on.
+Characters also have **three aspects**, representing the three foundational pillars that everything about them is built on.
 
 **BODY**
 
@@ -49,7 +49,7 @@ Characters also have three **aspects**, representing the three foundational pill
 **SOUL**
 
 - Derived from: **PRE + LUCK**.
-- Affects Strain; Momentum; Resolve; Max Bonds; Soul mastery slots.
+- Affects Strain; Momentum; Resolve; Bonds; Soul mastery slots.
 
 > [!TIP]
 >

@@ -28,11 +28,7 @@ A starting CR3 character gets **4 attribute points** to assign among their six a
 >
 > For "Cinematic" campaigns starting at CR5, a character gets **5 attribute points**, and **no more than 3 points** can be assigned to any single attribute.
 
-Once the attribute points are assigned, the three aspects (BODY, MIND, SOUL) are calculated:
-
-- BODY = POW + AGI
-- MIND = REA + INS
-- SOUL = PRE + LUCK
+Once the attribute points are assigned, the three aspects are calculated by summing their corresponding attributes (POW+AGI for BODY, REA+INS for MIND, and PRE+LUCK for SOUL).
 
 > [!TIP]
 >
