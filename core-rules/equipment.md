@@ -8,11 +8,11 @@ Characters can carry three kinds of equipment:
 
 > [!IMPORTANT]
 >
-> Standard adventuring gear is not tracked. It is assumed that every character has reasonable access to any piece of mundane adventuring gear, and thus it doesn't have to be accounted for on their character sheet. Similarly, players who receive MacGuffins, maps, or other plot-specific items are assumed to just be carrying them without needing to be accounted for on their character sheet.
+> Standard adventuring gear is not tracked. It is assumed that every character has reasonable access to any piece of mundane adventuring gear, and thus it doesn't have to be accounted for on their character sheet. Similarly, players who receive MacGuffins, maps, or other plot-specific items are assumed to be carrying them without needing to be accounted for on their character sheet.
 
 ## Gear
 
-Every character starts out with **3 gear slots**, which can be used to equip **weapons**, **armor**, or **spell foci**. Some archetype abilities and masteries may increase the number of gear slots a character could have.
+Every character starts out with **3 gear slots**, which can be used to equip **weapons**, **armor**, or **spell foci**. Some archetype abilities and masteries may increase a character's gear slots.
 
 Characters can freely choose the combination of gear they want to equip, but they can only equip **one armor** at a time.
 
@@ -52,7 +52,7 @@ Explanation:
 >
 > For a full list of available weapons, refer to the [Weapons Catalog](../catalog/equipment/weapons.md).
 
-By default, all characters will have the **Unarmed Attack** weapon always equipped. This does not take up any gear slots.
+All characters always have the **Unarmed Attack** weapon equipped. This does not take up any gear slots.
 
 ```
 [WEAPON] Unarmed Attack
@@ -111,7 +111,7 @@ Starting characters don't receive any relics; they are earned and discovered thr
 
 ## Consumables
 
-Consumables are **single-use items** that can be used for healing, buffing, de-buffing, or even attacking. Adventurers are assumed to be generally well prepared and always in possession of a good mix of consumables for most situations. Consumables are not tracked individually, but instead are represented using consumable points.
+Consumables are **single-use items** that can be used for healing, buffing, de-buffing, or even attacking. Adventurers are assumed to be well prepared, with a good mix of consumables for most situations. Consumables are not tracked individually, but instead are represented using consumable points.
 
 All characters start out with **2 consumable points**, which is also the maximum number of consumable points they can have (archetype abilities or masteries could increase this).
 
@@ -127,14 +127,14 @@ By default, all characters have access to **common consumables**. As characters 
 
 ## Disabling Equipment
 
-Sometimes, a character's equipment may become disabled. Disabled equipment still resides on the character sheet, but they do not grant any passive benefits, and cannot be used until the cause of the disabling is rectified:
+A character's equipment may become disabled. Disabled equipment still resides on the character sheet, but they do not grant any passive benefits, and cannot be used until the cause of the disabling is rectified:
 
 - Disabled **weapons** cannot be used for attacks or to deflect.
 - Disabled **armor** does not offer its protection effect any more. However, the armor penalty (if any) still applies.
 - A disabled **spell focus** does not count towards a spellcaster having a spell focus equipped anymore (-1d penalty on spell rolls).
 - Disabled **relics** do not grant their active nor passive benefits anymore.
 
-If something causes a character's **consumables** to be disabled, they just mark off and lose a consumable point.
+If something causes a character's **consumables** to be disabled, they lose a consumable point.
 
 ## Step 5 - Choose Equipment
 

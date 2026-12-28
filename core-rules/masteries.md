@@ -17,12 +17,12 @@ In order for a character to equip a mastery, they must meet the prerequisites (i
 
 Masteries are slotted into mastery slots. Mastery slots are typed and can only hold masteries of the right type. Wildcard mastery slots can hold masteries of any type.
 
-- Body mastery slots = BODY
-- Mind mastery slots = MIND
-- Soul master slots = SOUL
-- Wildcard mastery slots = 1 + 1 more at every 5 character ranks (CR5, CR10, etc.)
+- Body mastery slots = BODY.
+- Mind mastery slots = MIND.
+- Soul mastery slots = SOUL.
+- Wildcard mastery slots = 1 + 1 more at every 5 character ranks (CR5, CR10, etc.).
 
-Some archetype abilities or special equipment may grant **bonus mastery slots**. These bonus slots will usually come with restrictions on what kind of masteries can be equipped.
+Some archetype abilities or special equipment may grant **bonus mastery slots**. These bonus slots state which masteries they can hold.
 
 Not all mastery slots need to be filled with masteries; the player can always choose to not fill all their slots.
 
@@ -36,9 +36,9 @@ Masteries may belong to mastery sets. If a character has equipped **all of the m
 
 ## Retraining Masteries
 
-During **downtime**, players can rearrange their mastery loadouts freely. If required, the GM will work with the player on a narrative reason as to why the character's abilities have changed.
+During **downtime**, players can rearrange their mastery loadouts freely. The GM may work with the player on a narrative reason as to why the character's abilities have changed.
 
-By default, **masteries in bonus mastery slots can also be retrained**, unless explicitly specified, and also as long as the usage restrictions from the bonus mastery slots are satisfied.
+**Masteries in bonus mastery slots can also be retrained**, unless explicitly specified, and also as long as the usage restrictions from the bonus mastery slots are satisfied.
 
 > [!NOTE]
 >

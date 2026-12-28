@@ -16,13 +16,13 @@ Every rank that is invested into an archetype grants bonuses and abilities. Each
 
 **Path Archetype**
 
-- Examples: Warrior, Scholar, Rogue, Barbarian, Channeler
+- Examples: Warrior, Scholar, Rogue, Barbarian, Channeler.
 - These represent basic **starting professions and jobs**. They may have attribute prerequisites, but they will always be obtainable by a starting character.
 - Path archetypes are **capped at 3 ranks**.
 
-**Advanced Archetypes**
+**Advanced Archetype**
 
-- Examples: Magic Knight, Ninja, Fallen One
+- Examples: Magic Knight, Ninja, Fallen One.
 - These are **specialist** archetypes with steeper prerequisites, usually requiring higher attribute minimums and one or more path or ancestry archetypes **realized**.
 - Advanced archetypes are **capped at 3 or more ranks**, depending on the archetype.
 
@@ -32,7 +32,7 @@ Every rank that is invested into an archetype grants bonuses and abilities. Each
 
 ## Realizing an Archetype
 
-An archetype at its **maximum rank** is considered as realized. Realizing an archetype unlocks its most powerful capstone abilities, and qualifies the character to equip its Limit Breaks. Realized archetypes usually also act as prerequisites for advanced archetypes.
+An archetype at its **maximum rank** is considered realized. Realizing an archetype unlocks its most powerful capstone abilities, and qualifies the character to equip its Limit Breaks. Realized archetypes usually also act as prerequisites for advanced archetypes.
 
 ## Step 3 - Choose Archetypes
 

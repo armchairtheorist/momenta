@@ -49,7 +49,7 @@ Characters also have **three aspects**, representing the three foundational pill
 **SOUL**
 
 - Derived from: **PRE + LUCK**.
-- Affects Strain; Momentum; Resolve; Bonds; Soul mastery slots.
+- Affects Strain; Momentum; Resolve; bonds; Soul mastery slots.
 
 > [!TIP]
 >

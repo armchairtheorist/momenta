@@ -2,7 +2,7 @@
 
 A thread is a short phrase that describes a **chapter of a character's life**, or a particular experience they had. Threads help determine what a character knows, and can also be invoked during narrative rolls to get a **+2d bonus** to the roll.
 
-All characters begin with **3 threads**, which must be written during character creation. Since threads are freeform phrases and can potentially be anything, they have to be ratified by the GM.
+All characters begin with **3 threads**, which must be written during character creation. Since threads are freeform phrases and can be anything, they have to be ratified by the GM.
 
 > [!TIP]
 >
@@ -38,7 +38,7 @@ Once earned, threads cannot be retrained. However, if a player feels that a thre
 
 ## Knowledge
 
-Action rolls are generally not required for knowledge checks. Instead, the GM will make a simple determination on the fly on what the character's knowledge level is for any subject in the world:
+Knowledge does not need an action roll. Instead, the GM will make a simple determination on the fly on what the character's knowledge level is for any subject in the world:
 
 - **Expert** - a character is an expert in a subject if they have a thread that plausibly justifies it.
 - **Familiar** - a character may not have an applicable thread, but their concept line plausibly provides the character with exposure to the subject.

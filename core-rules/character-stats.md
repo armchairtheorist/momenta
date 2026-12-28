@@ -2,7 +2,7 @@
 
 ## Vitality
 
-Vitality represents a character's physical health. During combat scenes, attacks cause damage which is deducted from the character's Vitality. If damage **reduces a character's Vitality to 0 or below**, the character will **receive a Wound**, and their **Vitality is restored back to full**. If the character has too many Wounds, they **risk becoming Defeated**.
+Vitality represents a character's physical health. During combat scenes, attacks cause damage which is deducted from the character's Vitality. If damage reduces a character's Vitality to **0 or below**, the character will receive a **Wound**, and their Vitality is restored back to full. If the character has too many Wounds, they risk becoming **Defeated**.
 
 A character's **Max Vitality** is calculated as **(BODY + 3) × 3**. Their Vitality can never exceed their Max Vitality.
 
@@ -10,13 +10,13 @@ A character's **Max Vitality** is calculated as **(BODY + 3) × 3**. Their Vital
 
 Besides physical damage, a character may also gain mental and spiritual stress called Strain. Strain may be caused by powerful enemy attacks, witnessing horror, or even voluntarily taken to power certain abilities. 
 
-A character's **Max Strain** is calculated as **MIND + SOUL + 3**. If a character gains enough Strain to **reach or exceed their Max Strain**, they **suffer a Burden**, and their **Strain is cleared**. If a character is carrying too many Burdens, they **risk becoming Lost**.
+A character's **Max Strain** is calculated as **MIND + SOUL + 3**. If a character gains enough Strain to **reach or exceed** their Max Strain, they suffer a **Burden**, and their Strain is cleared. If a character is carrying too many Burdens, they risk becoming **Lost**.
 
 ## Wounds and Burdens
 
-Characters have **Wound slots**, which represent the maximum number of Wounds that they can receive. If all of their slots are filled, and they need to take another Wound, they **become Defeated immediately**.
+Characters have **Wound slots**, which represent the maximum number of Wounds that they can receive. If all of their slots are filled, and they need to take another Wound, they become **Defeated** immediately.
 
-Similarly, characters have **Burden slots**, and if a character needs to gain a Burden when all of their slots are already filled, then they **become Lost immediately**.
+Similarly, characters have **Burden slots**, and if a character needs to gain a Burden when all of their slots are already filled, then they become **Lost** immediately.
 
 All characters start with **3 Wound slots** and **3 Burden slots**.
 
@@ -32,7 +32,7 @@ Vigor represents a character's pool of "action points", that can be spent during
 
 All characters start with **Max Vigor equal to 7**, and as characters rank up, their Max Vigor will increase.
 
-Characters **refresh Vigor at the beginning of each turn** equal to **3 + (BODY / 2)**.
+Characters refresh Vigor at the beginning of each turn equal to **3 + (BODY / 2)**.
 
 ## Guard
 
@@ -40,21 +40,21 @@ Guard is an abstract representation of a character's armor and passive defenses,
 
 At the beginning of every turn, if the character's Guard is less than their **Max Guard**, then their Guard is automatically replenished to their Max Guard (i.e., replenished to full).
 
-Most characters **start with Max Guard of 0**, unless an archetype says otherwise. Equipping armor or certain masteries may also increase a character's Max Guard. Max Guard gained from different sources is added together.
+Characters **start with Max Guard of 0**, unless an archetype says otherwise. Equipping armor or certain masteries may also increase a character's Max Guard. Max Guard gained from different sources is added together.
 
-Unlike other stats, a character's **Guard may temporarily exceed Max Guard**. When that happens, it is called **Over-Guard**. A character with Over-Guard will not have their Guard replenished to its Max Guard value at the beginning of the turn (since it would not be less than their Max Guard).
+Unlike other stats, a character's Guard may temporarily exceed Max Guard. When that happens, it is called **Over-Guard**. A character with Over-Guard will not have their Guard replenished to its Max Guard value at the beginning of the turn (since it would not be less than their Max Guard).
 
 ## Speed (SPD), Senses (SEN), and SIZE
 
 SPD, SEN, and SIZE are determined by the character's **chosen ancestry archetype**.
 
-SPD represents how many spaces (either squares or hexes) a character can travel every time they **take the Move maneuver**. Most ancestries will have values **between 4 and 6**.
+SPD represents how many spaces (either squares or hexes) a character can travel every time they take the **Move** maneuver. Most ancestries will have values **between 4 and 6**.
 
 > [!NOTE]
 >
 > Grid-based combat in *CrossCut* can be played on either **square** or **hex** maps. For convenience, we will refer to only "spaces" in the rules text when it comes to movement and ranges, but know that it applies to both squares and hexes.
 
-SEN represents the effective range in spaces that a character can **perceive without penalty**. Typical values range **between 10 and 15**.
+SEN represents the effective range in spaces that a character can perceive without penalty. Typical values range **between 10 and 15**.
 
 Lastly, SIZE represents how physically big the character is, and most starting characters will be one of the **SIZE 1 variants**. The number value in the SIZE stat determines the width, in spaces, of the square area that the character occupies.
 

@@ -21,32 +21,32 @@ Unlike threads, bonds do not need to be ratified by the GM, and the player can b
 
 ## Bond Intensity
 
-Each bond is measured by its **intensity level from 1-5**, and it grows by accumulating **strands**. By default, every character has Bond 0 towards everyone else, which means no bond is in place.
+Each bond is measured by its **intensity level from 1-5**, and it grows by accumulating **strands**. Every character has Bond 0 towards everyone else, which means no bond is in place.
 
 **Bond 1 - Fleeting Bond**
 
-- Requires 1 cumulative strand
+- Requires 1 cumulative strand.
 - Unlocks:
   1. The bond can be **invoked** for an action roll by spending 1 Resolve before the roll, **adding 1 success** to the roll (this can either be invoked for the character's own roll, or their bond target's roll).
   2. The bond can be used for a **Momentous Development** instead of a thread.
 
 **Bond 2 - Rooted Bond**
 
-- Requires 3 cumulative strands
+- Requires 3 cumulative strands.
 - Unlocks:
   1. The character can **Carry** their bond target during **group narrative rolls**.
   2. The character gains the **Stay With Me!** maneuver which can be used on their bond target during combat scenes.
 
 **Bond 3 - Enduring Bond**
 
-- Requires 6 cumulative strands
+- Requires 6 cumulative strands.
 - Unlocks:
   1. The character is considered to be at least **Familiar** with any subject that is central to the bond target's life or existence.
   2. If two characters hold **mutual Bond 3**, they may perform **Tandem Maneuvers** during combat scenes.
 
 **Bond 4 - Profound Bond**
 
-- Requires 10 cumulative strands
+- Requires 10 cumulative strands.
 - Unlocks:
   1. The character and the bond target can **communicate simple intentions** without needing to speak or verbalize, as long as they can visually see each other (GM adjudicates on what is considered a simple intention).
   2. If two characters hold **mutual Bond 4**, they may perform **Tandem Limit Breaks** during combat scenes.
@@ -54,7 +54,7 @@ Each bond is measured by its **intensity level from 1-5**, and it grows by accum
 
 **Bond 5 - Unbreakable Bond**
 
-- Requires 15 cumulative strands
+- Requires 15 cumulative strands.
 - Unlocks:
   1. The bond **no longer counts towards the character's Max Bonds**.
   2. The bond can be invoked for an action roll **after the roll** instead of before the roll.
@@ -75,7 +75,7 @@ Strands are earned whenever opportunities to strengthen the bond between the cha
 
 Bond intensity **grows** as strands are accumulated towards that bond.
 
-Bonds can also become **strained**, usually as a consequence from narrative play. If the GM decides that a bond is strained, then the **bond intensity decreases by 1**, and the number of strands currently invested in the bond is readjusted to the minimum value of the lower intensity level. Any strands lost in this manner are lost permanently.
+Bonds can also become **strained** as a consequence of narrative play. If the GM decides that a bond is strained, then the **bond intensity decreases by 1**, and the number of strands currently invested in the bond is readjusted to the minimum value of the lower intensity level. Any strands lost in this manner are lost permanently.
 
 > [!TIP]
 >

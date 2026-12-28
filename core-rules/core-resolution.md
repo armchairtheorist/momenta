@@ -2,7 +2,7 @@
 
 The core resolution mechanic in *CrossCut* is the **action roll**, which involves building a d6 dice pool based on a **chosen attribute**, and **applying modifiers** that add or remove dice from the pool.
 
-Roll the pool of d6s, and each die that shows a **5 or 6 is a success**. The number of successes determines the result of the action roll, with a higher number of successes generally equating to a better outcome.
+Roll the pool of d6s, and each die that shows a **5 or 6 is a success**. The number of successes determines the result of the action roll, with more successes giving a better outcome.
 
 > [!IMPORTANT]
 >
@@ -10,7 +10,7 @@ Roll the pool of d6s, and each die that shows a **5 or 6 is a success**. The num
 
 > [!IMPORTANT]
 >
-> Whenever there is a need for any division or calculation of fractional values, **always round down** by default, unless the rules explicitly mention otherwise.
+> Whenever there is a need for any division or calculation of fractional values, **always round down**, unless the rules explicitly mention otherwise.
 
 ## Applying Modifiers
 
@@ -43,7 +43,7 @@ Spark dice apply to every action roll, but they do not apply to action rolls tha
 
 ## Opposition Rolls
 
-Sometimes, another character will have the opportunity to oppose an action roll with their own action roll. Their action roll is called an opposition roll.
+Another character may have the opportunity to oppose an action roll with their own action roll. Their action roll is called an opposition roll.
 
 To resolve an opposition roll:
 
@@ -51,7 +51,7 @@ To resolve an opposition roll:
 - Roll the action roll next, and count the number of successes.
 - Subtract the opposition roll's successes from the action roll's successes (minimum 0).
 
-A strong opposition roll can effectively negate an action roll by zeroing out all its successes.
+A strong opposition roll can negate an action roll by zeroing out all its successes.
 
 ## Types of Action Rolls
 
@@ -68,14 +68,14 @@ A strong opposition roll can effectively negate an action roll by zeroing out al
 **Narrative Rolls**
 
 - Narrative rolls are action rolls made to resolve narrative actions, and yield one of the five narrative action results: "Success with a Bonus", "Success", "Success at a Cost", "Failure", "Catastrophic Failure".
-- Narrative rolls are mostly made during narrative scenes, but occasionally the GM may require characters to make narrative rolls during combat scenes as well.
+- Narrative rolls are made during narrative scenes, and the GM may also call for them during combat scenes.
 
 **Luck Rolls**
 
 - Luck rolls (a.k.a. **testing your luck**) are action rolls that use the LUCK attribute, and are treated differently from other action rolls:
   - Luck rolls **do not apply any modifiers**.
   - Abilities that change the number of successes (e.g., Momentous Feat, invoking bonds) **do not apply to luck rolls**.
-  - Luck rolls **cannot be opposed**. However, a luck roll may serve as an opposition roll to another action roll in certain situations.
+  - Luck rolls **cannot be opposed**. However, a luck roll may serve as an opposition roll to another action roll.
 
 ## Dice Pool Sizes
 
