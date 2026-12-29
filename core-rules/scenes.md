@@ -11,14 +11,14 @@
 **Combat Scenes**
 
 - Played out on a battle map like a **tabletop wargame**.
-- Characters work towards specific encounter objectives, and engage enemies in tactical turn-based combat.
+- Characters work towards specific combat objectives, and engage enemies in tactical turn-based combat.
 - Movement, positioning, terrain, and tactical decision-making are all important; players get to showcase their different character builds and playstyles.
 
 **Interludes**
 
 - Right after a combat scene concludes, and before the next scene happens, the GM may allow the players to take a **quick break to replenish resources**, which is called an interlude.
 - Interludes are played as an abbreviated narrative scene with a limited set of actions that the characters can take.
-- Interludes count as its own scene, and it begins right after the combat scene concludes, and ends before the next scene happens.
+- An interludes counts as its own scene.
 
 **Downtime**
 

@@ -22,11 +22,11 @@ Every character starts out with a **name**, and a one-sentence description of th
 
 ## Step 2 - Assign Attributes
 
-A starting CR3 character gets **4 attribute points** to assign among their six attributes (POW, AGI, REA, INS, PRE, LUCK). **No more than 2 points** can be assigned to any single attribute.
+A starting CR3 character gets **4 attribute points** to assign among their six attributes (POW, AGI, REA, INS, PRE, LUCK). **No more than 2 points** can be assigned to any single attribute during character creation.
 
 > [!IMPORTANT]
 >
-> For "Cinematic" campaigns starting at CR5, a character gets **5 attribute points**, and **no more than 3 points** can be assigned to any single attribute.
+> For "Cinematic" campaigns starting at CR5, a character gets **5 attribute points**, and **no more than 3 points** can be assigned to any single attribute during character creation.
 
 Once the attribute points are assigned, the three aspects are calculated by summing their corresponding attributes (POW+AGI for BODY, REA+INS for MIND, and PRE+LUCK for SOUL).
 
