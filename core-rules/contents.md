@@ -37,12 +37,11 @@
 ## GM's Guide
 - [Running the Game](running-the-game.md)
 - [The Mission Loop](the-mission-loop.md)
-- [Meritsof Play](merits.md)
+- [Merits](merits.md)
 - [Building Encounters](building-encounters.md)
 
 ## Appendices
 - [Appendix A · Tags](tags.md)
-- [Appendix B · Glossary](glossary.md)
 
 ## XXX Holding Pen
 - [Combination Weapons](combination-weapons.md)
