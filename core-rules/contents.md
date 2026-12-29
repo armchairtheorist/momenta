@@ -5,6 +5,7 @@
 - [Attributes and Aspects](attributes-aspects.md)
 - [Core Resolution](core-resolution.md)
 - [Dice Patterns and Flourishes](dice-patterns-flourishes.md)
+- [Momentum](momentum.md)
 
 ## Characters
 - [Creating a Character](creating-a-character.md)
@@ -15,7 +16,6 @@
 - [Bonds](bonds.md)
 - [Character Stats](character-stats.md)
 - [Character Advancement](character-advancement.md)
-- [Momentum](momentum.md)
 
 ## Narrative Scenes
 - [Narrative Actions](narrative-actions.md)
