@@ -1,4 +1,4 @@
-# Character Basics
+# Creating a Character
 
 We will go through the full character creation process and build Mira, the Half-Elf skirmisher.
 

@@ -1,23 +1,21 @@
 - [Introduction](introduction.md)
 
 ## Basic Concepts
+- [Scenes](scenes.md)
 - [Attributes and Aspects](attributes-aspects.md)
 - [Core Resolution](core-resolution.md)
 - [Dice Patterns and Flourishes](dice-patterns-flourishes.md)
 
-## Character Creation
-- [Character Basics](character-basics.md)
+## Characters
+- [Creating a Character](creating-a-character.md)
 - [Archetypes](archetypes.md)
 - [Masteries](masteries.md)
 - [Equipment](equipment.md)
 - [Threads](threads.md)
 - [Bonds](bonds.md)
 - [Character Stats](character-stats.md)
-
-## Playing the Game
-- [Scenes](scenes.md)
-- [Momentum](momentum.md)
 - [Character Advancement](character-advancement.md)
+- [Momentum](momentum.md)
 
 ## Narrative Scenes
 - [Narrative Actions](narrative-actions.md)

@@ -43,7 +43,7 @@ Momentum carries over from scene to scene, and is **reset to 0 at downtime.**
 | Narrative | The party successfully overcomes a **significant obstacle or challenge** | +1 / +2 (GM discretion) |
 | Any       | Get **4+ rolled successes** on an action roll (only naturally-rolled successes count, including spark dice) | +1 (1/player/scene)     |
 
-Special abilities or masteries may also grant additional ways to earn Momentum.
+Special abilities may also grant additional ways to earn Momentum.
 
 ## Losing Momentum
 
@@ -66,4 +66,4 @@ Any player may choose to spend from the pool, and the GM settles any disputes.
 | Any       | **Momentous Feat** - Add successes to any ally's action roll. Any player can decide to apply this after the roll is made. This cannot be applied on luck rolls. | 1 per success added (max 3) |
 | Narrative | **Momentous Development** - Players declare a fact into the fiction that one of the character's threads (or bonds) makes plausible. This can take the form of a flashback, or a serendipitous coincidence, or some other plausible development within the scene that helps the party's current situation (subject to GM adjudication). | 1                           |
 
-Some special abilities may also require spending Momentum to use.
+Special abilities may also require spending Momentum to use.

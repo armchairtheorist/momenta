@@ -14,7 +14,7 @@ To trigger a flourish, individual die values from the dice pool are **assigned t
 
 > [!TIP]
 >
-> Mira has these flourishes at her disposal:
+> Mira, our example has these flourishes at her disposal:
 >
 > - Critical Hit, which triggers on a Triple.
 > - Venom Strike, which also triggers on a Triple.

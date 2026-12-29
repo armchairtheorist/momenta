@@ -18,7 +18,7 @@
 
 - Right after a combat scene concludes, and before the next scene happens, the GM may allow the players to take a **quick break to replenish resources**, which is called an interlude.
 - Interludes are played as an abbreviated narrative scene with a limited set of actions that the characters can take.
-- An interludes counts as its own scene.
+- An interlude counts as its own scene.
 
 **Downtime**
 

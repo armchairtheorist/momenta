@@ -9,13 +9,13 @@ Characters gain a rank by banking these **merits** during downtime. When a chara
 > The number of merits it takes to gain one CR is dependent on the campaign difficulty, which will be told to the players by the GM. For a standard "Heroic" campaign, it takes 5 merits per rank.
 >
 
-As CR increase, attributes, mastery slots, and Vigor will also increase.
+As CR increases, attributes, mastery slots, and Vigor will also increase.
 
 - **Attributes** - At every even rank from CR4, the character can choose to gain **+1 to an attribute** of their choice. This also increases the corresponding aspect, number of mastery slots, as well as any other stats that are derived from the attribute increase. The equilibrium rule applies here when determining which attributes are eligible to be increased.
-- **Wildcard slots** - Starting from CR5, and at each multiple of 5 character ranks , gain **+1 wildcard mastery slot**.
+- **Wildcard slots** - Starting from CR5, and at each multiple of 5 character ranks, gain **+1 wildcard mastery slot**.
 - **Vigor** - Starting from CR7, and at each multiple of 7 character ranks, gain **+1 Max Vigor**.
 
-This table summarizes all the different advancements at each character rank. Bolded cells mark "new at this rank."
+This table summarizes all the different advancements at each character rank. **Bolded cells mark what's new at each rank**.
 
 | Character Rank (CR) | Tier of Play | Attributes        | Wildcard slots | Max Vigor     |
 | ------------------- | ------------ | ----------------- | -------------- | ------------- |
@@ -39,3 +39,18 @@ This table summarizes all the different advancements at each character rank. Bol
 | 20                  | Veteran      | +1                | **5**          | 9             |
 | 21                  | **Paragon**  |                   | 5              | **10**        |
 | 22+                 | Paragon      | +1 every other CR | +1 every 5 CR  | +1 every 7 CR |
+
+## Tiers of Play
+
+*CrossCut* organizes 18 ranks of play (CR3 to CR20) plus open-ended Paragon play (CR21+) into four **tiers of play**, which describe how far the party has come in its journey and helps guide the GM in scaling the challenges the players will face.
+
+| Tier of Play | Party Identity                                               | Typical Attack Pool |
+| :----------- | :----------------------------------------------------------- | :------------------ |
+| Novice       | Adventuring rookies with distinct archetype identities and modest combat tools. | 3-5 dice            |
+| Seasoned     | Veterans of multiple missions with mature builds and signature moves. | 5-6 dice            |
+| Veteran      | Renowned heroes with mastery of multiple archetypes, and ready for legendary-tier challenges. | 6-7 dice            |
+| Paragon      | Mythic figures with open-ended progression for the players and GM to go all out. | 7+ dice             |
+
+> [!NOTE]
+>
+> The **typical attack pool** is a design guidance, and is not intended to be a specific rule or constraint for character builds.
