@@ -36,7 +36,7 @@ Threads can be earned throughout the course of adventuring in two ways:
 
 Once earned, threads cannot be retrained. However, if a player feels that a thread is not working, they can propose to rewrite a thread into something else that is more usable, with the GM's consent.
 
-## Knowledge
+## Knowledge Levels
 
 Knowledge does not need an action roll. Instead, the GM will make a simple determination on the fly on what the character's knowledge level is for any subject in the world:
 

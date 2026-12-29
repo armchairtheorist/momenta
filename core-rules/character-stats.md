@@ -96,4 +96,4 @@ Calculate the character’s derived stats, including Max Vitality, Max Strain, M
 
 ------
 
-That is it! The character creation process is complete. See Mira's [full character sheet](../catalog/characters/mira.md) for the finished character.
+That is it! The character creation process is complete. See Mira's [full character sheet](../catalog/characters/mira.md).

@@ -15,8 +15,9 @@
 - [Character Stats](character-stats.md)
 
 ## Playing the Game
-- [The Loop of Play](the-loop-of-play.md)
+- [Scenes](scenes.md)
 - [Momentum](momentum.md)
+- [Character Advancement](character-advancement.md)
 
 ## Narrative Scenes
 - [Narrative Actions](narrative-actions.md)
@@ -35,11 +36,10 @@
 - [Bonds in Combat](bonds-in-combat.md)
 - [Limit Breaks](limit-breaks.md)
 
-## Missions and Campaigns
+## GM's Guide
 - [Running the Game](running-the-game.md)
 - [The Mission Loop](the-mission-loop.md)
 - [Merits and Tiers of Play](merits-and-tiers-of-play.md)
-- [Character Advancement](character-advancement.md)
 - [Building Encounters](building-encounters.md)
 
 ## Appendices
