@@ -42,15 +42,15 @@ This table summarizes all the different advancements at each character rank. **B
 
 ## Tiers of Play
 
-*CrossCut* organizes 18 ranks of play (CR3 to CR20) plus open-ended Paragon play (CR21+) into four **tiers of play**, which describe how far the party has come in its journey and helps guide the GM in scaling the challenges the players will face.
+*CrossCut* organizes 18 ranks of play (CR3 to CR20) plus open-ended Paragon play (CR21+) into four **tiers of play**, which describe how far the party has come in its journey and help guide the GM in scaling the challenges the players will face.
 
-| Tier of Play | Party Identity                                               | Typical Attack Pool |
-| :----------- | :----------------------------------------------------------- | :------------------ |
-| Novice       | Adventuring rookies with distinct archetype identities and modest combat tools. | 3-5 dice            |
-| Seasoned     | Veterans of multiple missions with mature builds and signature moves. | 5-6 dice            |
-| Veteran      | Renowned heroes with mastery of multiple archetypes, and ready for legendary-tier challenges. | 6-7 dice            |
-| Paragon      | Mythic figures with open-ended progression for the players and GM to go all out. | 7+ dice             |
+| Tier of Play | CR           | Party Identity                                               | Typical Attack Pool |
+| :----------- | ------------ | :----------------------------------------------------------- | :------------------ |
+| Novice       | CR3 to CR8   | Adventuring rookies with distinct archetype identities and modest combat tools. | 3-5 dice            |
+| Seasoned     | CR9 to CR14  | Proven adventurers with mature builds and signature moves.   | 5-6 dice            |
+| Veteran      | CR15 to CR20 | Renowned heroes with mastery of multiple archetypes, and ready for legendary-tier challenges. | 6-7 dice            |
+| Paragon      | CR21+        | Mythic figures with open-ended progression for the players and GM to go all out. | 7+ dice             |
 
 > [!NOTE]
 >
-> The **typical attack pool** is a design guidance, and is not intended to be a specific rule or constraint for character builds.
+> The **typical attack pool** is design guidance, and is not intended to be a specific rule or constraint for character builds.

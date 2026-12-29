@@ -1,6 +1,4 @@
-# Merits and Tiers of Play
-
-## Merits
+# Merits
 
 **Merits** are *CrossCut*'s coarse, event-based advancement currency, awarded on **objective completion**. Merits accumulate across the entire mission, and are converted to ranks for character advancement.
 

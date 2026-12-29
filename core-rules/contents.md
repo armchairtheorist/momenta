@@ -37,7 +37,7 @@
 ## GM's Guide
 - [Running the Game](running-the-game.md)
 - [The Mission Loop](the-mission-loop.md)
-- [Merits and Tiers of Play](merits-and-tiers-of-play.md)
+- [Meritsof Play](merits.md)
 - [Building Encounters](building-encounters.md)
 
 ## Appendices
