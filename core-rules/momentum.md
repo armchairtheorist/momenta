@@ -1,61 +1,68 @@
 # Momentum
 
-**Momentum** is daring rewarded — on the battlefield, across a negotiating table, or in the moment you tell the truth that costs you — and it lasts only as long as you keep moving. It's a shared team resource that swells as the heroes seize the initiative, and it fuels their most powerful maneuvers, **Limit Breaks**.
+**Momentum** is a shared team resource that is earned through significant achievements, both in combat and narrative scenes. Earned momentum can be spent to turn the tide during times of despair, and to fuel powerful **Limit Break** maneuvers during combat.
 
-## Momentum
+Momentum is tracked at the party-level, and it starts at 0 and is **capped to a maximum** equal to the **sum of every character's SOUL + number of party members**
 
-Momentum is a pooled resource shared by the whole party. It starts at 0 up to a maximum value determined by the following:
+> [!IMPORTANT]
+>
+> For the purposes of calculating Max Momentum, only characters that belong to players are counted; NPC allies are not.
 
-```
-Max Momentum = Sum of every party member's SOUL + number of party members
-```
+> [!TIP]
+>
+> Party of 4 characters:
+>
+> - Character 1 - SOUL 1
+> - Character 2 - SOUL 0
+> - Character 3 - SOUL 3
+> - Character 4 - SOUL 3
+>
+> Max Momentum for this party is 11 (1 + 0 + 3 + 3 + 4).
 
-For the purposes of calculating Momentum, only party members that belong to players are counted; NPC allies are not.
-
-For example, if a party has 4 members, and they have SOUL scores of `1`, `0`, `3`, and `3`, then their Max Momentum is 11.
-
-Momentum is earned through **significant achievements** and lost through **genuine disasters.** Glory comes from worthy foes and turning points. However, Momentum can never rise above the maximum value, or be reduced below 0.
-
-Momentum **persists across interludes** within a mission and is **reset to 0 at downtime.**
+Momentum carries over from scene to scene, and is **reset to 0 at downtime.**
 
 > [!NOTE]
-> Having Momentum persist between combats encourages players to push on instead of frequently taking full rests by going into downtime.
+> This is heavily influenced by *Draw Steel*, where victories contribute to heroic resources and encourage players to push on instead of seeking respites after every difficult encounter.
+>
+> Momentum tries to achieve the same effect by encouraging players to push on with their earned momentum, since it will be reset to 0 if they go into downtime.
 
-## Gaining Momentum
+## Earning Momentum
 
-| Achievement                                                  | Momentum                |
-| ------------------------------------------------------------ | ----------------------- |
-| Defeat a **Grunt** or **Regular** enemy                      | none                    |
-| Defeat an **Elite** enemy                                    | +1                      |
-| Defeat a **Champion** enemy                                  | +2                      |
-| Defeat a **Nemesis** enemy                                   | +3                      |
-| Finish an encounter by achieving the **main encounter objective** | +3                      |
-| Achieve a **side encounter objective** (i.e., encounter challenge) | +1                      |
-| Perform a **cinematic or heroic act** that swings the combat in the Allies' favor | +1 (GM discretion)      |
-| Inflict the **Broken** condition on an enemy                 | +1                      |
-| Remove the **Defeated** or **Lost** condition from an ally   | +1                      |
-| The party successfully overcomes a **narrative challenge** during an **interlude** | +1 / +2 (GM discretion) |
-| Get 4+ rolled successes on an action roll (only naturally-rolled successes count, including spark dice) | +1 (1/player/scene)     |
+| Scene     | Event                                                        | Momentum Earned         |
+| --------- | ------------------------------------------------------------ | ----------------------- |
+| Combat    | Defeat a **Grunt** or **Regular** enemy                      | none                    |
+| Combat    | Defeat an **Elite** enemy                                    | +1                      |
+| Combat    | Defeat a **Champion** enemy                                  | +2                      |
+| Combat    | Defeat a **Nemesis** enemy                                   | +3                      |
+| Combat    | Complete the **primary combat objective**                    | +3                      |
+| Combat    | Complete an **optional combat objective**                    | +1                      |
+| Combat    | Perform a **cinematic or heroic act** that swings the combat in the allies' favor | +1 / +2 (GM discretion) |
+| Combat    | Inflict the **Broken** condition on any enemy                | +1                      |
+| Combat    | Remove the **Defeated** or **Lost** condition from an ally   | +1                      |
+| Narrative | The party successfully overcomes a **significant obstacle or challenge** | +1 / +2 (GM discretion) |
+| Any       | Get **4+ rolled successes** on an action roll (only naturally-rolled successes count, including spark dice) | +1 (1/player/scene)     |
 
-Other archetype abilities or masteries may also grant additional ways to gain Momentum.
+Special abilities or masteries may also grant additional ways to earn Momentum.
 
 ## Losing Momentum
 
-| Disaster                                               | Momentum                 |
-| ------------------------------------------------------ | ------------------------ |
-| A player character or ally is **Defeated** or **Lost** | -1                       |
-| Fail to achieve the **main encounter objective**       | -3                       |
-| Any other **significant setback or disaster** occurs   | -1 to -3 (GM discretion) |
+Devastating events may also cause Momentum to be lost.
+
+| Scene     | Event                                                        | Momentum                 |
+| --------- | ------------------------------------------------------------ | ------------------------ |
+| Combat    | A player character or ally becomes **Defeated** or **Lost**  | -1                       |
+| Combat    | End the combat scene without completing the **primary combat objective** | -3                       |
+| Narrative | The party suffers a **significant setback or disaster**      | -1 to -3 (GM discretion) |
 
 ## Spending Momentum
 
 Momentum can be spent to support allies and shift the momentum of battle against the enemy.
 
-| Spending Momentum                                            | Momentum            | Applies to              |
-| ------------------------------------------------------------ | ------------------- | ----------------------- |
-| **Limit Break** - Perform a Limit Break maneuver.            | 3                   | Combat                  |
-| **Momentous Fortune** - When a character tests their luck and receive an undesirable luck roll result, they can choose to reroll. This can only be done once per luck roll, and the character can choose the better result between the old and the new roll. | 2                   | Combat / Narrative Play |
-| **Momentous Feat** - Add successes to any ally's roll. The character can decide to apply this after the roll is made. Up to 3 successes can be added in this manner on a single roll. This cannot be applied when testing your luck. | 1 per success added | Combat / Narrative Play |
-| **Momentous Development** - Players can declare a fact into the fiction that one of the character's Threads makes plausible. This can represent a flashback, or a serendipitous coincidence, or some other plausible development that helps the party's current situation. | 1                   | Narrative Play          |
+| Scene     | Spend on                                                     | Cost                        |
+| --------- | ------------------------------------------------------------ | --------------------------- |
+| Combat    | **Limit Break** - Perform a Limit Break maneuver.            | 3                           |
+| Both      | **Momentous Fortune** - When a character gets a bad luck roll result, they can choose to reroll and can choose the better result between the old and new roll. | 2 (1/luck roll)             |
+| Both      | **Momentous Feat** - Add successes to an action roll. The character can decide to apply this after the roll is made. This cannot be applied on luck rolls. | 1 per success added (max 3) |
+| Narrative | **Momentous Development** - Players declare a fact into the fiction that one of the character's threads (or bonds) makes plausible. This can take the form of a flashback, or a serendipitous coincidence, or some other plausible development within the scene that helps the party's current situation (subject to GM adjudication). | 1                           |
 
-Momentum may also be spent to power certain special abilities, or spent out-of-combat in certain situations.
+Some special abilities may also require spending Momentum to use.
