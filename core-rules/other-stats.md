@@ -1,4 +1,4 @@
-# Character Stats
+# Other Stats
 
 ## Vitality
 

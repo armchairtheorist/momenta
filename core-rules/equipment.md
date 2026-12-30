@@ -18,7 +18,7 @@ Characters can freely choose the combination of gear they want to equip, but the
 
 By default, characters only have access to **Light weapons** and **Standard armor**. Martial archetypes may grant access to other kinds of weapons and armor, and spellcasting archetypes will grant access to spell foci.
 
-Gear can be freely swapped during downtime, or in between combat scenes with the GM's approval.
+Gear can be freely swapped during interludes and downtime.
 
 ### Weapons
 
@@ -99,11 +99,13 @@ Every spellcasting archetype grants access to a **basic spell focus**. It takes 
 
 ## Relics
 
-Relics are **unique magical items** that grant the wielder special abilities or bonuses. Relics are unlike normal gear, and need to be equipped into a relic slot.
+Relics are **unique magical items** that grant the wielder special abilities or bonuses. Relics are unlike normal gear, and need to be equipped into a relic slot to gain the benefits.
 
 Every character has a number of **relic slots equal to their MIND**. If their MIND is 0, then they are not mentally strong enough to tackle the strain from using a relic.
 
 Starting characters don't receive any relics; they are earned and discovered through adventure.
+
+If a character is holding onto multiple relics, they can be freely swapped during interludes and downtime.
 
 > [!IMPORTANT]
 >

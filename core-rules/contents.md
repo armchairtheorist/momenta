@@ -14,7 +14,7 @@
 - [Equipment](equipment.md)
 - [Threads](threads.md)
 - [Bonds](bonds.md)
-- [Character Stats](character-stats.md)
+- [Other Stats](other-stats.md)
 - [Character Advancement](character-advancement.md)
 
 ## Narrative Scenes
