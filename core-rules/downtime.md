@@ -54,7 +54,7 @@ Help an ally with their personal project, or with any other narrative rolls that
 ```
 [DOWNTIME ACTION] Seek a Cure
 
-Work to remove one story-anchored condition, Wound or Burden that cannot be cleared automatically. Depending on the nature of the ailment, the GM can choose to resolve the action with a successnarrative roll (GM to determine difficulty, but it should be at least Tricky), or if it is more serious, it can be handled like a personal project and tracked with a project clock.
+Work to remove one story-anchored condition, Wound or Burden that cannot be cleared automatically. Depending on the nature of the ailment, the GM can choose to resolve the action with a successful outcome on a narrative roll (GM to determine difficulty, but it should be at least Tricky), or if it is more serious, it can be handled like a personal project and tracked with a project clock.
 ```
 
 GMs are free to introduce other downtime actions as appropriate.

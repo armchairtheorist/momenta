@@ -48,7 +48,7 @@ There are five possible outcomes for narrative rolls, from worst to best:
 - **Success** - The character succeeds at whatever they set out to do.
 - **Success with a Bonus** - Not only does the character succeed, but they also receive an extra benefit or boon as determined by the GM.
 
-Any outcome that is at least a "Success at a Cost" is called a **successful outcome**. Similarly, and outcome that is "Failure" or worse is called a **failed outcome**.
+Any outcome that is at least a "Success at a Cost" is called a **successful outcome**. Similarly, any outcome that is "Failure" or worse is called a **failed outcome**.
 
 For "Success at a Cost" and "Catastrophic Failure" outcomes, the GM can use the options from the table below, or come up with anything else that they deem appropriate:
 
