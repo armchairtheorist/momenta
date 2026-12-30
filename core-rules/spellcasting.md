@@ -17,13 +17,13 @@ To cast a spell, the caster uses the **Cast a Spell** maneuver:
 2. **Decides how to further shape the spell** - i.e., upgrade the spell's range, duration, or area beyond the Art's **basic shape**.
 3. **Pays the total Vigor cost** - The Art's base cost plus all spell-shaping upgrades.
 4. **Make a spellcasting roll** - Roll using the caster's archetype-specified attribute (REA for Scholars, INS for Channelers, and so forth). Apply any penalties to the roll based on the chosen area shape.
-5. **Resolve the spell effect based on the number of successes**.
+5. **Resolve the spell effect based on the number of hits**.
 
 ## Arts and Resonances
 
 Every spell is a combination of one **Art** and one **Resonance**:
 
-- **Arts** provide the **structure**: base Vigor cost, basic shape (default range, duration, and area), defines shapeable dimensions, and the general effect bands (what each band of successes produces).
+- **Arts** provide the **structure**: base Vigor cost, basic shape (default range, duration, and area), defines shapeable dimensions, and the general effect bands (what each band of hits produces).
 - **Resonances** provide the **substance**: how the spellcasting roll resolves, what damage type or attack tags the spell carries, what conditions it applies, and any other *reshaping* of the Art's default behavior to suit the Resonance's fiction.
 
 A Resonance lists each Art it supports as a separate entry in its stat block. If a Resonance does not have an entry for an Art, that combination cannot be cast.
@@ -120,7 +120,7 @@ Instead of area shaping emanations and blasts as described above, spellcasters w
 
 ## Grazing with a Spell
 
-When a spellcasting roll produces **0 successes**, the caster takes **1 Strain**. If the caster has performed spell-shaping on the spell beyond the spell's basic shape, they take **2 Strain** instead. Note that the *graze* effect for the spell still applies.
+When a spellcasting roll produces **0 hits**, the caster takes **1 Strain**. If the caster has performed spell-shaping on the spell beyond the spell's basic shape, they take **2 Strain** instead. Note that the *graze* effect for the spell still applies.
 
 ## When a Caster is Defeated
 

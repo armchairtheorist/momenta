@@ -18,7 +18,7 @@
 | ------------------------------------------------------------ |
 | **Parry** (scripted defense, 1/round): oppose one melee attack against the Captain with **3d6**.<br />**Commander** (challenge class ability): allies within SEN/2 (5) squares receive **+1d** on action rolls.<br />Sheds 1 stack of each auto-clear and roll-to-clear condition at end of turn (persistent conditions unaffected). |
 
-| Hit Locations (Targeting Penalty) | Hit (1+ success) Effect | Wound Effect                                                 |
+| Hit Locations (Targeting Penalty) | 1+ Hit Effect           | Wound Effect                                                 |
 | --------------------------------- | ----------------------- | ------------------------------------------------------------ |
 | Mass (none)                       | -                       | -                                                            |
 | Edge (-2d penalty)                | **Hindered**            | Sword arm mangled: **Signature unavailable** for the rest of the fight. |

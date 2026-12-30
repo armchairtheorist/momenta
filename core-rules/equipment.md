@@ -46,7 +46,7 @@ Explanation:
 
   - If the attribute is written as POW/AGI, then the character can choose which attribute to use for attacks.
 
-- **Damage** is calculated based on a formula, where *S* represents the number of successes on the attack roll.
+- **Damage** is calculated based on a formula, where *S* represents the number of hits on the attack roll.
 
 > [!IMPORTANT]
 >

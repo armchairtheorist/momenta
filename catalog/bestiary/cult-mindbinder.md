@@ -11,14 +11,14 @@
 | Maneuver                                                     | Roll | Effect                                                       |
 | ------------------------------------------------------------ | ---- | ------------------------------------------------------------ |
 | Mind Spike (Mental, Range 12, Indefensible, Imprecise, Seeking; **Opposable by INS**) | 4d6  | Strain damage: 1 / 2 / 4 / 6                                 |
-| **Dread Whisper** (Telegraphed, Mental, Range 12, Indefensible, Imprecise, Seeking; **Opposable by INS**)<br />Lock: Target up to two creatures within range<br />Resolve: Start of first turn of next round | 4d6  | Strain damage: 2 / 4 / 6 / 9<br />2+ net successes: target gains **Frightened** (the Mindbinder is the source). |
+| **Dread Whisper** (Telegraphed, Mental, Range 12, Indefensible, Imprecise, Seeking; **Opposable by INS**)<br />Lock: Target up to two creatures within range<br />Resolve: Start of first turn of next round | 4d6  | Strain damage: 2 / 4 / 6 / 9<br />2+ net hits: target gains **Frightened** (the Mindbinder is the source). |
 | Unarmed Attack (Crushing, Melee 1)                           | 2d6  | Damage: 1 / 3 / 6 / 9                                        |
 
 | Abilities                                                    |
 | ------------------------------------------------------------ |
 | **Veil of Doubt** (scripted defense, 1/round): oppose one attack against the Mindbinder with **3d6**.<br />**Dreadful Aspect** (challenge class ability): first time a character sees the Mindbinder, they gain **Frightened**.<br />Sheds 1 stack of each auto-clear and roll-to-clear condition at end of turn (persistent conditions unaffected). |
 
-| Hit Locations (Targeting Penalty) | Hit (1+ success) Effect | Wound Effect                                                 |
+| Hit Locations (Targeting Penalty) | 1+ Hit Effect           | Wound Effect                                                 |
 | --------------------------------- | ----------------------- | ------------------------------------------------------------ |
 | Mass (none)                       | -                       | -                                                            |
 | Edge (-2d penalty)                | -                       | Concentration shattered: **Signature unavailable** next round. |

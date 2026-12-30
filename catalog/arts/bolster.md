@@ -18,7 +18,7 @@ Effect:
       and target gains +1d to all [Resonance-defined qualifying rolls] for the duration.
 - 3+: Apply the [Resonance-defined bolster effect],
       and target gains +2d to all [Resonance-defined qualifying rolls] for the duration.
-- OF: +2 Guard / success.
+- OF: +2 Guard / hit.
 
 Bolster ends immediately if the caster is Defeated.
 ```

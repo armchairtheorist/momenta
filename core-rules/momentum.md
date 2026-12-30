@@ -41,7 +41,7 @@ Momentum carries over from scene to scene, and is **reset to 0 at downtime.**
 | Combat    | Inflict the **Broken** condition on any enemy                | +1                      |
 | Combat    | Remove the **Defeated** or **Lost** condition from an ally   | +1                      |
 | Narrative | The party successfully overcomes a **significant obstacle or challenge** | +1 / +2 (GM discretion) |
-| Any       | Get **4+ rolled successes** on an action roll (only naturally-rolled successes count, including spark dice) | +1 (1/player/scene)     |
+| Any       | Get **4+ rolled hits** on an action roll (only naturally-rolled hits count, including spark dice) | +1 (1/player/scene)     |
 
 Special abilities may also grant additional ways to earn Momentum.
 
@@ -63,7 +63,7 @@ Any player may choose to spend from the pool, and the GM settles any disputes.
 | --------- | ------------------------------------------------------------ | --------------------------- |
 | Combat    | **Limit Break** - Perform a Limit Break maneuver.            | 3                           |
 | Any       | **Momentous Fortune** - Reroll a luck roll and keep the better result. | 2 (1/luck roll)             |
-| Any       | **Momentous Feat** - Add successes to any ally's action roll. Any player can decide to apply this after the roll is made. This cannot be applied on luck rolls. | 1 per success added (max 3) |
+| Any       | **Momentous Feat** - Add hits to any ally's action roll. Any player can decide to apply this after the roll is made. This cannot be applied on luck rolls. | 1 per hit added (max 3)     |
 | Narrative | **Momentous Development** - Declare a fact into the fiction (see [Narrative Actions](narrative-actions.md)). | 1                           |
 
 Special abilities may also require spending Momentum to use.

@@ -17,7 +17,7 @@
 | ------------------------------------------------------------ |
 | **Flight**: moves over creatures and obstacles; ignores ground-based difficult terrain. |
 
-| Hit Locations (Targeting Penalty) | Hit (1+ success) Effect                                      | Wound Effect                                    |
+| Hit Locations (Targeting Penalty) | 1+ Hit Effect                                                | Wound Effect                                    |
 | --------------------------------- | ------------------------------------------------------------ | ----------------------------------------------- |
 | Mass (none)                       | -                                                            | -                                               |
 | Wings (-2d penalty)               | Loses **Flight** until the end of its next turn (falls if airborne — untyped falling damage applies). | Loses **Flight** for the rest of the encounter. |

@@ -20,12 +20,12 @@ Effect (Vitality):
       Caster or target spends 1 Resolve (caster's choice).
 - 3+: Target recovers Vitality to full and gains the [Resonance-defined bonus effect]
       Caster or target spends 1 Resolve (caster's choice).
-- OF: +3 Guard / success.
+- OF: +3 Guard / hit.
 
 Effect (Strain):
 - 0s: Target clears 1 Strain. Caster takes Strain from grazing.
 - 1s: Target clears 2 Strain.
 - 2s: Target clears 3 Strain.
 - 3+: Target clears 5 Strain and gains the [Resonance-defined bonus effect]
-- OF: +2 additional Strain cleared / success.
+- OF: +2 additional Strain cleared / hit.
 ```

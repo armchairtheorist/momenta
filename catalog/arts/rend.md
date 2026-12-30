@@ -17,16 +17,16 @@ Effect (Vitality):
 - 1s: 5 damage.
 - 2s: 10 damage + 1 stack of [Resonance-defined condition].
 - 3+: 16 damage + 3 stacks of [Resonance-defined condition].
-- OF: +6 damage / success
+- OF: +6 damage / hit
 
 Effect (Strain):
 - 0s: 1 Strain. Caster takes Strain from grazing.
 - 1s: 2 Strain.
 - 2s: 3 Strain + 1 stack of [Resonance-defined condition].
 - 3+: 5 Strain + 3 stacks of [Resonance-defined condition].
-- OF: +2 Strain / success
+- OF: +2 Strain / hit
 
-If the [Resonance-defined condition] is non-stackable, the condition will just be applied at 2 and 3+ successes.
+If the [Resonance-defined condition] is non-stackable, the condition will just be applied at 2 and 3+ hits.
 
 Default attack tags: "Melee 1" when delivered at Touch, otherwise "Range N" (N = spell range); "Imprecise" + "Seeking" if area effect.
 ```

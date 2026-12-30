@@ -13,7 +13,7 @@ During narrative scenes, the GM will ask players for **narrative rolls** in orde
 
 Before any narrative roll is made, the GM should explain what the stakes are, and define what happens on a "Success" outcome, and what happens on a "Failure" outcome. The character makes the roll and consults the table for the outcome:
 
-| Successes | Routine           | Tricky            | Daunting             | Insurmountable       |
+| Hits      | Routine           | Tricky            | Daunting             | Insurmountable       |
 | --------- | ----------------- | ----------------- | -------------------- | -------------------- |
 | 0         | Success at a Cost | Failure           | Catastrophic Failure | Catastrophic Failure |
 | 1         | Success           | Success at a Cost | Failure              | Catastrophic Failure |
@@ -31,8 +31,8 @@ The **Great Success** flourish upgrades "Success" outcomes into "Success with a 
 Characters have several ways to increase the chances of success for their narrative rolls:
 
 - **Invoke a thread** - The character can justify that one of their threads applies to the situation at hand, and if the GM agrees, the narrative roll gains a **+2d bonus**. Every roll can apply at most one thread.
-- **Invoke a bond** - A character can choose to invoke a bond for either their character's own roll, or their bond target's roll. The character explains how the bond applies to the current situation, and if the GM agrees, they can **add 1 success** to the overall result of the roll. The bond must be invoked **before the roll is made** (unless the bond says otherwise), and the character invoking the bond needs to **spend 1 Resolve**. Every roll can only benefit from one bond invocation at a time.
-- **Momentous Feat** - Any player can **spend 1 Momentum** to **add 1 success** to any ally's action roll. The player can decide to apply this **after the roll is made**. Every roll can apply Momentous Feat up to 3 times to add a maximum of 3 successes.
+- **Invoke a bond** - A character can choose to invoke a bond for either their character's own roll, or their bond target's roll. The character explains how the bond applies to the current situation, and if the GM agrees, they can **add 1 hit** to the overall result of the roll. The bond must be invoked **before the roll is made** (unless the bond says otherwise), and the character invoking the bond needs to **spend 1 Resolve**. Every roll can only benefit from one bond invocation at a time.
+- **Momentous Feat** - Any player can **spend 1 Momentum** to **add 1 hit** to any ally's action roll. The player can decide to apply this **after the roll is made**. Every roll can apply Momentous Feat up to 3 times to add a maximum of 3 hits.
 
 If the narrative roll is a luck roll, there is only one option that the character can use:
 

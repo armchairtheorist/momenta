@@ -6,7 +6,7 @@
 
 System features:
 
-- A **d6 dice pool** core resolution mechanic that **counts successes**, as well as **dice patterns** (Doubles, Triples, Quads) that add optional **flourishes** to an action.
+- A **d6 dice pool** core resolution mechanic that **counts hits**, as well as **dice patterns** (Doubles, Triples, Quads) that add optional **flourishes** to an action.
 - A versatile action economy based on spending **Vigor** to power maneuvers during combat.
 - **Resolve** (personal resource) and **Momentum** (shared team resource) to power abilities, change the tide of combat, or to impact the resolution of a key narrative scene.
 - Characters built by combining multiple **archetypes** and adding **masteries**, with **Limit Breaks** as their signature moves.

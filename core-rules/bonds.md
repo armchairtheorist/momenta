@@ -27,7 +27,7 @@ Each bond is measured by its **intensity level from 1-5**, and it grows by accum
 
 - Requires 1 cumulative strand.
 - Unlocks:
-  1. The bond can be **invoked** for an action roll by spending 1 Resolve before the roll, **adding 1 success** to the roll (this can either be invoked for the character's own roll, or their bond target's roll).
+  1. The bond can be **invoked** for an action roll by spending 1 Resolve before the roll, **adding 1 hit** to the roll (this can either be invoked for the character's own roll, or their bond target's roll).
   2. The bond can be used for a **Momentous Development** instead of a thread.
 
 **Bond 2 - Rooted Bond**

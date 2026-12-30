@@ -20,7 +20,7 @@
 >
 > - **Bonuses:** +2 Max Vitality
 > - **Abilities**:
->   - **Stone Will** - When you would gain the **Broken** condition from any source other than your own **Brace** reaction, you may **test your luck**. On **1+ success**, you do not gain the Broken condition.
+>   - **Stone Will** - When you would gain the **Broken** condition from any source other than your own **Brace** reaction, you may **test your luck**. On **1+ hit**, you do not gain the Broken condition.
 
 ## Dwarf Masteries
 

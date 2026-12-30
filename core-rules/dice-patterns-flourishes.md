@@ -1,6 +1,6 @@
 # Dice Patterns and Flourishes
 
-Besides counting successes when rolling, **dice patterns** that emerge from the set of rolled values may also trigger special outcomes called **flourishes**. There are three universal dice patterns:
+Besides counting hits when rolling, **dice patterns** that emerge from the set of rolled values may also trigger special outcomes called **flourishes**. There are three universal dice patterns:
 
 - **Double** - Two dice showing the same value.
 - **Triple** - Three dice showing the same value.
@@ -56,11 +56,11 @@ Triggering flourishes is optional. If multiple flourishes trigger on a single ro
 
 ## Trigger Requirements
 
-A flourish can only be triggered if the action roll itself results in **1+ success**. Some flourishes may specify a higher number of successes required for triggering.
+A flourish can only be triggered if the action roll itself results in **1+ hit**. Some flourishes may specify a higher number of hits required for triggering.
 
 Trigger requirements are checked **after resolving opposition rolls**, so a strong opposition roll may prevent even a large dice pool from triggering any flourishes.
 
-If a flourish adds successes to the action roll (e.g., Critical Hit), the successes gained **count toward trigger requirements** of any flourish triggered after it.
+If a flourish adds hits to the action roll (e.g., Critical Hit), the hits gained **count toward trigger requirements** of any flourish triggered after it.
 
 ## Basic Flourishes
 
@@ -71,7 +71,7 @@ All characters have the following basic flourishes available. Other flourishes c
 Scope: Attack rolls
 Trigger: Triple or Quad
 
-Gain 1 additional success on a Triple, and 2 additional successes on a Quad.
+Gain 1 additional hit on a Triple, and 2 additional hits on a Quad.
 ```
 
 ```
@@ -85,7 +85,7 @@ Recover 1 Vigor spent on casting the spell. This flourish can only be applied on
 ```
 [FLOURISH] Great Success
 Scope: Narrative rolls
-Trigger: Triple, 2+ successes
+Trigger: Triple, 2+ hits
 
 If the result of the action roll is "Success", then it is upgraded into "Success with a Bonus". If the result of the roll is "Success at a Cost", then it is upgraded into "Success".
 ```
@@ -93,7 +93,7 @@ If the result of the action roll is "Success", then it is upgraded into "Success
 ```
 [FLOURISH] Resolute Success
 Scope: Narrative rolls
-Trigger: Triple, 2+ successes
+Trigger: Triple, 2+ hits
 
 If the result of the action roll is "Success" or better, recover 1 Resolve.
 ```

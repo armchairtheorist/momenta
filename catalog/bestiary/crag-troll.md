@@ -11,10 +11,10 @@
 | Maneuver                           | Roll                        | Effect                                                       |
 | ---------------------------------- | --------------------------- | ------------------------------------------------------------ |
 | Slam (Crushing, Melee 1)           | 3d6<br />(+1d vs Grabbed)   | Damage: 3 / 8 / 15 / 22                                      |
-| Grab (Melee 2) | 3d6                      | 1+: target gains **Grabbed N** (N = net successes, max 3). The Troll can hold a target 2 squares away; dragging follows the SIZE rule. |
+| Grab (Melee 2) | 3d6                      | 1+: target gains **Grabbed N** (N = net hits, max 3). The Troll can hold a target 2 squares away; dragging follows the SIZE rule. |
 | Unarmed Attack (Crushing, Melee 1) | 3d6                         | Damage: 1 / 3 / 6 / 9                                        |
 
-| Hit Locations (Targeting Penalty) | Hit (1+ success) Effect | Wound Effect |
+| Hit Locations (Targeting Penalty) | 1+ Hit Effect           | Wound Effect |
 | --------------------------------- | ----------------------- | ------------ |
 | Mass (none)                       | -                       | -            |
 | Edge (-2d penalty)                | **Hindered**            | -            |

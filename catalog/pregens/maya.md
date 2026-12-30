@@ -59,12 +59,12 @@
 
 | Spell | Vigor Cost | Roll      | Tags & Defense                                               | Effect                                                       |
 | ----------------------- | --------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| **Ignis Rend** (Range 10) | 2 | 3d6 | Fire.<br />Defended normally (Dodge etc.).                   | 0s: 4 dmg<br />1s: 7 dmg<br />2s: 12 dmg + Wracked 1 (Fire)<br />3+: 18 dmg + Wracked 3 (Fire)<br />OF: +6 dmg/success |
-| **Mens Rend** (Range 10)  | 2 | 3d6 | Mental, Indefensible, Imprecise, Seeking.<br />**Opposable by INS.** | Strain damage — 0s: 1<br />1s: 2<br />2s: 3 + Frightened<br />3+: 5 + Frightened<br />OF: +2 Strain/success |
-| **Ignis Afflict** (Touch, 1 round) | 2 | 3d6 | Fire, Indefensible, Imprecise, Seeking.<br />**Opposable by POW.** | 0s: 1 dmg<br />1s: Wracked 1 (Fire)<br />2s: Wracked 2 (Fire)<br />3+: Wracked 3 (Fire)<br />OF: +2 dmg/success.<br />While active: pay 1 Strain per cleared stack to restore it. |
+| **Ignis Rend** (Range 10) | 2 | 3d6 | Fire.<br />Defended normally (Dodge etc.).                   | 0s: 4 dmg<br />1s: 7 dmg<br />2s: 12 dmg + Wracked 1 (Fire)<br />3+: 18 dmg + Wracked 3 (Fire)<br />OF: +6 dmg/hit |
+| **Mens Rend** (Range 10)  | 2 | 3d6 | Mental, Indefensible, Imprecise, Seeking.<br />**Opposable by INS.** | Strain damage — 0s: 1<br />1s: 2<br />2s: 3 + Frightened<br />3+: 5 + Frightened<br />OF: +2 Strain/hit |
+| **Ignis Afflict** (Touch, 1 round) | 2 | 3d6 | Fire, Indefensible, Imprecise, Seeking.<br />**Opposable by POW.** | 0s: 1 dmg<br />1s: Wracked 1 (Fire)<br />2s: Wracked 2 (Fire)<br />3+: Wracked 3 (Fire)<br />OF: +2 dmg/hit.<br />While active: pay 1 Strain per cleared stack to restore it. |
 | **Mens Afflict** (Touch, 1 round) | 2 | 3d6 | Mental, Indefensible, Imprecise, Seeking.<br />**Opposable by INS.** | Applies **Frightened** (see catalog band note).<br />While active: pay 1 Strain to re-apply if cleared. |
-| **Ignis Bolster** (Self, 1 round) | 2 | 3d6 | Buff (cast on an ally at Touch for +1 Vigor).                | Target's melee weapon attacks deal **+2 Fire damage**; at 2s/3+ the target also gains +1d/+2d on melee weapon attacks. OF: +2 Guard/success. |
-| **Mens Bolster** (Self, 1 round)  | 2 | 3d6 | Buff (cast on an ally at Touch for +1 Vigor).                | Target gains **+2d on REA and INS rolls made to oppose another roll**; at 2s/3+, +1d/+2d on all other REA and INS rolls. OF: +2 Guard/success. |
+| **Ignis Bolster** (Self, 1 round) | 2 | 3d6 | Buff (cast on an ally at Touch for +1 Vigor).                | Target's melee weapon attacks deal **+2 Fire damage**; at 2s/3+ the target also gains +1d/+2d on melee weapon attacks. OF: +2 Guard/hit. |
+| **Mens Bolster** (Self, 1 round)  | 2 | 3d6 | Buff (cast on an ally at Touch for +1 Vigor).                | Target gains **+2d on REA and INS rolls made to oppose another roll**; at 2s/3+, +1d/+2d on all other REA and INS rolls. OF: +2 Guard/hit. |
 
 Spell-shaping (pay extra Vigor when casting): Range +1 step per +1 Vigor (Touch → 10 → 20 → 40) · Area 3×3 (+1 Vigor, -1d) / 5×5 (+2, -2d) / 7×7 (+3, -3d) · **Cone N** (+N Vigor, -1d) via Cone Shaping · Duration +1 round per +1 Vigor.
 

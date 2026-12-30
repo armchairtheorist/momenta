@@ -13,7 +13,7 @@
 | Cudgel (Crushing, Melee 1)         | 3d6  | Damage: 2 / 6 / 11 / 17 |
 | Unarmed Attack (Crushing, Melee 1) | 3d6  | Damage: 1 / 3 / 6 / 9  |
 
-| Hit Locations (Targeting Penalty) | Hit (1+ success) Effect | Wound Effect |
+| Hit Locations (Targeting Penalty) | 1+ Hit Effect           | Wound Effect |
 | --------------------------------- | ----------------------- | ------------ |
 | Mass (none)                       | -                       | -            |
 | Edge (-2d penalty)                | **Hindered**            | -            |

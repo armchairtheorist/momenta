@@ -2,7 +2,7 @@
 
 The core resolution mechanic in *CrossCut* is the **action roll**, which involves building a d6 dice pool based on a **chosen attribute**, and **applying modifiers** that add or remove dice from the pool.
 
-Roll the pool of d6s, and each die that shows a **5 or 6 is a success**. The number of successes determines the result of the action roll, with more successes giving a better outcome.
+Roll the pool of d6s, and each die that shows a **5 or 6 is a hit**. The number of hits determines the result of the action roll, with more hits giving a better outcome.
 
 > [!IMPORTANT]
 >
@@ -25,11 +25,11 @@ Modifiers adjust the number of dice rolled in the dice pool.
 If a dice pool results in rolling 0 dice or fewer:
 
 - Roll two d6 dice and take the **lowest die**.
-- If the **lowest die is a 5 or 6**, it counts as **one success**.
+- If the **lowest die is a 5 or 6**, it counts as **one hit**.
 
 ## Spark Dice
 
-Every **6 that is rolled** counts as a success, and it also "sparks" - **roll one additional d6**, called a **spark die**, and add it to the dice pool. A spark die that shows a 6 will spark again, so a lucky roll can keep going.
+Every **6 that is rolled** counts as a hit, and it also "sparks" - **roll one additional d6**, called a **spark die**, and add it to the dice pool. A spark die that shows a 6 will spark again, so a lucky roll can keep going.
 
 Spark dice apply to every action roll, but they do not apply to action rolls that have a dice pool with 0 dice or fewer.
 
@@ -39,7 +39,7 @@ Spark dice apply to every action roll, but they do not apply to action rolls tha
 >
 > The `6` triggers one spark die, and rolls another `6`, which means it triggers another spark die (rolls a `3`).
 >
-> In total, there are **3 successes** (2 from the original 3d6 roll, and 1 more from the spark dice), and the **dice pool increased from 3d6 to 5d6**.
+> In total, there are **3 hits** (2 from the original 3d6 roll, and 1 more from the spark dice), and the **dice pool increased from 3d6 to 5d6**.
 
 ## Opposition Rolls
 
@@ -47,11 +47,11 @@ Another character may have the opportunity to oppose an action roll with their o
 
 To resolve an opposition roll:
 
-- Roll the opposition roll first, and count the number of successes.
-- Roll the action roll next, and count the number of successes.
-- Subtract the opposition roll's successes from the action roll's successes (minimum 0).
+- Roll the opposition roll first, and count the number of hits.
+- Roll the action roll next, and count the number of hits.
+- Subtract the opposition roll's hits from the action roll's hits (minimum 0).
 
-A strong opposition roll can negate an action roll by zeroing out all its successes.
+A strong opposition roll can negate an action roll by zeroing out all its hits.
 
 ## Types of Action Rolls
 
@@ -74,7 +74,7 @@ A strong opposition roll can negate an action roll by zeroing out all its succes
 
 - Luck rolls (a.k.a. **testing your luck**) are action rolls that use the LUCK attribute, and are treated differently from other action rolls:
   - Luck rolls **do not apply any modifiers**.
-  - Abilities that change the number of successes (e.g., Momentous Feat, invoking bonds) **do not apply to luck rolls**.
+  - Abilities that change the number of hits (e.g., Momentous Feat, invoking bonds) **do not apply to luck rolls**.
   - Luck rolls **cannot be opposed**. However, a luck roll may serve as an opposition roll to another action roll.
 
 ## Dice Pool Sizes
@@ -83,9 +83,9 @@ Typical dice pool sizes are 2-4 for starting characters, 4-6 for veterans, and 7
 
 > [!NOTE]
 >
-> Reference probabilities for number of successes based on different dice pool sizes, factoring in spark dice:
+> Reference probabilities for number of hits based on different dice pool sizes, factoring in spark dice:
 >
-> | Pool | 0 successes | 1 success | 2 successes | 3 successes | 4+ successes |
+> | Pool | 0 hits      | 1 hit     | 2 hits      | 3 hits      | 4+ hits      |
 >| ---- | ----------- | --------- | ----------- | ----------- | ------------ |
 > | 0d6  | 89%         | 11%       | -           | -           | -            |
 > | 1d6  | 67%         | 28%       | 5%          | 1%          | <1%          |

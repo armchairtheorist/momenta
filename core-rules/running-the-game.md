@@ -32,4 +32,4 @@ Set difficulty from the ladder honestly, describe what failure costs before the 
 
 ## Enemies are yours
 
-Enemy stat blocks are written to be run fast: scripted defenses instead of reactions, fixed successes for the rank-and-file, tactics lines that tell you what they want. Use them as written until you know the game, then reskin freely — the challenge-class templates exist so that a new monster is a few minutes' work. See **Building Encounters**.
+Enemy stat blocks are written to be run fast: scripted defenses instead of reactions, fixed hits for the rank-and-file, tactics lines that tell you what they want. Use them as written until you know the game, then reskin freely — the challenge-class templates exist so that a new monster is a few minutes' work. See **Building Encounters**.
