@@ -2,9 +2,9 @@
 
 Besides counting successes when rolling, **dice patterns** that emerge from the set of rolled values may also trigger special outcomes called **flourishes**. There are three universal dice patterns:
 
-- **Double** - two dice showing the same value.
-- **Triple** - three dice showing the same value.
-- **Quadruple (Quad for short)** - four dice showing the same value.
+- **Double** - Two dice showing the same value.
+- **Triple** - Three dice showing the same value.
+- **Quadruple (Quad for short)** - Four dice showing the same value.
 
 Special abilities may also define their own unique dice patterns.
 

@@ -64,6 +64,6 @@ Any player may choose to spend from the pool, and the GM settles any disputes.
 | Combat    | **Limit Break** - Perform a Limit Break maneuver.            | 3                           |
 | Any       | **Momentous Fortune** - Reroll a luck roll and keep the better result. | 2 (1/luck roll)             |
 | Any       | **Momentous Feat** - Add successes to any ally's action roll. Any player can decide to apply this after the roll is made. This cannot be applied on luck rolls. | 1 per success added (max 3) |
-| Narrative | **Momentous Development** - Players declare a fact into the fiction that one of the character's threads (or bonds) makes plausible. This can take the form of a flashback, or a serendipitous coincidence, or some other plausible development within the scene that helps the party's current situation (subject to GM adjudication). | 1                           |
+| Narrative | **Momentous Development** - Players declare a fact into the fiction that one of the character's threads or bonds makes plausible. This can take the form of a flashback, or a serendipitous coincidence, or some other plausible development within the scene that helps the party's current situation (subject to GM adjudication). | 1                           |
 
 Special abilities may also require spending Momentum to use.

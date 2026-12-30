@@ -40,9 +40,9 @@ Once earned, threads cannot be retrained. However, if a player feels that a thre
 
 Knowledge does not need an action roll. Instead, the GM will make a simple determination on the fly on what the character's knowledge level is for any subject in the world:
 
-- **Expert** - a character is an expert in a subject if they have a thread that plausibly justifies it.
-- **Familiar** - a character may not have an applicable thread, but their concept line plausibly provides the character with exposure to the subject.
-- **Unfamiliar** - otherwise, a character does not know any more about this subject than anyone else.
+- **Expert** - A character is an expert in a subject if they have a thread that plausibly justifies it.
+- **Familiar** - A character may not have an applicable thread, but their concept line plausibly provides the character with exposure to the subject.
+- **Unfamiliar** - Otherwise, a character does not know any more about this subject than anyone else.
 
 **Languages are governed by the same framework**; all characters are assumed to be an expert in **Common**, which represents the prevalent language that almost everyone speaks in the world. All other languages that exist in the world are treated as separate subjects.
 

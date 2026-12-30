@@ -16,8 +16,8 @@ Roll the pool of d6s, and each die that shows a **5 or 6 is a success**. The num
 
 Modifiers adjust the number of dice rolled in the dice pool.
 
--  **+*N*d bonus** - add *N* dice to the pool.
--  **-*N*d penalty** - remove *N* dice from the pool.
+-  **+*N*d bonus** - Add *N* dice to the pool.
+-  **-*N*d penalty** - Remove *N* dice from the pool.
 -  If a roll is affected by multiple modifiers, add them all together (with bonuses netting out penalties), then roll.
 
 ## Rolling with Zero Dice
@@ -67,7 +67,7 @@ A strong opposition roll can negate an action roll by zeroing out all its succes
 
 **Narrative Rolls**
 
-- Narrative rolls are action rolls made to resolve narrative actions, and yield one of the five narrative action results: "Success with a Bonus", "Success", "Success at a Cost", "Failure", "Catastrophic Failure".
+- Narrative rolls are action rolls made to resolve narrative actions, and yield one of the five narrative action outcomes: "Success with a Bonus", "Success", "Success at a Cost", "Failure", "Catastrophic Failure".
 - Narrative rolls are made during narrative scenes, and the GM may also call for them during combat scenes.
 
 **Luck Rolls**
