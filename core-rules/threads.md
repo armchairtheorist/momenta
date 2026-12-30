@@ -25,8 +25,8 @@ All characters begin with **3 threads**, which must be written during character 
 
 Threads can be earned throughout the course of adventuring in two ways:
 
-- Completing a personal project during downtime.
-- GMs may choose to award threads to characters upon the completion of a defining story beat. This can either be awarded to individual characters, or given as a shared award to the whole party (e.g., "*Survived Sorrowmaw, the ancient dragon*").
+- Completing a **personal project** during downtime.
+- GMs may choose to award threads to characters upon the **completion of a defining story beat**. This can either be awarded to individual characters, or given as a shared award to the whole party (e.g., "*Survived Sorrowmaw, the ancient dragon*").
 
 > [!NOTE]
 >

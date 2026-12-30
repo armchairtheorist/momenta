@@ -30,7 +30,7 @@ After recovering resources and ranking up their characters, every player can cho
 ```
 [DOWNTIME ACTION] Vignette
 
-Play out a short narrative scene with the target of your bond (either a fellow party member or NPC). If it resolves meaningfully (GM adjudication), gain 1 strand towards the bond.
+Play out a short narrative scene with the target of your bond (either a fellow party member or NPC). If it resolves meaningfully (GM adjudication), gain 2 strands towards the bond.
 ```
 
 ```
@@ -43,6 +43,12 @@ The GM can allow the player to play out a short narrative scene to reach into th
 [DOWNTIME ACTION] Personal Project
 
 Start or advance a project clock. Resolve the action with a narrative roll (GM to determine difficulty). On any successful outcome, advance the clock by 1 beat (2 beats on a "Success with a Bonus" outcome).
+```
+
+```
+[DOWNTIME ACTION] Lend a Hand
+
+Help an ally with their personal project, or with any other narrative rolls that they need to make for their downtime action. The ally's roll gains a +2d bonus. If their roll results in an individual consequence from rolling a "Success at a Cost" or "Catastrophic Failure" outcome, then the helper suffers the consequence as well.
 ```
 
 GMs are free to introduce other downtime actions as appropriate.

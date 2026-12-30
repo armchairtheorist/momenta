@@ -9,10 +9,11 @@ Characters gain a rank by banking these **merits** during downtime. When a chara
 > The number of merits it takes to gain one CR is dependent on the campaign difficulty, which will be told to the players by the GM. For a standard "Heroic" campaign, it takes 5 merits per rank.
 >
 
-As CR increases, attributes, mastery slots, and Vigor will also increase.
+As CR increases, attributes, mastery slots, Limit Break slots, and Vigor will also increase.
 
 - **Attributes** - At every even rank from CR4, the character can choose to gain **+1 to an attribute** of their choice. This also increases the corresponding aspect, number of mastery slots, as well as any other stats that are derived from the attribute increase. The equilibrium rule applies here when determining which attributes are eligible to be increased.
 - **Wildcard slots** - Starting from CR5, and at each multiple of 5 character ranks, gain **+1 wildcard mastery slot**.
+- **Limit Break slots** - Gain **+1 Limit Break slot** at CR9, CR15, and CR21.
 - **Vigor** - Starting from CR7, and at each multiple of 7 character ranks, gain **+1 Max Vigor**.
 
 This table summarizes all the different advancements at each character rank. **Bolded cells mark what's new at each rank**.

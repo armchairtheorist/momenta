@@ -67,7 +67,7 @@ Strands are earned whenever opportunities to strengthen the bond between the cha
 
 | Situation                                                    | Strands                 |
 | ------------------------------------------------------------ | ----------------------- |
-| Completing a **Vignette** involving the bond target which resolves meaningfully. | +1                      |
+| Completing a **Vignette** involving the bond target which resolves meaningfully. | +1 / +2                 |
 | Completing a **story event** that centers around the relationship between the character and the bond target. | +1 / +2 (GM discretion) |
 | A **defining moment during a combat scene** happens between the character and the bond target (e.g., the bond target saves the character's life, the character falls defending them, the character finally wounds their sworn enemy, etc.) | +1 / +2 (GM discretion) |
 
