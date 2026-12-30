@@ -11,7 +11,7 @@ During narrative scenes, the GM will ask players for **narrative rolls** in orde
 >
 > If the GM chooses that LUCK is the appropriate attribute to use for a particular narrative roll, then the roll follows the rules for luck rolls.
 
-Before any narrative roll is made, the GM should explain what the stakes are, and define what happens on a "Success" outcome, and what happens on a "Failure" outcome. The character makes the roll and consults the table for the outcome:
+Before any narrative roll is made, the GM should explain what the stakes are, and define what happens on a successful outcome, and what happens on a failed outcome. The character makes the roll and consults the table for the outcome:
 
 | Hits      | Routine           | Tricky            | Daunting             | Insurmountable       |
 | --------- | ----------------- | ----------------- | -------------------- | -------------------- |
@@ -20,11 +20,11 @@ Before any narrative roll is made, the GM should explain what the stakes are, an
 | 2         | Success           | Success           | Success at a Cost    | Failure              |
 | 3+        | Success           | Success           | Success              | Success at a Cost    |
 
-The **Great Success** flourish upgrades "Success" outcomes into "Success with a Bonus" outcomes.
+The **Overwhelming Success** flourish upgrades "Success" outcomes into "Success with a Bonus" outcomes.
 
 > [!NOTE]
 >
-> The only way to achieve a "Success" on an Insurmountable task is through the **Great Success** flourish. This is intentional, as legendary obstacles are rarely overcome without some sort of cost, unless the character really gets lucky with the dice.
+> The only way to achieve a "Success" on an Insurmountable task is through the **Overwhelming Success** flourish. This is intentional, as legendary obstacles are rarely overcome without some sort of cost, unless the character really gets lucky with the dice.
 
 ## Increasing the Odds
 
@@ -48,6 +48,8 @@ There are five possible outcomes for narrative rolls, from worst to best:
 - **Success** - The character succeeds at whatever they set out to do.
 - **Success with a Bonus** - Not only does the character succeed, but they also receive an extra benefit or boon as determined by the GM.
 
+Any outcome that is at least a "Success at a Cost" is called a **successful outcome**. Similarly, and outcome that is "Failure" or worse is called a **failed outcome**.
+
 For "Success at a Cost" and "Catastrophic Failure" outcomes, the GM can use the options from the table below, or come up with anything else that they deem appropriate:
 
 | Cost / Setback                                               | "Success at a Cost" | "Catastrophic Failure" |
@@ -64,7 +66,7 @@ For "Success at a Cost" and "Catastrophic Failure" outcomes, the GM can use the 
 When a group of characters needs to overcome an obstacle or challenge together, the GM may ask for a **group narrative roll**.
 
 1. The GM sets the difficulty for the entire group (Routine, Tricky, Daunting, Insurmountable). **Every participant rolls** their own narrative roll against it.
-2. The group succeeds if **at least half the participants** get one of the three success outcomes - "Success at a Cost", "Success", or "Success with a Bonus".
+2. The group succeeds if **at least half the participants** get a successful outcome.
 3. Regardless of the overall outcome for the group, any character that rolls "Success at a Cost" or "Catastrophic Failure" will still suffer an individual consequence.
    - **Carry** - A character who **rolls a "Success" or above** may prevent their bond target from suffering an individual consequence, if they hold **at least a Bond 2** with them. **Spend 1 Resolve**, and the carrying character suffers the individual consequence instead of the bond target. The player should narrate how their bond helped carry their ally.
 

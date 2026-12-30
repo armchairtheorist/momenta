@@ -83,7 +83,7 @@ Recover 1 Vigor spent on casting the spell. This flourish can only be applied on
 ```
 
 ```
-[FLOURISH] Great Success
+[FLOURISH] Overwhelming Success
 Scope: Narrative rolls
 Trigger: Triple, 2+ hits
 

@@ -36,13 +36,13 @@ Play out a short narrative scene with the target of your bond (either a fellow p
 ```
 [DOWNTIME ACTION] Network
 
-The GM can allow the player to play out a short narrative scene to reach into their character's network for information or favors that can impact the next part of the story. Resolve the action with a narrative roll (GM to determine difficulty). On any successful outcome, the character gains useful intel or NPC favors pertaining to upcoming events (based on GM discretion).
+The GM can allow the player to play out a short narrative scene to reach into their character's network for information or favors that can impact the next part of the story. Resolve the action with a narrative roll (GM to determine difficulty). On a successful outcome, the character gains useful intel or NPC favors pertaining to upcoming events (based on GM discretion).
 ```
 
 ```
 [DOWNTIME ACTION] Personal Project
 
-Start or advance a project clock. Resolve the action with a narrative roll (GM to determine difficulty). On any successful outcome, advance the clock by 1 beat (2 beats on a "Success with a Bonus" outcome).
+Start or advance a project clock. Resolve the action with a narrative roll (GM to determine difficulty). On a successful outcome, advance the clock by 1 beat (2 beats on a "Success with a Bonus" outcome).
 ```
 
 ```
@@ -54,7 +54,7 @@ Help an ally with their personal project, or with any other narrative rolls that
 ```
 [DOWNTIME ACTION] Seek a Cure
 
-Work to remove one story-anchored condition, Wound or Burden that cannot be cleared automatically. Depending on the nature of the ailment, the GM can choose to resolve the action with a narrative roll (GM to determine difficulty, but it should be at least Tricky), or if it is more serious, it can be handled like a personal project and tracked with a project clock.
+Work to remove one story-anchored condition, Wound or Burden that cannot be cleared automatically. Depending on the nature of the ailment, the GM can choose to resolve the action with a successnarrative roll (GM to determine difficulty, but it should be at least Tricky), or if it is more serious, it can be handled like a personal project and tracked with a project clock.
 ```
 
 GMs are free to introduce other downtime actions as appropriate.
