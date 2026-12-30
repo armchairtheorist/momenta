@@ -25,7 +25,7 @@
 - [Downtime](downtime.md)
 
 ## Combat Scenes
-- [The Shape of a Fight](the-shape-of-a-fight.md)
+- [Combat Basics](combat-basics.md)
 - [Maneuvers and Reactions](maneuvers-and-reactions.md)
 - [Attacking](attacking.md)
 - [Damage, Wounds, and Burdens](damage-wounds-and-burdens.md)

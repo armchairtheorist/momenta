@@ -1,4 +1,4 @@
-# The Shape of a Fight
+# Combat Basics
 
 Combat is conducted in **rounds**. Within each round, every combatant will take a **turn**. Some combatants may take multiple turns within a single round.
 
