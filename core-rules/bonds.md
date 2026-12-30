@@ -103,4 +103,4 @@ During character creation, characters start with **3 strands** to allocate acros
 
 ------
 
-Finally, it's time to put the finishing touches on Mira's character and fill in the rest of her [character stats](character-stats.md).
+Finally, it's time to put the finishing touches on Mira's character and complete the rest of her [character stats](character-stats.md).

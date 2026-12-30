@@ -1,13 +1,17 @@
 # Narrative Actions
 
-During narrative scenes, the GM will ask players for **narrative rolls** or **luck rolls** in order to resolve obstacles and challenges using narrative actions. Before the roll is made, the GM needs to decide **which attribute** the character will need to use for the roll, as well as the **difficulty of the obstacle or challenge**:
+During narrative scenes, the GM will ask players for **narrative rolls** in order to resolve obstacles and challenges using narrative actions. Before the roll is made, the GM needs to decide **which attribute** the character will need to use for the roll, as well as the **difficulty of the obstacle or challenge**:
 
 - **Routine** - Carries some risk, but most characters can handle it without much trouble.
 - **Tricky** - Comes with a chance of failure, and while most characters can succeed, it often comes at a cost.
 - **Daunting** - Poses a higher risk of failure, with most characters likely facing some hardship in the process of completing the task.
 - **Insurmountable** - Extremely difficult challenge that can only be accomplished by the most heroic characters of legend.
 
-The character makes the roll and consults the table for the outcome:
+> [!IMPORTANT]
+>
+> If the GM chooses that LUCK is the appropriate attribute to use for a particular narrative roll, then the roll follows the rules for luck rolls.
+
+Before any narrative roll is made, the GM should explain what the stakes are, and define what happens on a "Success" outcome, and what happens on a "Failure" outcome. The character makes the roll and consults the table for the outcome:
 
 | Successes | Routine           | Tricky            | Daunting             | Insurmountable       |
 | --------- | ----------------- | ----------------- | -------------------- | -------------------- |
@@ -16,19 +20,21 @@ The character makes the roll and consults the table for the outcome:
 | 2         | Success           | Success           | Success at a Cost    | Failure              |
 | 3+        | Success           | Success           | Success              | Success at a Cost    |
 
+The **Great Success** flourish upgrades "Success" outcomes into "Success with a Bonus" outcomes.
+
 > [!NOTE]
 >
-> The only way to achieve a Success on an Insurmountable task is through the **Great Success** flourish. This is intentional, as legendary obstacles are rarely overcome without some sort of cost, unless the character really gets lucky with the dice.
+> The only way to achieve a "Success" on an Insurmountable task is through the **Great Success** flourish. This is intentional, as legendary obstacles are rarely overcome without some sort of cost, unless the character really gets lucky with the dice.
 
 ## Increasing the Odds
 
 Characters have several ways to increase the chances of success for their narrative rolls:
 
-- **Invoke a thread** - The character can justify that one of their threads apply to the situation at hand, and if the GM agrees, the narrative roll gains a **+2d bonus**. Every roll can apply at most one thread.
-- **Invoke a bond** - A character can choose to invoke a bond for either their character's own roll, or their bond target's roll. The character explains how the bond applies to the current situation, and if the GM agrees, they can **add 1 success** to the overall result of the roll. The bond must be invoked **before the roll is made**, and the character invoking the bond needs to **spend 1 Resolve**. Every roll can only benefit from one bond invocation at a time.
-- **Momentous Feat** - The character can **spend 1 Momentum** to **add 1 success** to a single action roll. The character can decide to apply this **after the roll is made**. Every roll can apply Momentous Feat up to 3 times to add a maximum of 3 successes.
+- **Invoke a thread** - The character can justify that one of their threads applies to the situation at hand, and if the GM agrees, the narrative roll gains a **+2d bonus**. Every roll can apply at most one thread.
+- **Invoke a bond** - A character can choose to invoke a bond for either their character's own roll, or their bond target's roll. The character explains how the bond applies to the current situation, and if the GM agrees, they can **add 1 success** to the overall result of the roll. The bond must be invoked **before the roll is made** (unless the bond says otherwise), and the character invoking the bond needs to **spend 1 Resolve**. Every roll can only benefit from one bond invocation at a time.
+- **Momentous Feat** - Any player can **spend 1 Momentum** to **add 1 success** to any ally's action roll. The player can decide to apply this **after the roll is made**. Every roll can apply Momentous Feat up to 3 times to add a maximum of 3 successes.
 
-For luck rolls, there is only one option that the character can use:
+If the narrative roll is a luck roll, there is only one option that the character can use:
 
 - **Momentous Fortune** - The character **spends 2 Momentum** to **reroll a luck roll** and keep the better result. This can only be done once per luck roll.
 
@@ -42,35 +48,33 @@ There are five possible outcomes for narrative rolls, from worst to best:
 - **Success** - The character succeeds at whatever they set out to do.
 - **Success with a Bonus** - Not only does the character succeed, but they also receive an extra benefit or boon as determined by the GM.
 
-Before any narrative roll is made, the GM should explain what are the stakes, and define what happens on a "Success" outcome, and what happens on a "Failure" outcome.
-
 For "Success at a Cost" and "Catastrophic Failure" outcomes, the GM can use the options from the table below, or come up with anything else that they deem appropriate:
 
 | Cost / Setback                                               | "Success at a Cost" | "Catastrophic Failure" |
 | ------------------------------------------------------------ | ------------------- | ---------------------- |
-| The mission clock advances                                   | 1 beat              | 2 beats                |
-| A piece of equipment is disabled                             | Player's choice     | GM's choice            |
-| The party loses Momentum                                     | -1                  | -3                     |
-| The party's position in the scene worsens (alarm raised, route closed, weather turns, etc.) | GM discretion       | GM discretion          |
-| A character takes a Wound or Burden                          | -                   | 1 Wound or Burden      |
-| A bond within the party is strained                          | -                   | GM discretion          |
+| A clock advances.                                            | 1 beat              | 2 beats                |
+| A piece of equipment is disabled.                            | Player's choice     | GM's choice            |
+| The party loses Momentum.                                    | -1                  | -3                     |
+| The party's position in the scene worsens (alarm raised, route closed, weather turns, etc.). | GM discretion       | GM discretion          |
+| A character takes a Wound or Burden.                         | -                   | 1 Wound or Burden      |
+| A bond within the party is strained.                         | -                   | GM discretion          |
 
 ## Group Narrative Rolls
 
 When the whole party attempts something together, the GM may call a **group narrative roll**:
 
 1. The GM sets one single difficulty (Routine, Tricky, Daunting, Insurmountable). **Every participant rolls** their own narrative roll against it.
-2. The group succeeds if **at least half the participants** gets one of the three success outcomes - "Success at a Cost", "Success", or "Success with a Bonus". However, if anyone rolls a "Catastrophic Failure", **everyone fails**.
+2. The group succeeds if **at least half the participants** get one of the three success outcomes - "Success at a Cost", "Success", or "Success with a Bonus".
 3. Regardless of the overall outcome for the group, any character that rolls "Success at a Cost" or "Catastrophic Failure" will still suffer an individual consequence.
-   - **Carry** - A character who **rolls a "Success" or above** may prevent their bond target from suffering an individual consequence, if they hold **at least a Bond 2** with them. **Spend 1 Resolve**, and the carrying player suffers the individual consequence instead of the bond target. The player should narrate how their bond helped carry their ally.
+   - **Carry** - A character who **rolls a "Success" or above** may prevent their bond target from suffering an individual consequence, if they hold **at least a Bond 2** with them. **Spend 1 Resolve**, and the carrying character suffers the individual consequence instead of the bond target. The player should narrate how their bond helped carry their ally.
 
 ## Retrying Rolls
 
-In many cases when you fail a roll, you can't attempt the roll again unless the circumstances of the roll change. The GM will determine when the circumstances have changed enough.
+A failed roll can't be retried unless the circumstances change, as determined by the GM.
 
 ## Momentous Development
 
-During narrative scenes, players can choose to **spend 1 Momentum** to declare a fact into the fiction that one of the character's threads or bonds makes plausible. This can take the form of a flashback, or a serendipitous coincidence, or some other plausible development within the scene that helps the party’s current situation (subject to GM adjudication).
+During narrative scenes, players can choose to **spend 1 Momentum** to declare a fact into the fiction that one of the character's threads or bonds makes plausible. This can take the form of a flashback, or a serendipitous coincidence, or some other plausible development within the scene that helps the party's current situation (subject to GM adjudication).
 
 > [!TIP]
 >
