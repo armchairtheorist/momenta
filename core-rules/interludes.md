@@ -55,13 +55,13 @@ Restock all consumable points (up to the character maximum, usually 2).
 ```
 [INTERLUDE ACTION] Investigate
 
-The GM can allow the player to play out a short narrative scene to digest and gather information from the just concluded combat scene. This can also include interrogating a captive enemy. Resolve the action with a narrative roll (GM to determine difficulty). On any "Success" outcome, the character gains useful information about any upcoming threats or actors (based on GM discretion).
+The GM can allow the player to play out a short narrative scene to digest and gather information from the just concluded combat scene. This can also include interrogating a captive enemy. Resolve the action with a narrative roll (GM to determine difficulty). On any success outcome, the character gains useful information about any upcoming threats or actors (based on GM discretion).
 ```
 
 ```
 [INTERLUDE ACTION] Create an Advantage
 
-Scout the ground, scheme, set a ritual, or lay a trap to give the party a leg up in the next scene. Resolve the action with a narrative roll (GM to determine difficulty). On any "Success" outcome, the character or party gains a concrete advantage in the next scene, as appropriate within the fiction (based on GM discretion).
+Scout the ground, scheme, set a ritual, or lay a trap to give the party a leg up in the next scene. Resolve the action with a narrative roll (GM to determine difficulty). On any success outcome, the character or party gains a concrete advantage in the next scene, as appropriate within the fiction (based on GM discretion).
 ```
 
 GMs are free to introduce other interlude actions as appropriate.
