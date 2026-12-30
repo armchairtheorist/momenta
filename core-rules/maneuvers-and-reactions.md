@@ -9,9 +9,9 @@ All characters can perform the following maneuvers during their turn. Certain **
 | Move              | Free / 2      | Move a number of squares up to SPD. This movement cannot be broken up and has to be resolved all at once. Every Move maneuver costs 2 Vigor, but the first Move maneuver each turn is free. |
 | Shift             | 2             | Move a number of squares up to half SPD (minimum 1). This movement cannot be broken up and has to be resolved all at once. Does not trigger **reactive attacks**. |
 | Basic Attack      | 2             | Make one attack with an equipped weapon.                     |
-| Shove             | 2             | Make one attack with the **Unarmed Attack** weapon. Instead of dealing damage, push the target away N number of squares, where N = number of successes rolled on the attack (maximum 3). This is considered **forced movement**. |
-| Grab              | 2             | Make one **Unarmed Attack** to seize the target; on a hit, the target becomes **Grabbed**. Full rules under **Grab**, below. |
-| Feint             | 2             | Make one Basic Attack with a **melee weapon**. Instead of dealing damage, the target gets the **Vulnerable N** condition, where N = number of successes rolled on the attack (maximum 3). |
+| Shove             | 2             | Make one attack with the **Unarmed Attack** weapon. Instead of dealing damage, push the target away N number of squares, where N = number of hits rolled on the attack (maximum 3). This is considered **forced movement**. |
+| Grab              | 2             | Make one **Unarmed Attack** to seize the target; with 1+ hits, the target becomes **Grabbed**. Full rules under **Grab**, below. |
+| Feint             | 2             | Make one Basic Attack with a **melee weapon**. Instead of dealing damage, the target gets the **Vulnerable N** condition, where N = number of hits rolled on the attack (maximum 3). |
 | Use Consumable    | 1             | **Spend a consumable point** to activate the effects of one consumable. |
 | Hide              | 1             | Become **Hidden** if the conditions for hiding are met.      |
 | Shake It Off      | 2             | Clear one stack of the **Exhausted**, **Grabbed**, **Hindered**, or **Vulnerable** conditions. |
@@ -41,7 +41,7 @@ Other forms of movement requires special rules:
 
 ## Grab
 
-To take the Grab maneuver, make one **Unarmed Attack** against the target. Instead of dealing damage, the target gets the **Grabbed N** condition, where N = number of successes rolled on the attack (maximum 3). Like any other attack, this Unarmed Attack can be mitigated with **reactive defenses**.
+To take the Grab maneuver, make one **Unarmed Attack** against the target. Instead of dealing damage, the target gets the **Grabbed N** condition, where N = number of hits rolled on the attack (maximum 3). Like any other attack, this Unarmed Attack can be mitigated with **reactive defenses**.
 
 While the **Grabbed** condition is active, the target is considered grabbed by the attacker. While grabbed, neither the target nor attacker can **Move** or **Shift**. If one of the two is bigger than the other (based on SIZE), then the bigger creature can move freely, and the smaller creature will be dragged along to remain in the same relative position as the bigger creature (GM adjudication for terrain edge cases). Being dragged in this manner is considered **forced movement**.
 

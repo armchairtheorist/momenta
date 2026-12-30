@@ -5,8 +5,8 @@ To make a **Basic Attack**, or any other maneuver that is an attack:
 1. Determine the attack dice pool size, based on the **attribute** used for the attack, and applying any **modifiers** as required.
    - **For weapons**, the attribute used is either POW or AGI, depending on the weapon.
    - **For other attacks**, other attributes may be used.
-2. Count the number of successes. If the attack is opposed by a reactive defense (e.g., Dodge), the defender will roll, and their number of successes will be deducted from the attacker's number of successes (minimum 0).
-3. Determine the damage from the attack stat block based on the resulting number of successes. For example, a weapon may have the following stat block:
+2. Count the number of hits. If the attack is opposed by a reactive defense (e.g., Dodge), the defender will roll, and their number of hits will be deducted from the attacker's number of hits (minimum 0).
+3. Determine the damage from the attack stat block based on the resulting number of hits. For example, a weapon may have the following stat block:
 
 ```
 [WEAPON] Mace (Crushing, Melee 1)
@@ -58,7 +58,7 @@ Some attacks and abilities require **line of sight** to their target: every **ra
 
 Cover is a relationship between attacker and target; the target is behind something that shields part of their body. **A creature with cover cannot have their Mass targeted by a ranged attack** (the attacker can only attempt an Edge or Mark attack).
 
-If the target offers no valid Edge or Mark (e.g., a creature that is all Mass), it simply cannot be hit by a ranged attack from that angle.
+If the target offers no valid Edge or Mark (e.g., a creature that is all Mass), it simply cannot be targeted by a ranged attack from that angle.
 
 Melee attacks ignore cover entirely.
 
@@ -75,7 +75,7 @@ When making an attack, the attacker may declare a hit location *before* they rol
 | Hit Location | Targeting Penalty | Effect |
 |---|---|---|
 | Mass | none | No additional effect. |
-| Edge | −2d penalty | On a hit with 1+ successes, the defender gains the **Hindered** condition. |
+| Edge | −2d penalty | On an attack with 1+ hits, the defender gains the **Hindered** condition. |
 | Mark | −3d penalty | The defender gains **weakness** to the attack. If the attack results in a Wound, the defender also receives the **Broken** condition (this is in addition to any conditions that may result from the Wound itself). |
 
 All player characters will have Mass, Edge, and Mark locations. Every creature must always have a Mass. Some creatures may not have Edge or Mark locations. Individual enemy stat blocks may declare additional valid targets or restrictions.
@@ -114,7 +114,7 @@ Resistances and weaknesses modify the amount of damage that a target may take fr
 - If a target has **resistance**, damage is **halved** (minimum 0) before being applied to Vitality.
 - If a target has **weakness**, damage is **doubled** before being applied to Vitality.
 
-Resistances and weaknesses are only applied to the portion of the damage that hits Vitality, and not to the damage that depletes Guard.
+Resistances and weaknesses are only applied to the portion of the damage that reaches Vitality, and not to the damage that depletes Guard.
 
 Also, **attacks that deal Strain** are **not affected by resistance and weakness**. Therefore, effects that grant resistance/weakness to an attack (Brace, Arcane Shield, the Mark hit location, etc.) do nothing against attacks that deal Strain.
 

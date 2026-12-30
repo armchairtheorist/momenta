@@ -34,7 +34,7 @@
 | Channeler | 1    | **Starting Repertoire** - 3 bonus mastery slots (shown below), retrainable during downtime. |
 | Channeler | 1    | **Spell Focus** - Casting without a spell focus equipped incurs **-1d** on the spellcasting roll. |
 | Channeler | 2    | **Patron's Aura** - An aura of divine protection covering all squares **within 5** of you. Enables the **Helping Hand** reaction. |
-| Channeler | 2    | **Patron's Will** - When you cast a spell, you may **bypass the spellcasting roll** and declare successes at **2 Strain per success**. No modifiers of any kind apply. Declare before rolling and before any opposed rolls resolve. |
+| Channeler | 2    | **Patron's Will** - When you cast a spell, you may **bypass the spellcasting roll** and declare hits at **2 Strain per hit**. No modifiers of any kind apply. Declare before rolling and before any opposed rolls resolve. |
 
 | Body mastery slots (1) | Mind mastery slots (3)                              | Soul mastery slots (0) | Wildcard slot (1) | Repertoire slots (3)                       |
 | ---------------------- | --------------------------------------------------- | ---------------------- | ----------------- | ------------------------------------------ |
@@ -58,9 +58,9 @@
 
 | Spell (2 Vigor to cast) | Roll      | Tags & Defense                                               | Effect                                                       |
 | ----------------------- | --------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| **Lux Rend** (Range 15)   | 3d6 (INS) | Radiant, Indefensible, Imprecise (**blocked by Cover** — no Seeking).<br />**Opposable by PRE.** | 0s: 4 dmg<br />1s: 7 dmg<br />2s: 12 dmg + Shrouded<br />3+: 18 dmg + Shrouded<br />OF: +6 dmg/success |
-| **Lux Bolster** (Self, 1 round) | 3d6 (INS) | Buff (cast on an ally at Touch for +1 Vigor).                | Target's weapon attacks gain the **Radiant** tag; target is **immune to Frightened** (existing Frightened cleared). Band-flat: 1s+ grants the full effect. OF: +2 Guard/success. |
-| **Lux Mend** (Touch)      | 3d6 (INS) | Restoration — caster chooses **Vitality** or **Strain** ladder. | **Vitality**: 0s: +5 Guard · 1s: recover half Max Vitality · 2s: recover to full · 3+: full **+ clear all stackable auto/roll-clear conditions**. Bands 1+: caster or target spends 1 Resolve. OF: +3 Guard/success.<br />**Strain**: clears 1/2/3/5 Strain by band · 3+ also **clears all non-stackable auto/roll-clear conditions**. OF: +2 Strain cleared/success. |
+| **Lux Rend** (Range 15)   | 3d6 (INS) | Radiant, Indefensible, Imprecise (**blocked by Cover** — no Seeking).<br />**Opposable by PRE.** | 0s: 4 dmg<br />1s: 7 dmg<br />2s: 12 dmg + Shrouded<br />3+: 18 dmg + Shrouded<br />OF: +6 dmg/hit |
+| **Lux Bolster** (Self, 1 round) | 3d6 (INS) | Buff (cast on an ally at Touch for +1 Vigor).                | Target's weapon attacks gain the **Radiant** tag; target is **immune to Frightened** (existing Frightened cleared). Band-flat: 1s+ grants the full effect. OF: +2 Guard/hit. |
+| **Lux Mend** (Touch)      | 3d6 (INS) | Restoration — caster chooses **Vitality** or **Strain** ladder. | **Vitality**: 0s: +5 Guard · 1s: recover half Max Vitality · 2s: recover to full · 3+: full **+ clear all stackable auto/roll-clear conditions**. Bands 1+: caster or target spends 1 Resolve. OF: +3 Guard/hit.<br />**Strain**: clears 1/2/3/5 Strain by band · 3+ also **clears all non-stackable auto/roll-clear conditions**. OF: +2 Strain cleared/hit. |
 
 Spell-shaping (pay extra Vigor when casting): Range +1 step per +1 Vigor (Touch → 15 → 30 → 60) · Area 3×3 (+1 Vigor, -1d) / 5×5 (+2, -2d) / 7×7 (+3, -3d) · Duration +1 round per +1 Vigor.
 
@@ -75,7 +75,7 @@ Spell-shaping (pay extra Vigor when casting): Range +1 step per +1 Vigor (Touch 
 
 | Abilities                                                    |
 | ------------------------------------------------------------ |
-| **Mending Spirit**: When you cast Mend, both you and the target gain **+5 Guard**, regardless of band or ladder. Can result in Over-Guard.<br /><br />**Beseech**: During interlude, restore **1 spent Resolve** (once per interlude).<br /><br />**Patron's Will** economics: your Max Strain is 8 — declaring 3 guaranteed successes costs 6 Strain. Use it when the heal *must* land.<br /><br />**Surge**: once per turn, convert Strain into Vigor at **2 Strain per 1 Vigor**, up to MIND (3) Vigor. |
+| **Mending Spirit**: When you cast Mend, both you and the target gain **+5 Guard**, regardless of band or ladder. Can result in Over-Guard.<br /><br />**Beseech**: During interlude, restore **1 spent Resolve** (once per interlude).<br /><br />**Patron's Will** economics: your Max Strain is 8 — declaring 3 guaranteed hits costs 6 Strain. Use it when the heal *must* land.<br /><br />**Surge**: once per turn, convert Strain into Vigor at **2 Strain per 1 Vigor**, up to MIND (3) Vigor. |
 
 | Threads (3)                                      | Bonds (3)                                                    |
 | ------------------------------------------------ | ------------------------------------------------------------ |
@@ -85,4 +85,4 @@ Spell-shaping (pay extra Vigor when casting): Range +1 step per +1 Vigor (Touch 
 
 | Playstyle                                                    |
 | ------------------------------------------------------------ |
-| SEN 15 means your light reaches across the battlefield — but cover blocks it, so keep sightlines. Helping Hand turns incoming blows into healing moments; Mending Spirit armors you both every time. When a Mend absolutely must land at full effect, Patron's Will buys 3 successes for 6 Strain off your deep Elf track. Bolster the frontline against fear before the horrors arrive. |
+| SEN 15 means your light reaches across the battlefield — but cover blocks it, so keep sightlines. Helping Hand turns incoming blows into healing moments; Mending Spirit armors you both every time. When a Mend absolutely must land at full effect, Patron's Will buys 3 hits for 6 Strain off your deep Elf track. Bolster the frontline against fear before the horrors arrive. |

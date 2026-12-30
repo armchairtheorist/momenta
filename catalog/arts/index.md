@@ -34,7 +34,7 @@ Effect:
 - 1s: effect.
 - 2s: effect.
 - 3+: effect.
-- OF: Overflow - any additional effects per additional success above 3.
+- OF: Overflow - any additional effects per additional hit above 3.
 
 [any Art-specific universal mechanics]
 ```

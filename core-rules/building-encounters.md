@@ -39,7 +39,7 @@ Scene Actions have no rolls and no decisions; just follow the guidance faithfull
 
 Notes on scene actions:
 
-- A Scene Action that makes an **attack** resolves like a Grunt's: no roll, a fixed success count stated by the entry (typically 1), mitigable by defenses according to its printed tags.
+- A Scene Action that makes an **attack** resolves like a Grunt's: no roll, a fixed hit count stated by the entry (typically 1), mitigable by defenses according to its printed tags.
 - A Scene Action dealing **non-attack damage or Strain** follows environmental rules: Guard, resistances, and weaknesses do not apply.
 - Scene Actions may be **beneficial**, **flat** (simply happens each round), or **telegraphed**.
 

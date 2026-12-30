@@ -16,7 +16,7 @@ There are three clear types for conditions. Note that for clearing purposes, a *
 
 - **Auto-clear** - At the end of the affected combatant's turn, lose 1 stack of the condition. The condition is fully cleared when the number of stacks reach 0.
 
-- **Roll-to-clear** - At the end of the affected combatant's turn, **make a roll** using the specified attribute, and remove a number of stacks equal to the **number of successes**. The condition is fully cleared when the number of stacks reach 0.
+- **Roll-to-clear** - At the end of the affected combatant's turn, **make a roll** using the specified attribute, and remove a number of stacks equal to the **number of hits**. The condition is fully cleared when the number of stacks reach 0.
 
 - **Persistent** - Does not clear on its own. The condition is only removed by specific means specified within the condition description.
 
@@ -68,7 +68,7 @@ Effect: You may not take any maneuvers or reactions, except for the free Move ma
 Stackable: no
 Clear Type: persistent
 
-Effect: When you test your luck, it always results in 0 successes.
+Effect: When you test your luck, it always results in 0 hits.
 ```
 
 ```
@@ -96,7 +96,7 @@ Special: Enemies and creatures that do not track Vigor are affected differently 
 Stackable: yes (unlimited)
 Clear Type: persistent
 
-Effect: At the end of your turn, roll a single 1d6. If you roll above the number of Faltering stacks, you are safe and add 1 to your Faltering stack. Otherwise, you are at risk of being Defeated. Make a luck roll, and if you get 0 successes, immediately gain the Defeated condition. Otherwise, add 1 to your Faltering stack.
+Effect: At the end of your turn, roll a single 1d6. If you roll above the number of Faltering stacks, you are safe and add 1 to your Faltering stack. Otherwise, you are at risk of being Defeated. Make a luck roll, and if you get 0 hits, immediately gain the Defeated condition. Otherwise, add 1 to your Faltering stack.
 ```
 
 ```
@@ -140,7 +140,7 @@ Clear Type: persistent
 
 Effect: You remain on the battlefield, but your will is no longer your own. When you receive the Lost condition, your Strain is reset to 0, and any stacks of the Unraveling condition are cleared. While you are Lost, you cannot gain Strain from any source, including voluntarily.
 
-At the start of your turn, the GM gives you a one-sentence command; you must act toward it, although the choice of tactical execution (e.g., choosing which maneuver to use, and which weapon to attack with, etc.) remains yours. You may attempt to resist the GM's command: make a PRE roll, and if you get 3+ successes, you instead take no maneuvers during that turn. The players can choose when within the round they want a Lost character to take its turn.
+At the start of your turn, the GM gives you a one-sentence command; you must act toward it, although the choice of tactical execution (e.g., choosing which maneuver to use, and which weapon to attack with, etc.) remains yours. You may attempt to resist the GM's command: make a PRE roll, and if you get 3+ hits, you instead take no maneuvers during that turn. The players can choose when within the round they want a Lost character to take its turn.
 
 Special: If a combatant that is already under the GM's control gains the Lost condition, they gain the Defeated condition instead.
 ```
@@ -182,7 +182,7 @@ Effect: While you have this condition, you also have the Slowed condition, and y
 Stackable: yes (unlimited)
 Clear Type: persistent
 
-Effect: At the end of your turn, roll a single 1d6. If you roll above the number of Unraveling stacks, you are safe and add 1 to your Unraveling stack. Otherwise, you are at risk of being Lost. Make a luck roll, and if you get 0 successes, immediately gain the Lost condition. Otherwise, add 1 to your Unraveling stack.
+Effect: At the end of your turn, roll a single 1d6. If you roll above the number of Unraveling stacks, you are safe and add 1 to your Unraveling stack. Otherwise, you are at risk of being Lost. Make a luck roll, and if you get 0 hits, immediately gain the Lost condition. Otherwise, add 1 to your Unraveling stack.
 ```
 
 ```
@@ -190,7 +190,7 @@ Effect: At the end of your turn, roll a single 1d6. If you roll above the number
 Stackable: yes (max 3)
 Clear Type: persistent
 
-Effect: The first attack that targets you next gains +1d per stack of the Vulnerable condition (this includes area attacks as well). All stacks of the Vulnerable condition are cleared once the attack has been resolved. Attacks that do not roll (such as a Grunt's fixed-success attacks, or a spell attack using the Channeler's Patron's Will ability) are not affected and do not consume the stacks.
+Effect: The first attack that targets you next gains +1d per stack of the Vulnerable condition (this includes area attacks as well). All stacks of the Vulnerable condition are cleared once the attack has been resolved. Attacks that do not roll (such as a Grunt's fixed-hit attacks, or a spell attack using the Channeler's Patron's Will ability) are not affected and do not consume the stacks.
 ```
 
 ```

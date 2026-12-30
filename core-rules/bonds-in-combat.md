@@ -13,7 +13,7 @@ Bonds change what you can do in a fight, not just in a scene. Two rules govern e
 | -------------------- | ------------------------------ | -------------------------------------- | ------------------------------------------------------------ |
 | **Invoke**           | Bond 1+ toward the target      | 1 Resolve                              | As described in **Narrative Actions** (Increasing the Odds): +2d to an action roll, for them or for yourself. In combat this includes attack and spellcasting rolls, never luck rolls. At most one Bond invocation per roll. |
 | **Stay With Me!**    | Bond 2+ toward the target      | Full turn, 1 Resolve                   | Call out to a character you hold the Bond toward, within **SEN** squares and **line of sight**. Remove all stacks of **Faltering** and **Unraveling** from them. |
-| **Come Back to Me!** | Mutual Bond 4+ with the target | Full turn, 1 Resolve (only on success) | Reach an **adjacent** Defeated or Lost character with whom you share a mutual Bond 4+. **Both of you test your luck.** If either of you scores 1+ successes, spend 1 Resolve and remove the target's **Defeated** or **Lost** condition. If neither succeeds, nothing is spent but the turn. |
+| **Come Back to Me!** | Mutual Bond 4+ with the target | Full turn, 1 Resolve (only on success) | Reach an **adjacent** Defeated or Lost character with whom you share a mutual Bond 4+. **Both of you test your luck.** If either of you scores 1+ hits, spend 1 Resolve and remove the target's **Defeated** or **Lost** condition. If neither succeeds, nothing is spent but the turn. |
 
 > Full-turn maneuvers follow the usual rule: no other maneuvers this turn except the free Move.
 

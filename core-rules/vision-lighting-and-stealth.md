@@ -40,7 +40,7 @@ Combatants may hide in combat by taking the **Hide** maneuver.
 ```
 [MANEUVER] Hide (Vigor 1)
 
-Effect: You can attempt to hide from any enemies that you are obscured from or have cover from. Roll an AGI action roll. With 1+ success, you become hidden to the affected enemies. If you fail to be hidden, you can repeat the Hide maneuver again, spending 1 Vigor for every try.
+Effect: You can attempt to hide from any enemies that you are obscured from or have cover from. Roll an AGI action roll. With 1+ hit, you become hidden to the affected enemies. If you fail to be hidden, you can repeat the Hide maneuver again, spending 1 Vigor for every try.
 
 If at any time you voluntarily show yourself, make an attack, or are otherwise no longer obscured or have cover from the enemy that you are hiding from, then you are immediately no longer hidden.
 ```

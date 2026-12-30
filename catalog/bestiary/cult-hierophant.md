@@ -8,7 +8,7 @@
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 1    | 1    | 2    | 4    | 4    | 2    | 5    | 12   | 1M   |
 
-**Reads patterns** on its action rolls (Solid Hit applies; 1+ effective success required, as normal).
+**Reads patterns** on its action rolls (Solid Hit applies; 1+ effective hit required, as normal).
 
 | Maneuver                                                     | Roll | Effect                                                       |
 | ------------------------------------------------------------ | ---- | ------------------------------------------------------------ |
@@ -21,7 +21,7 @@
 | ------------------------------------------------------------ |
 | **Faith Unshaken** (scripted defense, 1/round): oppose one attack against the Hierophant with **4d6**.<br />**Battlefield Awareness** (challenge class ability): immune to **Shrouded**.<br />**Resilient** (challenge class ability): restores **5 Vitality** at the start of its first turn each round.<br />**Wound bar effects:** 1st bar lost — *the mask cracks*: all Cultists within 12 immediately make one Ritual Sickle attack · 2nd bar lost — *the Hollow God stirs*: the Hierophant's next Signature **does not need to be telegraphed**.<br />**Strain Breakdown** (once, the first time it takes a Burden): *doubt floods in* — the Hierophant loses its next turn, then continues with its remaining Burden slots.<br />Sheds 1 stack of each auto-clear and roll-to-clear condition at the end of each of its turns (persistent conditions unaffected). |
 
-| Hit Locations (Targeting Penalty) | Hit (1+ success) Effect | Wound Effect                                                 |
+| Hit Locations (Targeting Penalty) | 1+ Hit Effect           | Wound Effect                                                 |
 | --------------------------------- | ----------------------- | ------------------------------------------------------------ |
 | Mass (none)                       | -                       | -                                                            |
 | Edge (-2d penalty)                | -                       | Voice broken: cannot use Word of Unmaking or its Signature next round. |

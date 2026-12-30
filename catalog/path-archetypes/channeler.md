@@ -17,7 +17,7 @@
 > - **Bonuses:** +1 Resolve
 > - **Abilities:**
 >   - **Patron's Aura** - You project an aura of divine protection covering all squares within 5 squares of you. You also have access to the **Helping Hand** reaction.
->   - **Patron's Will** - When you cast a spell, you may **bypass the spellcasting roll** entirely and declare a number of successes by paying Strain. **Every success costs 2 Strain**. Since there was no roll, no bonuses and penalty modifiers apply, and no patterns apply. Patron's Will must be used before the roll is made, and the caster must declare how many successes they want to pay for before resolving any opposed rolls.
+>   - **Patron's Will** - When you cast a spell, you may **bypass the spellcasting roll** entirely and declare a number of hits by paying Strain. **Every hit costs 2 Strain**. Since there was no roll, no bonuses and penalty modifiers apply, and no patterns apply. Patron's Will must be used before the roll is made, and the caster must declare how many hits they want to pay for before resolving any opposed rolls.
 
 ```
 [REACTION] Helping Hand (variable cost)
@@ -31,7 +31,7 @@ Effect: You can cast a Mend Art spell on that ally immediately. The spell resolv
 > - **Bonuses:** +1 Resolve
 > - **Abilities:**
 >   - **Patron's Aegis** - When you would take a Wound from incoming damage, you may **spend 1 Resolve** to **prevent the Wound** entirely. The damage is absorbed by your patron's intervention. All of the other damage rules apply; your Vitality is restored to full as if a Wound was inflicted, even if no Wound was actually inflicted. This ability can only be used once per combat encounter.
->   - **Patron's Gift** - Patron's Will has a reduced cost: 1 success costs 1 Strain; 2 successes costs 2 Strain; beyond that, every extra success costs 2 Strain as per normal.
+>   - **Patron's Gift** - Patron's Will has a reduced cost: 1 hit costs 1 Strain; 2 hits costs 2 Strain; beyond that, every extra hit costs 2 Strain as per normal.
 
 ## Channeler Masteries
 

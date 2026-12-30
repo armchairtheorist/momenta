@@ -41,7 +41,7 @@ Regular is not a valid template (since the baseline stat blocks should already b
 | Vitality                  | 10 (capped)               | -           | -            | -            | +5             |
 | Strain                    | 4 (capped)                | -           | -            | -            | +5             |
 | Wound / Burden slots      | none                      | none        | 1 / 1        | 2 / 2        | 3 / 3          |
-| Action rolls              | no roll; always 1 success | -           | -            | -            | -              |
+| Action rolls              | no roll; always 1 hit     | -           | -            | -            | -              |
 | Patterns on action rolls  | no                        | no          | no           | yes          | yes            |
 | Auto-clear conditions     | -                         | -           | -            | -            | auto clear all |
 | Roll-to-clear conditions  | always fail               | always fail | auto clear 1 | auto clear 1 | auto clear all |
@@ -99,7 +99,7 @@ Enemies may have tags that indicate the type of enemy they are. Certain player a
 
 ### Hit Locations, Wounds, and Burdens
 
-Unlike player characters, not all enemies will have the standard Mass/Edge/Mark hit locations. Most Humanoid foes will, but some exotic monsters and creatures may not have an Edge, or a Mark, or may have multiples of each. Every creature will define in its stat block the valid hit locations for that particular creature, as well as what happens on a hit to that location (1+ success on a damage dealing attack), or a Wound to that location.
+Unlike player characters, not all enemies will have the standard Mass/Edge/Mark hit locations. Most Humanoid foes will, but some exotic monsters and creatures may not have an Edge, or a Mark, or may have multiples of each. Every creature will define in its stat block the valid hit locations for that particular creature, as well as what happens when a damage dealing attack scores 1+ hits against that location, or a Wound to that location.
 
 Creatures with no Wound slots (usually Regular enemies) can ignore the Wound Effect hit location column, but it is still included in the stat block just in case the GM wants to apply a challenge class template to the enemy to give it additional Wound slots.
 

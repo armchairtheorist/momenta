@@ -14,7 +14,7 @@
 | Zealot's Screech (Mental, Range 10, Indefensible, Imprecise, Seeking; Opposable by INS) | 2d6  | Strain damage: 1 / 2 / 3 / 4    |
 | Unarmed Attack (Crushing, Melee 1)                           | 3d6  | Damage: 1 / 3 / 6 / 9           |
 
-| Hit Locations (Targeting Penalty) | Hit (1+ success) Effect | Wound Effect |
+| Hit Locations (Targeting Penalty) | 1+ Hit Effect           | Wound Effect |
 | --------------------------------- | ----------------------- | ------------ |
 | Mass (none)                       | -                       | -            |
 | Edge (-2d penalty)                | -                       | -            |

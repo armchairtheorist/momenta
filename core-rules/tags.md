@@ -12,7 +12,7 @@ Tags describe how attacks and weapons behave. A weapon's tags apply to every att
 | Deflect | This weapon can be used to perform the **Deflect** reaction. You can only deflect attacks if the **weight class** of the deflecting weapon is equal or greater than the attacking weapon's weight class. |
 | Shield | This weapon is a shield and can be used to perform the **Deflect** reaction. There is no weight class restriction on the attacking weapon. |
 | Reflexive | This weapon can be used to make a **Forestall** reaction. |
-| Penetrating | If the attack inflicts damage, then it bypasses Guard and hits Vitality directly. Note that attacks that deal Strain will not benefit from this tag, since Strain damage does not go through Guard. |
+| Penetrating | If the attack inflicts damage, then it bypasses Guard and reaches Vitality directly. Note that attacks that deal Strain will not benefit from this tag, since Strain damage does not go through Guard. |
 | Indefensible | The attack cannot be mitigated by using **reactive defenses**. |
 | Imprecise | The attack cannot be used to target specific hit locations. It can only target Mass. This means that an Imprecise ranged weapon cannot be used to attack a target that is behind cover (melee weapons are not affected by cover). |
 | Seeking | The attack is not affected by cover. |
