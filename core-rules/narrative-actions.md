@@ -61,9 +61,9 @@ For "Success at a Cost" and "Catastrophic Failure" outcomes, the GM can use the 
 
 ## Group Narrative Rolls
 
-When the whole party attempts something together, the GM may call a **group narrative roll**:
+When a group of characters needs to overcome an obstacle or challenge together, the GM may ask for a **group narrative roll**.
 
-1. The GM sets one single difficulty (Routine, Tricky, Daunting, Insurmountable). **Every participant rolls** their own narrative roll against it.
+1. The GM sets the difficulty for the entire group (Routine, Tricky, Daunting, Insurmountable). **Every participant rolls** their own narrative roll against it.
 2. The group succeeds if **at least half the participants** get one of the three success outcomes - "Success at a Cost", "Success", or "Success with a Bonus".
 3. Regardless of the overall outcome for the group, any character that rolls "Success at a Cost" or "Catastrophic Failure" will still suffer an individual consequence.
    - **Carry** - A character who **rolls a "Success" or above** may prevent their bond target from suffering an individual consequence, if they hold **at least a Bond 2** with them. **Spend 1 Resolve**, and the carrying character suffers the individual consequence instead of the bond target. The player should narrate how their bond helped carry their ally.
