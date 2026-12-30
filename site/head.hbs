@@ -1,0 +1,4 @@
+<!-- The site has one theme, Ayu. A visitor who picked another theme before the picker
+     was removed still has that choice saved in their browser; this replaces it before
+     mdBook reads it, so the page never flashes in the old theme. -->
+<script>try { localStorage.setItem('mdbook-theme', 'ayu'); } catch (e) {}</script>
