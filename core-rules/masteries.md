@@ -36,7 +36,7 @@ Masteries may belong to mastery sets. If a character has equipped **all of the m
 
 ## Retraining Masteries
 
-During **downtime**, players can rearrange their mastery loadouts freely. The GM may work with the player on a narrative reason as to why the character's abilities have changed.
+During **downtime**, players have the opportunity to rearrange their mastery loadouts. The GM may work with the player on a narrative reason as to why the character's abilities have changed.
 
 **Masteries in bonus mastery slots can also be retrained**, unless explicitly specified, and also as long as the usage restrictions from the bonus mastery slots are satisfied.
 
