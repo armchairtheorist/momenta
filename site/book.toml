@@ -17,8 +17,9 @@ site-url = "/{{version}}/"
 additional-css = ["site/style.css"]
 git-repository-url = "https://github.com/armchairtheorist/momenta"
 edit-url-template = "https://github.com/armchairtheorist/momenta/edit/main/{path}"
-default-theme = "light"
-preferred-dark-theme = "coal"
+# One look for everyone: Ayu, with no theme picker (see site/head.hbs and site/style.css).
+default-theme = "ayu"
+preferred-dark-theme = "ayu"
 
 # Catalog sections are closed in the sidebar until you open one or visit a page in it.
 [output.html.fold]

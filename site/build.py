@@ -134,6 +134,8 @@ def stage(label, tag=None):
     open(os.path.join(dest, "book.toml"), "w", encoding="utf-8").write(toml.replace("{{version}}", label))
     os.makedirs(os.path.join(dest, "site"))
     shutil.copy(os.path.join(SITE, "style.css"), os.path.join(dest, "site", "style.css"))
+    os.makedirs(os.path.join(dest, "theme"))                 # mdBook adds theme/head.hbs to every page's <head>
+    shutil.copy(os.path.join(SITE, "head.hbs"), os.path.join(dest, "theme", "head.hbs"))
     return dest, first, first_catalog
 
 

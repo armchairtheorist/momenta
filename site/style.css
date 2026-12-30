@@ -77,3 +77,14 @@
 
 /* Entry blocks: long lines wrap inside the box instead of scrolling sideways */
 .content pre > code { white-space: pre-wrap; overflow-wrap: break-word; }
+
+/* One theme for everyone (Ayu, set in site/book.toml): no theme picker in the top bar */
+#mdbook-theme-toggle,
+#mdbook-theme-list { display: none !important; }
+
+/* Headings take the theme's highlight colour (the orange of the current page in the
+   sidebar), so sections stand out when scanning a page. Each heading is also a link
+   to itself, and mdBook colours that link separately. */
+.content :is(h1, h2, h3, h4, h5, h6),
+.content :is(h1, h2, h3, h4, h5, h6) .header:link,
+.content :is(h1, h2, h3, h4, h5, h6) .header:visited { color: var(--sidebar-active); }
