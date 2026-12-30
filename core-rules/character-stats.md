@@ -68,7 +68,7 @@ Lastly, SIZE represents how physically big the character is, and most starting c
 | 3             | Giant       | 3x3 spaces         | Giants                 |
 | 4+ (biggest)  | Gargantuan  | 4x4 spaces or more | Dragons                |
 
-## Step 8 - Finishing Touches
+## Step 9 - Finishing Touches
 
 Calculate the character’s derived stats, including Max Vitality, Max Strain, Max Resolve, Max Vigor, Max Guard, and so forth.
 

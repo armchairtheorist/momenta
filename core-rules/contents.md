@@ -11,6 +11,7 @@
 - [Creating a Character](creating-a-character.md)
 - [Archetypes](archetypes.md)
 - [Masteries](masteries.md)
+- [Limit Breaks](limit-breaks.md)
 - [Equipment](equipment.md)
 - [Threads](threads.md)
 - [Bonds](bonds.md)
@@ -32,7 +33,6 @@
 - [Vision, Lighting, and Stealth](vision-lighting-and-stealth.md)
 - [Spellcasting](spellcasting.md)
 - [Bonds in Combat](bonds-in-combat.md)
-- [Limit Breaks](limit-breaks.md)
 
 ## GM's Guide
 - [Running the Game](running-the-game.md)

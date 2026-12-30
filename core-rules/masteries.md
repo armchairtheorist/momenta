@@ -36,9 +36,11 @@ Masteries may belong to mastery sets. If a character has equipped **all of the m
 
 ## Retraining Masteries
 
-During **downtime**, players have the opportunity to rearrange their mastery loadouts. The GM may work with the player on a narrative reason as to why the character's abilities have changed.
+During **downtime**, players can freely rearrange their mastery loadouts. The GM may work with the player on a narrative reason as to why the character's abilities have changed.
 
 **Masteries in bonus mastery slots can also be retrained**, unless explicitly specified, and also as long as the usage restrictions from the bonus mastery slots are satisfied.
+
+Masteries with the **Dedication** tag are **not removable or retrainable**, although they can be moved to different slots during retraining if necessary.
 
 > [!NOTE]
 >
@@ -68,4 +70,4 @@ Calculate the number of Body, Mind, Soul, and wildcard mastery slots available t
 
 ------
 
-Next, we will pick out Mira's starting [equipment](equipment.md).
+Next, we will pick one [Limit Break](limit-breaks.md) to equip for Mira.

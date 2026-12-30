@@ -17,28 +17,28 @@ As CR increases, attributes, mastery slots, and Vigor will also increase.
 
 This table summarizes all the different advancements at each character rank. **Bolded cells mark what's new at each rank**.
 
-| Character Rank (CR) | Tier of Play | Attributes        | Wildcard slots | Max Vigor     |
-| ------------------- | ------------ | ----------------- | -------------- | ------------- |
-| 3                   | Novice       |                   | 1              | 7             |
-| 4                   | Novice       | +1                | 1              | 7             |
-| 5                   | Novice       |                   | **2**          | 7             |
-| 6                   | Novice       | +1                | 2              | 7             |
-| 7                   | Novice       |                   | 2              | **8**         |
-| 8                   | Novice       | +1                | 2              | 8             |
-| 9                   | **Seasoned** |                   | 2              | 8             |
-| 10                  | Seasoned     | +1                | **3**          | 8             |
-| 11                  | Seasoned     |                   | 3              | 8             |
-| 12                  | Seasoned     | +1                | 3              | 8             |
-| 13                  | Seasoned     |                   | 3              | 8             |
-| 14                  | Seasoned     | +1                | 3              | **9**         |
-| 15                  | **Veteran**  |                   | **4**          | 9             |
-| 16                  | Veteran      | +1                | 4              | 9             |
-| 17                  | Veteran      |                   | 4              | 9             |
-| 18                  | Veteran      | +1                | 4              | 9             |
-| 19                  | Veteran      |                   | 4              | 9             |
-| 20                  | Veteran      | +1                | **5**          | 9             |
-| 21                  | **Paragon**  |                   | 5              | **10**        |
-| 22+                 | Paragon      | +1 every other CR | +1 every 5 CR  | +1 every 7 CR |
+| Character Rank (CR) | Tier of Play | Attributes        | Wildcard slots | Limit Break slots | Max Vigor     |
+| ------------------- | ------------ | ----------------- | -------------- | ----------------- | ------------- |
+| 3                   | Novice       |                   | 1              | 1                 | 7             |
+| 4                   | Novice       | +1                | 1              | 1                 | 7             |
+| 5                   | Novice       |                   | **2**          | 1                 | 7             |
+| 6                   | Novice       | +1                | 2              | 1                 | 7             |
+| 7                   | Novice       |                   | 2              | 1                 | **8**         |
+| 8                   | Novice       | +1                | 2              | 1                 | 8             |
+| 9                   | **Seasoned** |                   | 2              | **2**             | 8             |
+| 10                  | Seasoned     | +1                | **3**          | 2                 | 8             |
+| 11                  | Seasoned     |                   | 3              | 2                 | 8             |
+| 12                  | Seasoned     | +1                | 3              | 2                 | 8             |
+| 13                  | Seasoned     |                   | 3              | 2                 | 8             |
+| 14                  | Seasoned     | +1                | 3              | 2                 | **9**         |
+| 15                  | **Veteran**  |                   | **4**          | **3**             | 9             |
+| 16                  | Veteran      | +1                | 4              | 3                 | 9             |
+| 17                  | Veteran      |                   | 4              | 3                 | 9             |
+| 18                  | Veteran      | +1                | 4              | 3                 | 9             |
+| 19                  | Veteran      |                   | 4              | 3                 | 9             |
+| 20                  | Veteran      | +1                | **5**          | 3                 | 9             |
+| 21                  | **Paragon**  |                   | 5              | **4**             | **10**        |
+| 22+                 | Paragon      | +1 every other CR | +1 every 5 CR  | 4                 | +1 every 7 CR |
 
 ## Tiers of Play
 

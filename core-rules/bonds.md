@@ -89,7 +89,7 @@ A character may choose to release a bond at any time. Released bonds lose all ac
 
 **Releasing an Unbreakable Bond** is a defining story beat, the kind of scene a campaign is remembered by.
 
-## Step 7 - Choose Bonds
+## Step 8 - Choose Bonds
 
 During character creation, characters start with **3 strands** to allocate across any number of bonds. While not mandatory, it is highly encouraged that at least one of the starting bonds is towards a fellow party member.
 

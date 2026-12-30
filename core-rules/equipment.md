@@ -119,7 +119,7 @@ All characters start out with **2 consumable points**, which is also the maximum
 
 To use a consumable, a character will mark off a consumable point, and they can apply the effect of any consumable that they have access to.
 
-Consumable points can be partially restocked between combat scenes or fully restocked during downtime.
+Consumable points can be restocked during interludes and downtime.
 
 By default, all characters have access to **common consumables**. As characters go on adventures, they may discover and gain access to special and rare consumables.
 
@@ -138,7 +138,7 @@ A character's equipment may become disabled. Disabled equipment still resides on
 
 If something causes a character's **consumables** to be disabled, they lose a consumable point.
 
-## Step 5 - Choose Equipment
+## Step 6 - Choose Equipment
 
 The character can pick gear to fill out their 3 starting gear slots. The gear that they can choose is based on what their chosen archetypes provide access to.
 

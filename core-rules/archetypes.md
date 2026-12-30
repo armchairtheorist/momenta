@@ -32,7 +32,7 @@ Every rank that is invested into an archetype grants bonuses and abilities. Each
 
 ## Realizing an Archetype
 
-An archetype at its **maximum rank** is considered realized. Realizing an archetype unlocks its most powerful capstone abilities, and qualifies the character to equip its Limit Breaks. Realized archetypes usually also act as prerequisites for advanced archetypes.
+An archetype at its **maximum rank** is considered realized. Realizing an archetype unlocks its most powerful capstone abilities, and qualifies the character to equip its **Limit Breaks**. Realized archetypes usually also act as prerequisites for advanced archetypes.
 
 ## Step 3 - Choose Archetypes
 
