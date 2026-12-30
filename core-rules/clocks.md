@@ -18,4 +18,4 @@ There are two main kinds of clocks:
 
 - Represent progress towards a long project, where if the clock is fully filled, then the project is completed.
 - Project clocks are always public.
-- The number of sections depends on the scope and complexity of the project. General guidance: 4 beats for straightforward goals (e.g., forging a sword), 8 for more complicated projects (e.g., learning a new language), 12 for campaign-scale goals (e.g., building a tower).
+- The number of sections depends on the scope and complexity of the project. General guidance: 4 beats for straightforward goals (e.g., forging a sword), 6 for more complicated projects (e.g., learning a new language), 8 for campaign-scale goals (e.g., building a tower).
