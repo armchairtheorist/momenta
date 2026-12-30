@@ -57,6 +57,10 @@
 .content table td,
 .content table th { line-height: 1.5; }
 
+/* Roomier table cells: mdBook's default is 3px above and below the text */
+.content table td,
+.content table th { padding: 0.5em 20px; }
+
 /* Tables sit at the left edge of the text column instead of centred */
 .content table { margin: 0; }
 .content table th { text-align: left; }
