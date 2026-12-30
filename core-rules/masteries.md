@@ -32,7 +32,7 @@ Masteries may belong to mastery sets. If a character has equipped **all of the m
 
 > [!IMPORTANT]
 >
-> For a full list of mastery sets, refer to the [Mastery Set Catalog](../catalog/masteries/mastery-sets.md).
+> For a full list of mastery sets, refer to the [Mastery Set Catalog](../catalog/mastery-sets.md).
 
 ## Retraining Masteries
 

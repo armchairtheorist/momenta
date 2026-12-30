@@ -69,7 +69,7 @@ Effect: For every ally within SEN squares: Each ally may take a free Move or Shi
 
 ## Archetype Limit Breaks
 
-Archetype Limit Breaks are listed on each archetype's page in the Archetypes Catalog.
+Archetype Limit Breaks are listed on each archetype's own catalog page.
 
 
 
