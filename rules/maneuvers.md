@@ -20,7 +20,7 @@ Characters can perform the following maneuvers. Archetypes and masteries may gra
 | Cast a Spell      | Variable | Cast a spell (see [Spellcasting](spellcasting.md)).          |
 | Limit Break       | Free     | **Full-turn**. Perform a Limit Break (see [Limit Breaks](limit-breaks.md)). |
 
-Maneuvers with a limit of **full-turn** uses up the character's entire turn, and can only be taken if the character has not spent Vigor this turn. The character cannot take any additional maneuvers or reactions that cost Vigor until the start of their next turn. Free maneuvers and free Move can still be taken, since they do not cost Vigor.
+Maneuvers marked as **Full-turn** use up the character's entire turn, and can only be taken if the character has not spent Vigor this turn. The character cannot Surge, or take any additional maneuvers or reactions that cost Vigor until the start of their next turn. Free actions and the free Move can still be taken, since they do not cost Vigor.
 
 ## Movement Maneuvers
 
@@ -96,8 +96,6 @@ Vigor: 2
 
 Make an attack with the Unarmed Attack weapon. Instead of dealing damage, the target gets the Grabbed N condition, where N = number of hits (maximum 3).
 ```
-
-While the **Grabbed** condition is active, the target is considered grabbed by the attacker.
 
 During the attacker's turn, they can reinforce the grab by taking the Grab maneuver again to attempt to add on more stacks of the Grabbed condition (maximum 3).
 

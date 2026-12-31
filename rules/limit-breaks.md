@@ -25,7 +25,7 @@ During combat scenes, characters can activate a Limit Break by taking the Limit 
 [MANEUVER] Limit Break (Full-turn)
 Vigor: Free
 
-You have choose one of two options to activate a Limit Break:
+Choose one of two options to activate a Limit Break:
 1. Spend 3 Momentum
 2. If you are in Crisis, you can perform a Limit Break without needing to spend Momentum. Gain the Exhausted condition at the end of the turn. This option can only be used once per combat scene.
 ```

@@ -54,7 +54,7 @@
 
 | Reactive Defenses | Vigor Cost | Dice                           | Notes                               |
 | ----------------- | ---------- | ------------------------------ | ----------------------------------- |
-| Dodge             | 2          | 2d6 (AGI + Lightning Reflexes) | -                                   |
+| Dodge             | 2          | 3d6 (AGI + Lightning Reflexes) | -                                   |
 | Deflect (Rapier)  | 1          | 2d6                            | Melee attacks only, once per round. |
 
 | Other Reactions | Vigor Cost | Trigger                                                      | Notes                                                        |
