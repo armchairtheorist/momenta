@@ -51,7 +51,7 @@ If an attack has no **Melee *N*** or **Range *N*** tag, by default assume it is 
 
 ## Area Attacks
 
-Attacks that affect an area (including spells) usually will have the **Imprecise** and **Seeking** tags.
+Attacks that affect an area (including spells) usually will have the **Imprecise** and **Pervasive** tags.
 
 **Hidden** characters that are within the area of effect of an attack are still affected by the attack.
 
@@ -78,7 +78,7 @@ Attack tags describe how **attacks and weapons behave**, as well as their **dama
 | Penetrating  | Damage from this attack **bypasses Guard**.                  |
 | Indefensible | The attack cannot be opposed by using **reactive defenses**. |
 | Imprecise    | The attack **cannot target hit locations** besides Mass.     |
-| Seeking      | The attack is **not affected by cover**.                     |
+| Pervasive    | The attack is **not affected by cover**.                     |
 | Deflect      | This weapon can be used to perform the **Deflect** reactive defense. Normal weight class restrictions on the attacking weapon apply. |
 | Shield       | This weapon is a shield and can be used to perform the **Deflect** reactive defense. There is no weight class restriction on the attacking weapon. |
 | Cumbersome   | Attacking with this weapon costs **3 Vigor** instead of 2. This includes reactive attacks like **Forestall**, **Intercept**, and **Counterattack**. |
@@ -86,5 +86,5 @@ Attack tags describe how **attacks and weapons behave**, as well as their **dama
 > [!IMPORTANT]
 >
 > - The **Deflect** and **Shield** tags mark weapons that are capable of deflecting attacks. The character will still need access to the **Deflect reaction** in order to use them to deflect attacks.
-> - **Imprecise ranged attacks** cannot be used to attack a target behind cover, unless the attack also has the **Seeking** tag (which essentially turns it into a ranged area attack). Imprecise melee attacks are unaffected by cover, since melee attacks are not affected by cover.
+> - **Imprecise ranged attacks** cannot be used to attack a target behind cover, unless the attack also has the **Pervasive** tag (which essentially turns it into a ranged area attack). Imprecise melee attacks are unaffected by cover, since melee attacks are not affected by cover.
 > - Other damage types besides Slashing, Piercing, and Crushing can be represented by their own tag (e.g., **Fire**, **Mental**, **Cosmic**, etc.).

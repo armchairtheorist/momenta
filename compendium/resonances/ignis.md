@@ -9,7 +9,7 @@ Description: Flames, heat, transformation through consumption. The most volatile
 Deals Vitality damage. Bonus damage +2. Additional attack tags: "Fire". Condition: Wracked (Fire).
 
 [Afflict]
-Additional attack tags: "Fire", "Indefensible", "Imprecise", "Seeking". Condition: Wracked (Fire). Opposable by POW action roll.
+Additional attack tags: "Fire", "Indefensible", "Imprecise", "Pervasive". Condition: Wracked (Fire). Opposable by POW action roll.
 
 [Bolster]
 Bolster Effect: +2 Fire damage on melee weapon attacks. Qualifying rolls: Melee weapon attacks.

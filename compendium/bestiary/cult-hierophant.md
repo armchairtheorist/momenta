@@ -13,8 +13,8 @@
 | Maneuver                                                     | Roll | Effect                                                       |
 | ------------------------------------------------------------ | ---- | ------------------------------------------------------------ |
 | Scourge of Doctrine (Slashing, Melee 2)                      | 5d6  | Damage: 4 / 10 / 19 / 28                                     |
-| Word of Unmaking (Mental, Range 12, Indefensible, Imprecise, Seeking; **Opposable by INS**) | 5d6  | Strain damage: 2 / 4 / 6 / 9                                 |
-| **Litany of the Hollow God** (Telegraphed, Mental, Range 12, Indefensible, Imprecise, Seeking; **Opposable by INS**)<br />Lock: Target up to one creature within range<br />Resolve: Start of first turn of next round | 5d6  | Damage: 8 / 16 / 28 / 40<br />*Half the damage (round down) is dealt to Vitality, half to Strain.* |
+| Word of Unmaking (Mental, Range 12, Indefensible, Imprecise, Pervasive; **Opposable by INS**) | 5d6  | Strain damage: 2 / 4 / 6 / 9                                 |
+| **Litany of the Hollow God** (Telegraphed, Mental, Range 12, Indefensible, Imprecise, Pervasive; **Opposable by INS**)<br />Lock: Target up to one creature within range<br />Resolve: Start of first turn of next round | 5d6  | Damage: 8 / 16 / 28 / 40<br />*Half the damage (round down) is dealt to Vitality, half to Strain.* |
 | Unarmed Attack (Crushing, Melee 1)                           | 3d6  | Damage: 1 / 3 / 6 / 9                                        |
 
 | Abilities                                                    |

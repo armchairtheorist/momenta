@@ -7,7 +7,7 @@ Some attacks and abilities require **line of sight** to their target: every **ra
 - **Solid obstacles** — walls, closed doors, terrain the GM rules as impassable to sight — **block line of sight**. A target you cannot trace a clear line to cannot be targeted.
 - **Partial obstructions** — low walls, furniture, other creatures — **do not block line of sight**, but may grant **Cover** (see below).
 - Line of sight is about geometry, not eyesight. Darkness, Hidden, and Invisible are governed by the Vision rules; you may have line of sight to a target you cannot see.
-- The **Seeking** tag ignores Cover, not line of sight.
+- The **Pervasive** tag ignores Cover, not line of sight.
 
 ## Cover
 

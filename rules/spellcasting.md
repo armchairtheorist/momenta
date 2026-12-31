@@ -106,7 +106,7 @@ Note that a caster can always elect to end a spell early as a free action on the
 
 Most Arts will start with a basic area shape at step 1. Every step up adds **+1 to the Vigor cost** of the spell. Unlike range and duration shaping, area shaping is capped at step 4. As the area gets bigger, the attack roll gets increasing penalties as well.
 
-When an Art is cast as an Area spell, the **attack is rolled separately for each target** within the area, against each target's defenses individually. **Every target in the effective area is affected by the spell**, regardless whether it's friend or foe. Area spell attacks automatically gain the **Imprecise** and **Seeking** tags.
+When an Art is cast as an Area spell, the **attack is rolled separately for each target** within the area, against each target's defenses individually. **Every target in the effective area is affected by the spell**, regardless whether it's friend or foe. Area spell attacks automatically gain the **Imprecise** and **Pervasive** tags.
 
 How area shaping interacts with range shaping:
 
@@ -137,7 +137,7 @@ If a spell still has remaining duration, the spell **ends immediately if its cas
 
 If the spell is an attack, it follows all of the standard rules for attacks, including allowing reactive defenses to interact with it, unless the attack is tagged as **Indefensible**.
 
-By default, spell attacks can target Edge/Mark hit locations, unless the attack is tagged as **Imprecise**, in which case it can only target Mass. Similarly, spell attacks are affected by cover, unless the attack is tagged as **Seeking**. Any spells that affects an area automatically gains the **Imprecise** and **Seeking** tags.
+By default, spell attacks can target Edge/Mark hit locations, unless the attack is tagged as **Imprecise**, in which case it can only target Mass. Similarly, spell attacks are affected by cover, unless the attack is tagged as **Pervasive**. Any spells that affects an area automatically gains the **Imprecise** and **Pervasive** tags.
 
 Some spells will state that they are **Opposable**, in which case the target can oppose the spell using an opposition roll. Opposing is free: it is not a reaction and costs no Vigor. Spells that are both **Indefensible** and **Opposable** have the opposition roll as their only defense.
 
