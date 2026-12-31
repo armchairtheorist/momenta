@@ -73,7 +73,7 @@ Effect:
 ```
 
 ```
-[WEAPON] Chakram (Slashing, Range 10, Seeking)
+[WEAPON] Chakram (Slashing, Range 10, Pervasive)
 Weight Class: Light
 Attribute: AGI
 

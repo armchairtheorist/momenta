@@ -23,7 +23,7 @@ Effect: Restore the target's Vigor by 3.
 ```
 
 ```
-[CONSUMABLE] Alchemist's Fire (Fire, Range 5, Seeking, Imprecise)
+[CONSUMABLE] Alchemist's Fire (Fire, Range 5, Pervasive, Imprecise)
 Weight Class: Light
 Attribute: AGI
 
@@ -53,7 +53,7 @@ Effect: Remove the target's Defeated condition.
 ```
 
 ```
-[CONSUMABLE] Lightning in a Bottle (Shock, Range 5, Seeking, Imprecise)
+[CONSUMABLE] Lightning in a Bottle (Shock, Range 5, Pervasive, Imprecise)
 Weight Class: Light
 Attribute: AGI
 

@@ -40,7 +40,7 @@
 
 | Limit Breaks    | Effect                                                       |
 | --------------- | ------------------------------------------------------------ |
-| Deadeye Requiem | Make one attack with an equipped ranged weapon with a +2d bonus. The attack gains the Seeking tag and ignores all attack roll penalties, including distance, visibility, and hit-location targeting penalties. You cannot target a Hidden creature. |
+| Deadeye Requiem | Make one attack with an equipped ranged weapon with a +2d bonus. The attack ignores cover and all attack roll penalties, including distance, visibility, and hit-location targeting penalties. You cannot target a Hidden creature. |
 
 | Weapon                 | Tags                                                       | Dice      | Effect                                                | Notes                                                        |
 | ---------------------- | ---------------------------------------------------------- | --------- | ----------------------------------------------------- | ------------------------------------------------------------ |

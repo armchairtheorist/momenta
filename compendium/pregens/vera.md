@@ -58,7 +58,7 @@
 
 | Spell (2 Vigor to cast) | Roll      | Tags & Defense                                               | Effect                                                       |
 | ----------------------- | --------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| **Lux Rend** (Range 15)   | 3d6 (INS) | Radiant, Indefensible, Imprecise (**blocked by Cover** — no Seeking).<br />**Opposable by PRE.** | 0s: 4 dmg<br />1s: 7 dmg<br />2s: 12 dmg + Shrouded<br />3+: 18 dmg + Shrouded<br />OF: +6 dmg/hit |
+| **Lux Rend** (Range 15)   | 3d6 (INS) | Radiant, Indefensible, Imprecise (**blocked by Cover** — not Pervasive).<br />**Opposable by PRE.** | 0s: 4 dmg<br />1s: 7 dmg<br />2s: 12 dmg + Shrouded<br />3+: 18 dmg + Shrouded<br />OF: +6 dmg/hit |
 | **Lux Bolster** (Self, 1 round) | 3d6 (INS) | Buff (cast on an ally at Touch for +1 Vigor).                | Target's weapon attacks gain the **Radiant** tag; target is **immune to Frightened** (existing Frightened cleared). Band-flat: 1s+ grants the full effect. OF: +2 Guard/hit. |
 | **Lux Mend** (Touch)      | 3d6 (INS) | Restoration — caster chooses **Vitality** or **Strain** ladder. | **Vitality**: 0s: +5 Guard · 1s: recover half Max Vitality · 2s: recover to full · 3+: full **+ clear all stackable auto/roll-clear conditions**. Bands 1+: caster or target spends 1 Resolve. OF: +3 Guard/hit.<br />**Strain**: clears 1/2/3/5 Strain by band · 3+ also **clears all non-stackable auto/roll-clear conditions**. OF: +2 Strain cleared/hit. |
 

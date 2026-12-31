@@ -10,8 +10,8 @@
 
 | Maneuver                                                     | Roll | Effect                                                       |
 | ------------------------------------------------------------ | ---- | ------------------------------------------------------------ |
-| Mind Spike (Mental, Range 12, Indefensible, Imprecise, Seeking; **Opposable by INS**) | 4d6  | Strain damage: 1 / 2 / 4 / 6                                 |
-| **Dread Whisper** (Telegraphed, Mental, Range 12, Indefensible, Imprecise, Seeking; **Opposable by INS**)<br />Lock: Target up to two creatures within range<br />Resolve: Start of first turn of next round | 4d6  | Strain damage: 2 / 4 / 6 / 9<br />2+ net hits: target gains **Frightened** (the Mindbinder is the source). |
+| Mind Spike (Mental, Range 12, Indefensible, Imprecise, Pervasive; **Opposable by INS**) | 4d6  | Strain damage: 1 / 2 / 4 / 6                                 |
+| **Dread Whisper** (Telegraphed, Mental, Range 12, Indefensible, Imprecise, Pervasive; **Opposable by INS**)<br />Lock: Target up to two creatures within range<br />Resolve: Start of first turn of next round | 4d6  | Strain damage: 2 / 4 / 6 / 9<br />2+ net hits: target gains **Frightened** (the Mindbinder is the source). |
 | Unarmed Attack (Crushing, Melee 1)                           | 2d6  | Damage: 1 / 3 / 6 / 9                                        |
 
 | Abilities                                                    |

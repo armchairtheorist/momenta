@@ -9,7 +9,7 @@ Description: The stubborn weight of the world made into a weapon or a shield. Te
 Deals Vitality damage. Bonus damage +1. Additional attack tags: "Earth", "Crushing". Condition: Impaired.
 
 [Afflict]
-Additional attack tags: "Earth", "Imprecise", "Seeking". Condition: Impaired.
+Additional attack tags: "Earth", "Imprecise", "Pervasive". Condition: Impaired.
 
 [Bolster]
 Bolster Effect: Target gains +2 Max Guard. Qualifying rolls: All POW rolls.
