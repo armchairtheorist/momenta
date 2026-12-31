@@ -33,6 +33,7 @@
 - [Vision, Lighting, and Stealth](vision-lighting-and-stealth.md)
 - [Spellcasting](spellcasting.md)
 - [Bonds in Combat](bonds-in-combat.md)
+- [Attack Tags](attack-tags.md)
 
 ## GM's Guide
 - [Running the Game](running-the-game.md)
@@ -40,8 +41,6 @@
 - [Merits](merits.md)
 - [Building Encounters](building-encounters.md)
 
-## Appendices
-- [Appendix A · Tags](tags.md)
-
-## XXX Holding Pen
+## Optional Rules
+- [Custom Weapons](custom-weapons.md)
 - [Combination Weapons](combination-weapons.md)
