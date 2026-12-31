@@ -2,7 +2,7 @@
 
 We will go through the full character creation process and build Mira, the Half-Elf skirmisher.
 
-## Step 0 - Determine Starting Character Rank
+## STEP 0 - Determine Starting Character Rank
 
 **Character rank (CR)** represents the overall experience of a character. As characters grow wiser and stronger throughout their adventures, they increase their CR.
 
@@ -12,7 +12,7 @@ The GM decides the **starting CR** of the party, based on the desired **campaign
 >
 > The GM decides that this will be a "Heroic" campaign, and thus we will start Mira off at CR3.
 
-## Step 1 - Name and Concept Line
+## STEP 1 - Name and Concept Line
 
 Every character starts out with a **name**, and a one-sentence description of their character concept which is called the **concept line**. The concept line helps determine what a character knows, and acts as a reference anchor for the rest of the character creation process.
 
@@ -20,7 +20,7 @@ Every character starts out with a **name**, and a one-sentence description of th
 >
 > Mira is our character's name, and her concept line states: "*An exiled princess hunting those who drove her family from the throne.*"
 
-## Step 2 - Assign Attributes
+## STEP 2 - Assign Attributes
 
 A starting CR3 character gets **4 attribute points** to assign among their six attributes (POW, AGI, REA, INS, PRE, LUCK). **No more than 2 points** can be assigned to any single attribute during character creation.
 

@@ -14,13 +14,13 @@ To trigger a flourish, individual die values from the dice pool are **assigned t
 
 > [!TIP]
 >
-> Mira, our example has these flourishes at her disposal:
+> Mira, our example character, has these flourishes at her disposal:
 >
 > - Critical Hit, which triggers on a Triple.
 > - Venom Strike, which also triggers on a Triple.
 > - Distracting Strike, which triggers on a Double.
 >
-> Mira makes a 5d6 attack roll which yields: `2`, `3`, `5`, `5`, `5`.
+> She makes a 5d6 attack roll which yields: `2`, `3`, `5`, `5`, `5`.
 >
 > - She can trigger Distracting Strike using the Double (`5`, `5`).
 > - Or she can trigger either Critical Hit or Venom Strike using the Triple (`5`, `5`, `5`). But she can't trigger both, since every assigned pattern can only trigger a single flourish, and there is only one Triple.

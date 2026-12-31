@@ -138,7 +138,7 @@ A character's equipment may become disabled. Disabled equipment still resides on
 
 If something causes a character's **consumables** to be disabled, they lose a consumable point.
 
-## Step 6 - Choose Equipment
+## STEP 6 - Choose Equipment
 
 The character can pick gear to fill out their 3 starting gear slots. The gear that they can choose is based on what their chosen archetypes provide access to.
 

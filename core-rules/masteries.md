@@ -46,7 +46,7 @@ Masteries with the **Dedication** tag are **not removable or retrainable**, alth
 >
 > The retraining rules are deliberately generous, because *CrossCut* is designed to encourage players to try out different playstyles and builds. Allowing players to freely reconfigure their abilities during downtime may not make sense for some tables, so GMs that prefer a more grounded campaign can choose to limit or ban retraining.
 
-## Step 4 - Choose Masteries
+## STEP 4 - Choose Masteries
 
 Calculate the number of Body, Mind, Soul, and wildcard mastery slots available to the starting character (based on their aspects and CR), and choose masteries from mastery domains they have access to (based on their archetypes).
 
@@ -70,4 +70,4 @@ Calculate the number of Body, Mind, Soul, and wildcard mastery slots available t
 
 ------
 
-Next, we will pick one [Limit Break](limit-breaks.md) to equip for Mira.
+Next, we will chose a [Limit Break](limit-breaks.md) to equip for Mira.

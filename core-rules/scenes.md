@@ -22,7 +22,7 @@
 
 **Downtime**
 
-- Downtime is a special narrative scene that acts as a logical stop **in between key story events**.
+- Downtime is a special narrative scene that acts as a **logical stop in between key story events**.
 - Characters have the opportunity to replenish resources and to work on longer duration projects.
 - Character advancement (i.e., increasing character rank) can only happen during downtime.
 

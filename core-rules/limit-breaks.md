@@ -24,7 +24,7 @@ During combat scenes, characters can activate a Limit Break on their turn in one
 - **Spending Momentum** - A character spends **3 Momentum** to perform a Limit Break maneuver.
 - **Crisis state** - If a character is in **Crisis** (see [Conditions and States](conditions-and-states.md)), they can perform a Limit Break without needing to spend Momentum. The character gains the **Exhausted** condition at the end of the turn. This option can only be used **once per combat scene**.
 
-## Step 5 - Choose a Limit Break
+## STEP 5 - Choose a Limit Break
 
 The starting character can choose a General Limit Break to equip into their sole Limit Break slot.
 

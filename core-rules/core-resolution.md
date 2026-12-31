@@ -67,7 +67,7 @@ A strong opposition roll can negate an action roll by zeroing out all its hits.
 
 **Narrative Rolls**
 
-- Narrative rolls are action rolls made to resolve narrative actions, and yield one of the five narrative action outcomes: "Success with a Bonus", "Success", "Success at a Cost", "Failure", "Catastrophic Failure".
+- Narrative rolls are action rolls made to resolve narrative actions, and yield one of the five narrative action outcomes: "Success with a Bonus", "Success", "Success at a Cost", "Failure", "Catastrophic Failure" (see [Narrative Actions](narrative-ac)).
 - Narrative rolls are made during narrative scenes, and the GM may also call for them during combat scenes.
 
 **Luck Rolls**

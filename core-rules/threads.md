@@ -48,7 +48,7 @@ Knowledge does not need an action roll. Instead, the GM will make a simple deter
 
 Specialized knowledge or languages could also be granted from specific archetypes or masteries.
 
-## Step 7 - Write Threads
+## STEP 7 - Write Threads
 
 The character writes their 3 starting threads, based on their character concept line.
 
