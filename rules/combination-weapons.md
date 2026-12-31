@@ -9,3 +9,9 @@ A combination weapon is two or more weapon parts that share the **Combo** tag an
 > A "Cannon-Sword" combination weapon that consists of a superheavy part (usually costs 2 slots) + a medium part (1 slot) can be equipped with only 2 slots instead of 3.
 
 The individual parts of a combination weapon can be disabled separately.
+
+
+
+
+
+This weapon is part of a **combination weapon**, and it must be equipped with its other part(s). Together, the combination weapon costs **one fewer gear slot than the sum of its parts (minimum 1)**.

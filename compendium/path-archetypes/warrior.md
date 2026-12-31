@@ -25,27 +25,6 @@
 >   - **Veteran's Edge** - When you take the Brace reaction, you may pay **+1 Vigor** to gain **Impaired 1** instead of becoming Broken. You can do this as many times as you want as long as you have the Vigor to pay for it.
 >   - **Endless Endurance** - When you spend your Resolve to heal a Wound or Burden, reduce its cost by 1 (minimum 1).
 
-
-
-
-
-
-
-| Reaction      | Trigger                                                      | Vigor Cost | Description                                                  |
-| ------------- | ------------------------------------------------------------ | ---------- | ------------------------------------------------------------ |
-| Deflect       | When you are targeted by a **melee attack**, and you have an equipped weapon with the **Deflect** or **Shield** tag. For weapons with the Deflect tag, the **weight class** of the weapon must equal or exceed the attacking weapon's weight class. | 1          | *Reactive Defense*<br />You **oppose** the attack with either POW or AGI, depending on the attribute of the weapon used for deflection. Once an equipped weapon has been used in this manner, it cannot be used again to Deflect until the start of their next turn.<br /><br />**Spell attacks:** Only weapons with the **Shield** tag can Deflect a spell attack, unless a weapon specifically states otherwise. |
-| Counterattack | When you are targeted by a **melee attack**.                 | 2          | *Reactive Attack*<br />Immediately make a **Basic Attack** against the attacker with an equipped melee weapon. Resolve the counterattack first, then take the triggering damage in full. Your melee weapon must be able to reach the attacker. |
-
-> **Weapon weight classes:** Superheavy > Heavy > Medium > Light
->
-> For attacks that do not have a specified weapon weight class, treat them as **Medium** weapons.
-
-
-
-
-
-
-
 ## Warrior Masteries
 
 | Domain  | Mastery                            | Type | Slots | Effect                                                       |
