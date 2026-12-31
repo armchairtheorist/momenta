@@ -1,8 +1,8 @@
 # CrossCut — Pre-Generated Enemies
 
-*CrossCut* is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This catalog contains ready-to-run enemy stat blocks and overlay templates for the **Novice tier** of play. It is intended to be used with the **CrossCut Core Rules** (see **Building Encounters** for the challenge-class rules that govern everything below).
+*CrossCut* is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This compendium contains ready-to-run enemy stat blocks and overlay templates for the **Novice tier** of play. It is intended to be used with the **CrossCut Core Rules** (see **Building Encounters** for the challenge-class rules that govern everything below).
 
-All of the catalog examples are a *sample of the design space*, and not to be considered an exhaustive list.
+All of the compendium examples are a *sample of the design space*, and not to be considered an exhaustive list.
 
 ## Enemy Basics
 
@@ -29,7 +29,7 @@ Unless otherwise specified, all enemies have a default **Unarmed Attack**, which
 
 Every enemy stat block will indicate the challenge class of the enemy. There are five challenge classes, in order of deadliness: **Grunt**, **Regular**, **Elite**, **Champion**, **Nemesis**.
 
-Enemy stat blocks in the catalog represent the **baseline stat block**, and most of the enemies will be defined at the Regular challenge class. If you need an enemy of a different challenge class, you can apply one of these **challenge class templates** to a baseline stat block and apply the updated stats to make it into an enemy of a different challenge class.
+Enemy stat blocks in the compendium represent the **baseline stat block**, and most of the enemies will be defined at the Regular challenge class. If you need an enemy of a different challenge class, you can apply one of these **challenge class templates** to a baseline stat block and apply the updated stats to make it into an enemy of a different challenge class.
 
 Note that these templates can only be applied on baseline stat blocks that are designed at the Regular challenge class. Stat blocks that are already designed for higher challenge classes should not apply the templates.
 

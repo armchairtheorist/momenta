@@ -15,7 +15,7 @@ Like masteries, Limit Breaks may be freely retrained during **downtime**.
 
 > [!IMPORTANT]
 >
-> For a full list of Limit Breaks, refer to the [Limit Break Catalog](../catalog/limit-breaks.md).
+> For a full list of Limit Breaks, refer to the [Limit Break Compendium](../compendium/limit-breaks.md).
 
 ## Using Limit Breaks
 

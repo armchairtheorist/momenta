@@ -28,7 +28,7 @@ Every rank that is invested into an archetype grants bonuses and abilities. Each
 
 > [!IMPORTANT]
 >
-> For a full list of available archetypes, refer to the [Ancestry Archetypes](../catalog/ancestry-archetypes/index.md), [Path Archetypes](../catalog/path-archetypes/index.md), and [Advanced Archetypes](../catalog/advanced-archetypes/index.md) catalogs.
+> For a full list of available archetypes, refer to the [Ancestry Archetypes](../compendium/ancestry-archetypes/index.md), [Path Archetypes](../compendium/path-archetypes/index.md), and [Advanced Archetypes](../compendium/advanced-archetypes/index.md) compendiums.
 
 ## Realizing an Archetype
 

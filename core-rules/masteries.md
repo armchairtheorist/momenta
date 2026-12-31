@@ -11,7 +11,7 @@ In order for a character to equip a mastery, they must meet the prerequisites (i
 
 > [!IMPORTANT]
 >
-> For a full list of masteries, refer to the [Masteries Catalog](../catalog/masteries/index.md).
+> For a full list of masteries, refer to the [Masteries Compendium](../compendium/masteries/index.md).
 
 ## Mastery Slots
 
@@ -32,7 +32,7 @@ Masteries may belong to mastery sets. If a character has equipped **all of the m
 
 > [!IMPORTANT]
 >
-> For a full list of mastery sets, refer to the [Mastery Set Catalog](../catalog/mastery-sets.md).
+> For a full list of mastery sets, refer to the [Mastery Set Compendium](../compendium/mastery-sets.md).
 
 ## Retraining Masteries
 

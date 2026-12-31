@@ -11,8 +11,8 @@ Layout of the published site:
     /dev/                   the current state of the working tree (main)
     /<X.Y>/                 one frozen copy per release tag vX.Y
     /<version>/core-rules/<chapter>     chapter order comes from core-rules/contents.md
-    /<version>/catalog/<section>/       a catalog section's landing page (<section>/index.md)
-    /<version>/catalog/<section>/<page> page order and sidebar grouping come from catalog/contents.md
+    /<version>/compendium/<section>/       a compendium section's landing page (<section>/index.md)
+    /<version>/compendium/<section>/<page> page order and sidebar grouping come from compendium/contents.md
 
 A release is any git tag named vX.Y (or vX.Y.Z) that contains
 core-rules/contents.md. Tags older than this layout are skipped.
@@ -26,9 +26,9 @@ OUT = os.path.join(ROOT, "book")
 STAGE = os.path.join(ROOT, ".build")
 DEV = "dev"
 
-# The catalog sidebar comes from catalog/contents.md. This list is only used for a
-# release tagged before that file existed, when each catalog was a single page.
-LEGACY_CATALOGS = [
+# The compendium sidebar comes from compendium/contents.md. This list is only used for a
+# release tagged before that file existed, when each compendium was a single page.
+LEGACY_COMPENDIUMS = [
     ("Archetypes", "archetypes.md"),
     ("Masteries", "masteries.md"),
     ("Equipment", "equipment.md"),
@@ -65,17 +65,17 @@ def releases():
     return [(label, tag) for _, label, tag in sorted(found)]
 
 
-def catalog_summary(dest, strict):
-    """SUMMARY.md lines for the catalog, and its first page (path without .md).
+def compendium_summary(dest, strict):
+    """SUMMARY.md lines for the compendium, and its first page (path without .md).
 
-    catalog/contents.md is a nested bullet list: a linked line is a page, an
+    compendium/contents.md is a nested bullet list: a linked line is a page, an
     unlinked line is a group label, and two spaces of indent nest a line under
     the one above. With strict set, a page missing from either side stops the build.
     """
-    cat = os.path.join(dest, "catalog")
+    cat = os.path.join(dest, "compendium")
     if not os.path.exists(os.path.join(cat, "contents.md")):
-        present = [(t, f) for t, f in LEGACY_CATALOGS if os.path.exists(os.path.join(cat, f))]
-        return [f"- [{t}](catalog/{f})" for t, f in present], (present[0][1][:-3] if present else None)
+        present = [(t, f) for t, f in LEGACY_COMPENDIUMS if os.path.exists(os.path.join(cat, f))]
+        return [f"- [{t}](compendium/{f})" for t, f in present], (present[0][1][:-3] if present else None)
 
     lines, listed, problems = [], [], []
     for line in open(os.path.join(cat, "contents.md"), encoding="utf-8"):
@@ -86,15 +86,15 @@ def catalog_summary(dest, strict):
         if not target:
             lines.append(f"{indent}- [{label}]()")          # a group label, not a page
         elif os.path.exists(os.path.join(cat, target)):
-            lines.append(f"{indent}- [{title}](catalog/{target})")
+            lines.append(f"{indent}- [{title}](compendium/{target})")
             listed.append(target)
         else:
-            problems.append(f"catalog/contents.md lists {target}, but there is no such file")
+            problems.append(f"compendium/contents.md lists {target}, but there is no such file")
     for folder, _, files in os.walk(cat):
         for name in files:
             page = os.path.relpath(os.path.join(folder, name), cat).replace(os.sep, "/")
             if name.endswith(".md") and page != "contents.md" and page not in listed:
-                problems.append(f"catalog/{page} is not listed in catalog/contents.md, so it would not be published")
+                problems.append(f"compendium/{page} is not listed in compendium/contents.md, so it would not be published")
     for p in sorted(problems):
         print(("ERROR: " if strict else "warning: ") + p)
     if problems and strict:
@@ -103,14 +103,14 @@ def catalog_summary(dest, strict):
 
 
 def stage(label, tag=None):
-    """Copies core-rules/ and catalog/ (from the working tree, or from a tag) into .build/<label>."""
+    """Copies core-rules/ and compendium/ (from the working tree, or from a tag) into .build/<label>."""
     dest = os.path.join(STAGE, label)
     os.makedirs(dest)
     if tag is None:
-        for d in ("core-rules", "catalog"):
+        for d in ("core-rules", "compendium"):
             shutil.copytree(os.path.join(ROOT, d), os.path.join(dest, d))
     else:
-        data = git("archive", tag, "core-rules", "catalog").stdout
+        data = git("archive", tag, "core-rules", "compendium").stdout
         tarfile.open(fileobj=io.BytesIO(data)).extractall(dest)
 
     # SUMMARY.md: chapter order lives in core-rules/contents.md, and only there.
@@ -125,9 +125,9 @@ def stage(label, tag=None):
             title = re.sub(r"^Appendix [A-Z] · ", "", chapter.group(1))
             summary.append(f"- [{title}](core-rules/{chapter.group(2)})")
             first = first or chapter.group(2)[:-3]
-    # Catalog order and grouping live in catalog/contents.md, and only there.
-    catalog, first_catalog = catalog_summary(dest, strict=tag is None)
-    summary += ["", "# Catalog"] + catalog
+    # Compendium order and grouping live in compendium/contents.md, and only there.
+    compendium, first_compendium = compendium_summary(dest, strict=tag is None)
+    summary += ["", "# Compendium"] + compendium
     open(os.path.join(dest, "SUMMARY.md"), "w", encoding="utf-8").write("\n".join(summary) + "\n")
 
     toml = open(os.path.join(SITE, "book.toml"), encoding="utf-8").read()
@@ -137,11 +137,11 @@ def stage(label, tag=None):
     shutil.copytree(os.path.join(SITE, "fonts"), os.path.join(dest, "site", "fonts"))   # self-hosted font, used by style.css
     os.makedirs(os.path.join(dest, "theme"))                 # mdBook adds theme/head.hbs to every page's <head>
     shutil.copy(os.path.join(SITE, "head.hbs"), os.path.join(dest, "theme", "head.hbs"))
-    return dest, first, first_catalog
+    return dest, first, first_compendium
 
 
 def clean_url(url):
-    """core-rules/bonds.html#strands -> core-rules/bonds#strands; catalog/bestiary/index.html -> catalog/bestiary/
+    """core-rules/bonds.html#strands -> core-rules/bonds#strands; compendium/bestiary/index.html -> compendium/bestiary/
 
     GitHub Pages serves bonds.html at /bonds and bestiary/index.html at /bestiary/.
     """
@@ -190,7 +190,7 @@ CALLOUT_TITLES = {"Note": "Design Note", "Tip": "Example"}
 
 
 def build(label, tag, footer, local):
-    src, first_chapter, first_catalog = stage(label, tag)
+    src, first_chapter, first_compendium = stage(label, tag)
     out = os.path.join(OUT, label)
     subprocess.run(["mdbook", "build", src, "--dest-dir", out], check=True)
     os.remove(os.path.join(out, "book.toml"))
@@ -219,14 +219,14 @@ def build(label, tag, footer, local):
                                index, count=1, flags=re.S)
                 open(path, "w", encoding="utf-8").write(index)
 
-    # /<version>/core-rules/ shows the first chapter; /<version>/ and /<version>/catalog/ forward.
+    # /<version>/core-rules/ shows the first chapter; /<version>/ and /<version>/compendium/ forward.
     shutil.copy(os.path.join(out, "core-rules", first_chapter + ".html"),
                 os.path.join(out, "core-rules", "index.html"))
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(
         REDIRECT.format(to="core-rules/" + ("index.html" if local else "")))
-    if first_catalog:
-        to = first_catalog + ".html"
-        open(os.path.join(out, "catalog", "index.html"), "w", encoding="utf-8").write(
+    if first_compendium:
+        to = first_compendium + ".html"
+        open(os.path.join(out, "compendium", "index.html"), "w", encoding="utf-8").write(
             REDIRECT.format(to=to if local else clean_url(to)))
     pages = sum(n.endswith(".html") for _, _, fs in os.walk(out) for n in fs)
     print(f"built /{label}/  ({pages} pages{', from tag ' + tag if tag else ''})")

@@ -2,7 +2,7 @@
 
 Consumables are **single-use items** that can be used for healing, buffing, de-buffing, or even attacking. It is assumed that adventurers are generally well prepared and always in possession of a good mix of consumables for most situations. In *CrossCut*, we do not track individual consumables, but instead use **consumable points**.
 
-To use a consumable, a character will mark off a consumable point, and they can apply the effect of any of the consumables that are on the common consumables catalog. It is assumed that adventurers will have access to all of the common consumables.
+To use a consumable, a character will mark off a consumable point, and they can apply the effect of any of the consumables that are on the common consumables compendium. It is assumed that adventurers will have access to all of the common consumables.
 
 
 

@@ -50,7 +50,7 @@ Explanation:
 
 > [!IMPORTANT]
 >
-> For a full list of available weapons, refer to the [Weapons Catalog](../catalog/weapons.md).
+> For a full list of available weapons, refer to the [Weapons Compendium](../compendium/weapons.md).
 
 All characters always have the **Unarmed Attack** weapon equipped. This does not take up any gear slots.
 
@@ -81,7 +81,7 @@ Explanation:
 
 > [!IMPORTANT]
 >
-> For a full list of available armor, refer to the [Armor Catalog](../catalog/armor.md).
+> For a full list of available armor, refer to the [Armor Compendium](../compendium/armor.md).
 
 ### Spell Focus
 
@@ -95,7 +95,7 @@ Every spellcasting archetype grants access to a **basic spell focus**. It takes 
 
 > [!IMPORTANT]
 >
-> For a full list of available spell foci, refer to the [Spell Focus Catalog](../catalog/spell-focus.md).
+> For a full list of available spell foci, refer to the [Spell Focus Compendium](../compendium/spell-focus.md).
 
 ## Relics
 
@@ -109,7 +109,7 @@ If a character is holding onto multiple relics, they can be freely swapped durin
 
 > [!IMPORTANT]
 >
-> For a full list of available relics, refer to the [Relics Catalog](../catalog/relics.md).
+> For a full list of available relics, refer to the [Relics Compendium](../compendium/relics.md).
 
 ## Consumables
 
@@ -125,7 +125,7 @@ By default, all characters have access to **common consumables**. As characters 
 
 > [!IMPORTANT]
 >
-> For a full list of available consumables, refer to the [Consumables Catalog](../catalog/consumables.md).
+> For a full list of available consumables, refer to the [Consumables Compendium](../compendium/consumables.md).
 
 ## Disabling Equipment
 

@@ -1,7 +1,7 @@
 # mdBook configuration for the CrossCut Core Rules site.
 # Do not run `mdbook build` here directly — run `python3 site/build.py`, which
-# stages core-rules/ and catalog/ once per published version, generates
-# SUMMARY.md from core-rules/contents.md and catalog/contents.md (page order
+# stages core-rules/ and compendium/ once per published version, generates
+# SUMMARY.md from core-rules/contents.md and compendium/contents.md (page order
 # has a single source each), and fills in {{version}} below.
 
 [book]
@@ -19,7 +19,7 @@ additional-css = ["site/style.css"]
 default-theme = "ayu"
 preferred-dark-theme = "ayu"
 
-# Catalog sections are closed in the sidebar until you open one or visit a page in it.
+# Compendium sections are closed in the sidebar until you open one or visit a page in it.
 [output.html.fold]
 enable = true
 level = 0

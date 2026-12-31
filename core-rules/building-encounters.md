@@ -99,7 +99,7 @@ A pending telegraphed attack is cancelled (a.k.a. fizzled) if, before it resolve
 
 ## Reskinning Enemies
 
-Feel free to reskin any enemy in the pre-generated enemy catalog. To turn the **Bandit Thug** into a **Dockside Bruiser**: rename it, change Cudgel to *Boathook (Piercing, Melee 1)* with the same damage ladder, and give its Behavior line an update ("drags victims toward the water"). Same math, new enemy, thirty seconds. To make it scarier, apply a challenge class template; to make it *specific*, add one signature maneuver and one hit-location row. Numbers are calibrated; fiction is free.
+Feel free to reskin any enemy in the pre-generated enemy compendium. To turn the **Bandit Thug** into a **Dockside Bruiser**: rename it, change Cudgel to *Boathook (Piercing, Melee 1)* with the same damage ladder, and give its Behavior line an update ("drags victims toward the water"). Same math, new enemy, thirty seconds. To make it scarier, apply a challenge class template; to make it *specific*, add one signature maneuver and one hit-location row. Numbers are calibrated; fiction is free.
 
 ## Example Encounters
 
