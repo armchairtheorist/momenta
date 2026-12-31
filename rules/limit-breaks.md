@@ -19,7 +19,7 @@ Like masteries, Limit Breaks may be freely retrained during **downtime**.
 
 ## Using Limit Breaks
 
-During combat scenes, characters can activate a Limit Break on their turn in one of two ways. No matter which way they choose, performing a Limit Break **takes the character's full turn**, and the character cannot take any additional maneuvers that cost Vigor this turn.
+During combat scenes, characters can activate a Limit Break on their turn in one of two ways. No matter which way they choose, performing a Limit Break **takes the character's full turn** (see [Maneuvers](maneuv))
 
 - **Spending Momentum** - A character spends **3 Momentum** to perform a Limit Break maneuver.
 - **Crisis state** - If a character is in **Crisis** (see [Conditions and States](conditions-and-states.md)), they can perform a Limit Break without needing to spend Momentum. The character gains the **Exhausted** condition at the end of the turn. This option can only be used **once per combat scene**.

@@ -26,7 +26,8 @@
 
 ## Combat Scenes
 - [Combat Basics](combat-basics.md)
-- [Maneuvers and Reactions](maneuvers-and-reactions.md)
+- [Maneuvers](maneuvers.md)
+- [Reactions](reactions.md)
 - [Attacking](attacking.md)
 - [Damage, Wounds, and Burdens](damage-wounds-and-burdens.md)
 - [Conditions and States](conditions-and-states.md)

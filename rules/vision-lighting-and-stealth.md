@@ -32,21 +32,3 @@ Clear Type: persistent
 
 Effect: You are always hidden to all other combatants. Combatants that are capable of locating invisible creatures will treat you as obscured instead.
 ```
-
-## Hiding
-
-Combatants may hide in combat by taking the **Hide** maneuver.
-
-```
-[MANEUVER] Hide (Vigor 1)
-
-Effect: You can attempt to hide from any enemies that you are obscured from or have cover from. Roll an AGI action roll. With 1+ hit, you become hidden to the affected enemies. If you fail to be hidden, you can repeat the Hide maneuver again, spending 1 Vigor for every try.
-
-If at any time you voluntarily show yourself, make an attack, or are otherwise no longer obscured or have cover from the enemy that you are hiding from, then you are immediately no longer hidden.
-```
-
-## Attacking while Hidden
-
-Attacks made by a hidden attacker gain **+2d bonus to the attack roll** against the affected target. (Attacks made by an obscured attacker has no bonus.)
-
-After the attack, the character is no longer hidden, although if conditions to hide are still valid (they are still obscured or have cover), they can immediately take the **Hide** maneuver again to attempt to become **Hidden** again.
