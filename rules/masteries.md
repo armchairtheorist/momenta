@@ -70,4 +70,4 @@ Calculate the number of Body, Mind, Soul, and wildcard mastery slots available t
 
 ------
 
-Next, we will chose a [Limit Break](limit-breaks.md) to equip for Mira.
+Next, we will choose a [Limit Break](limit-breaks.md) to equip for Mira.
