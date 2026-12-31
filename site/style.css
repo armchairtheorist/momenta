@@ -30,7 +30,7 @@
 /* Stat-block and entry code blocks ([CONDITION], [PATTERN], [STATE], weapon templates) */
 .content pre > code { font-size: 0.9em; line-height: 1.45; }
 
-/* Sidebar: only the top-level catalog sections fold. Once a section is open,
+/* Sidebar: only the top-level compendium sections fold. Once a section is open,
    its groups (Regular, Elite, ...) and their pages all show, with no second toggle. */
 .chapter ol.section li:not(.expanded) > ol { display: block; }
 .chapter ol.section .chapter-fold-toggle { display: none; }
@@ -95,7 +95,7 @@
 html { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; }
 
 /* Sidebar: pages sit indented under their group title (Basic Concepts, Characters, ...),
-   by the same amount as the catalog's sub-pages. Pages above the first group stay flush. */
+   by the same amount as the compendium's sub-pages. Pages above the first group stay flush. */
 .chapter > li.part-title ~ li.chapter-item { padding-inline-start: 20px; }
 
 /* Entry blocks: long lines wrap inside the box instead of scrolling sideways */

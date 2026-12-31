@@ -145,4 +145,4 @@ There are two notable maneuvers related to spellcasting that are worth highlight
 
 ## List of Arts and Resonances
 
-For a full list of Arts and Resonances, refer to the separate document: `CrossCut — Spellcasting Catalog`.
+For a full list of Arts and Resonances, refer to the separate document: `CrossCut — Spellcasting Compendium`.

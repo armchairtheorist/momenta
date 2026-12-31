@@ -1,8 +1,8 @@
-# CrossCut — Limit Breaks Catalog
+# CrossCut — Limit Breaks Compendium
 
-*CrossCut* is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This catalog contains the Limit Breaks stat blocks. It is intended to be used with the **CrossCut Core Rules**.
+*CrossCut* is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This compendium contains the Limit Breaks stat blocks. It is intended to be used with the **CrossCut Core Rules**.
 
-All of the catalog examples are a *sample of the design space*, and not to be considered an exhaustive list.
+All of the compendium examples are a *sample of the design space*, and not to be considered an exhaustive list.
 
 
 
@@ -69,7 +69,7 @@ Effect: For every ally within SEN squares: Each ally may take a free Move or Shi
 
 ## Archetype Limit Breaks
 
-Archetype Limit Breaks are listed on each archetype's own catalog page.
+Archetype Limit Breaks are listed on each archetype's own compendium page.
 
 
 

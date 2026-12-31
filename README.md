@@ -13,14 +13,14 @@ The rules publish automatically to GitHub Pages (workflow:
 - `/` forwards to the newest release (or to `/dev/` until there is one).
 
 Pages live at `/<version>/core-rules/<chapter>` and
-`/<version>/catalog/<section>/<page>`, matching the files in `core-rules/` and
-`catalog/`. Chapter order comes from `core-rules/contents.md`; to add a
-chapter, add the file and one line there. Catalog order and sidebar grouping
-come from `catalog/contents.md` in the same way: a linked line is a page, an
-unlinked line is a group label, and indenting a line nests it. Each catalog
+`/<version>/compendium/<section>/<page>`, matching the files in `core-rules/` and
+`compendium/`. Chapter order comes from `core-rules/contents.md`; to add a
+chapter, add the file and one line there. Compendium order and sidebar grouping
+come from `compendium/contents.md` in the same way: a linked line is a page, an
+unlinked line is a group label, and indenting a line nests it. Each compendium
 folder's `index.md` is that section's landing page, at
-`/<version>/catalog/<section>/`. The build stops if a catalog page is missing
-from `catalog/contents.md`, or listed there without a file. The footer on every
+`/<version>/compendium/<section>/`. The build stops if a compendium page is missing
+from `compendium/contents.md`, or listed there without a file. The footer on every
 page is `site/footer.html`.
 
 To build locally, install [mdBook](https://github.com/rust-lang/mdBook/releases)

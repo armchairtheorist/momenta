@@ -29,7 +29,7 @@ Two characters who hold **mutual Bond 3+** toward each other are **tandem partne
 
 ### Combo Limit Breaks
 
-Two characters who hold **mutual Bond 4+** toward each other may perform **Combo Limit Breaks** — Limit Breaks executed together. Combo Limit Breaks are listed in the Limit Breaks Catalog, and follow these rules:
+Two characters who hold **mutual Bond 4+** toward each other may perform **Combo Limit Breaks** — Limit Breaks executed together. Combo Limit Breaks are listed in the Limit Breaks Compendium, and follow these rules:
 
 - **Every participant must have the Combo Limit Break equipped.**
 - **One participant initiates** on their turn. Every other participant must **not yet have taken their turn this round**, and must be able to take a full turn (not Broken, Grabbed, Defeated, or Lost).
