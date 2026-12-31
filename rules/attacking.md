@@ -32,7 +32,7 @@ Attack tags determine whether an attack is melee or ranged.
 
 - **Melee attacks** are tagged with **Melee *N***, with *N* indicating the **reach** of the weapon in spaces. An attacker can attack any target within reach as long as the attack can reasonably reach the target (GM adjudicates). **Melee attacks are not affected by cover**.
 
-- **Ranged attacks** are tagged with **Range *N***, where *N* is the **Max Range** of the attack in spaces. An attacker can attack any target within Max Range, as long as they have an unobstructed line of sight to the target (see [Line of Sight and Cover](line-of-sight-cover.md)). **Ranged attacks are affected by cover**.
+- **Ranged attacks** are tagged with **Range *N***, where *N* is the **Max Range** of the attack in spaces. An attacker can attack any target within Max Range, as long as they have an unobstructed line of sight to the target (see [Targeting](targeting.md)). **Ranged attacks are affected by cover**.
 
 For ranged attacks, an attack roll penalty may apply depending on how far the target is:
 
