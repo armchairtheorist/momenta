@@ -40,7 +40,7 @@ Special cases:
 >
 > 1. Allies and enemies alternate and take their turns.
 > 2. Slowed allies and enemies alternate and take their turns.
-> 3. Neural characters always go last.
+> 3. Neutral characters always go last.
 
 ## Taking a Turn
 
