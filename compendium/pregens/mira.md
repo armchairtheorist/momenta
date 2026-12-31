@@ -2,7 +2,7 @@
 
 | Concept Line                                                 |
 | ------------------------------------------------------------ |
-| An exiled princess of Exantria, hunting the ones who drove her family from the throne. |
+| An exiled princess hunting those who drove her family from the throne. |
 
 | Name | Character Rank | Tier of Play | Archetypes                              |
 | ---- | -------------- | ------------ | --------------------------------------- |
@@ -10,7 +10,7 @@
 
 | Core   | Attribute | Attribute |
 | ------ | --------- | --------- |
-| BODY 3 | POW 0     | AGI 3     |
+| BODY 3 | POW 1     | AGI 2     |
 | MIND 1 | REA 0     | INS 1     |
 | SOUL 0 | PRE 0     | LUCK 0    |
 
@@ -44,9 +44,9 @@
 
 | Weapon                 | Tags                                                       | Dice      | Effect                                                | Notes                                                        |
 | ---------------------- | ---------------------------------------------------------- | --------- | ----------------------------------------------------- | ------------------------------------------------------------ |
-| Rapier (Light)         | Slashing/Piercing<br />Melee 1<br />Deflect<br />Reflexive | 3d6 (AGI) | 0s: 1 dmg<br/>1s: 5 dmg<br/>2s: 10 dmg<br/>3+: 15 dmg | Triple: **Bloodlust** → **Wracked 1 (Bleeding)**<br />Can apply **Visualization** |
-| Shortbow (Medium)      | Piercing<br />Range 20                                     | 3d6 (AGI) | 0s: 2 dmg<br/>1s: 6 dmg<br/>2s: 11 dmg<br/>3+: 17 dmg | Used for **Overwatch**<br />Can apply **Visualization**<br />No Bloodlust (Ranged) |
-| Unarmed Attack (Light) | Crushing<br />Melee 1<br />Reflexive                       | 3d6 (AGI) | 0s: 1 dmg<br/>1s: 3 dmg<br/>2s: 6 dmg<br/>3+: 9 dmg   | Can apply **Visualization**<br />No Bloodlust (Crushing)     |
+| Rapier (Light)         | Slashing/Piercing<br />Melee 1<br />Deflect<br />Reflexive | 2d6 (AGI) | 0s: 1 dmg<br/>1s: 5 dmg<br/>2s: 10 dmg<br/>3+: 15 dmg | Triple: **Bloodlust** → **Wracked 1 (Bleeding)**<br />Can apply **Visualization** |
+| Shortbow (Medium)      | Piercing<br />Range 20                                     | 2d6 (AGI) | 0s: 2 dmg<br/>1s: 6 dmg<br/>2s: 11 dmg<br/>3+: 17 dmg | Used for **Overwatch**<br />Can apply **Visualization**<br />No Bloodlust (Ranged) |
+| Unarmed Attack (Light) | Crushing<br />Melee 1<br />Reflexive                       | 2d6 (AGI) | 0s: 1 dmg<br/>1s: 3 dmg<br/>2s: 6 dmg<br/>3+: 9 dmg   | Can apply **Visualization**<br />No Bloodlust (Crushing)     |
 
 | Armor       | Type    | Effect       | Penalty |
 | ----------- | ------- | ------------ | ------- |
@@ -54,8 +54,8 @@
 
 | Reactive Defenses | Vigor Cost | Dice                           | Notes                               |
 | ----------------- | ---------- | ------------------------------ | ----------------------------------- |
-| Dodge             | 2          | 4d6 (AGI + Lightning Reflexes) | -                                   |
-| Deflect (Rapier)  | 1          | 3d6                            | Melee attacks only, once per round. |
+| Dodge             | 2          | 2d6 (AGI + Lightning Reflexes) | -                                   |
+| Deflect (Rapier)  | 1          | 2d6                            | Melee attacks only, once per round. |
 
 | Other Reactions | Vigor Cost | Trigger                                                      | Notes                                                        |
 | --------------- | ---------- | ------------------------------------------------------------ | ------------------------------------------------------------ |

@@ -29,7 +29,7 @@ Weapons are gear that are used for attacking in combat. Here is an example weapo
 Tags: Slashing, Piercing, Melee 1, Deflect
 Weight Class: Medium
 Attribute: POW
-Damage: 5S + 2
+Damage: 5H + 2
 ```
 
 Explanation:
@@ -46,7 +46,7 @@ Explanation:
 
   - If the attribute is written as POW/AGI, then the character can choose which attribute to use for attacks.
 
-- **Damage** is calculated based on a formula, where *S* represents the number of hits on the attack roll.
+- **Damage** is calculated based on a formula, where *H* represents the number of hits on the attack roll.
 
 > [!IMPORTANT]
 >
@@ -59,7 +59,7 @@ All characters always have the **Unarmed Attack** weapon equipped. This does not
 Tags: Crushing, Melee 1
 Weight Class: Light
 Attribute: POW/AGI
-Damage: 3S + 1
+Damage: 3H + 1
 ```
 
 ### Armor

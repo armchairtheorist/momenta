@@ -1,5 +1,12 @@
 # Spellcasting
 
+```
+[MANEUVER] Cast a Spell
+Vigor: Variable
+
+Cast a spell.
+```
+
 Spellcasting in *CrossCut* is constructed at the moment of casting from two components:
 
 - **Art** (the verb)

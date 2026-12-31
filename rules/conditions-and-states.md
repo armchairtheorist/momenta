@@ -112,9 +112,14 @@ Effect: You cannot voluntarily move toward, or melee attack, the source of the f
 Stackable: yes (max 3)
 Clear Type: roll-to-clear (POW or AGI)
 
-Effect: You are being held by a grabber. While grabbed, neither you nor the grabber can Move or Shift. If one of the two is bigger than the other (based on SIZE), then the bigger creature can move freely, and the smaller creature will be dragged along to remain in the same relative position as the bigger creature (GM adjudication for terrain edge cases). Being dragged in this manner is considered forced movement.
+While grabbed, both the attacker and the target cannot Move or Shift. However, if one of the characters is at least two steps bigger than the other based on SIZE, then the bigger character can move freely, and the smaller character will be dragged along to remain in the same relative position as the bigger character (GM adjudication for edge cases). Being dragged in this manner is considered forced movement.
 
-All stacks are removed if the distance between you and your grabber increases, if the grabber releases you, or if the grabber is Defeated.
+The Grabbed condition ends when any of the following happens:
+
+- All stacks of the Grabbed condition are cleared through roll-to-clear.
+- Forced movement causes the distance between the attacker and target to increase.
+- The attacker chooses to release the grab at any time as a Free Action.
+- The attacker becomes Defeated.
 ```
 
 ```

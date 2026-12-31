@@ -31,7 +31,7 @@
 - [Attacking](attacking.md)
 - [Damage, Wounds, and Burdens](damage-wounds-and-burdens.md)
 - [Conditions and States](conditions-and-states.md)
-- [Vision, Lighting, and Stealth](vision-lighting-and-stealth.md)
+- [Vision and Lighting](vision-and-lighting.md)
 - [Spellcasting](spellcasting.md)
 - [Bonds in Combat](bonds-in-combat.md)
 - [Attack Tags](attack-tags.md)

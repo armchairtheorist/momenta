@@ -1,4 +1,4 @@
-# Vision, Lighting, and Stealth
+# Vision and Lighting
 
 ## Visibility
 
@@ -32,3 +32,16 @@ Clear Type: persistent
 
 Effect: You are always hidden to all other combatants. Combatants that are capable of locating invisible creatures will treat you as obscured instead.
 ```
+
+## Hiding
+
+```
+[MANEUVER] Hide
+Vigor: 1
+
+You can attempt to hide from any enemies that you are obscured from or have cover from. Roll an AGI action roll. With 1+ hits, you become hidden to the affected enemies. If you fail to be hidden, you can repeat the Hide maneuver again, spending 1 Vigor for every try.
+```
+
+Attack rolls made by a hidden attacker gain **+2d bonus** against a target that the attacker is hidden from. After the attack, the character is no longer hidden, although if conditions to hide are still in place (they are obscured or have cover), they can immediately take the **Hide** maneuver again to attempt becoming hidden again.
+
+Hidden characters may voluntarily show themselves to the target they are hiding from at any time. Hidden characters that lose obscurement or are no longer behind cover, also become no longer hidden.
