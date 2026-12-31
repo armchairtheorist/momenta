@@ -16,7 +16,7 @@ Characters can perform the following maneuvers. Archetypes and masteries may gra
 | Surge             | Free     | **1/turn**. Burn mental and spiritual reserves by taking on Strain to increase Vigor. |
 | Use Consumable    | 1        | Spend a consumable point to activate the effects of one consumable. |
 | Narrative Action  | 1        | Make a narrative roll (as required by the GM).               |
-| Hide              | 1        | Become hidden from a target (see [Vision and Lighting](vision-and-lighting.md)). |
+| Hide              | 1        | Become hidden from a target (see [Vision and Lighting](vision-lighting.md)). |
 | Cast a Spell      | Variable | Cast a spell (see [Spellcasting](spellcasting.md)).          |
 | Limit Break       | Free     | **Full-turn**. Perform a Limit Break (see [Limit Breaks](limit-breaks.md)). |
 

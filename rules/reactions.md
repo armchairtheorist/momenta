@@ -11,12 +11,12 @@ All characters can perform the following reactions.
 | Intercept | A character out of reach moves into reach.   | 2     | Attack a character that moves into your reach.            |
 | Forestall | A character in your reach tries to move.     | 2     | Attack a character within your reach that tries to move.  |
 
-Archetypes and masteries may grant additional reactions as well. The following reactions are common among martial characters, but are not available by default to all characters.
+Archetypes and masteries may grant additional reactions as well. For example, the following reactions are granted by archetypes such as the Warrior.
 
 | Reaction      | Trigger                                                      | Vigor | Description                                  |
 | ------------- | ------------------------------------------------------------ | ----- | -------------------------------------------- |
 | Deflect       | You are targeted by a melee attack, and you have a weapon or shield that can be used to deflect attacks. | 1     | Oppose the attack with the weapon or shield. |
-| Counterattack | You are targeted by a melee attack.                          | 2     | Attack your attacker simultaneously.         |
+| Counterattack | You are targeted by a melee attack.                          | 2     | Attack your attacker before they damage you. |
 
 ## Reactive Defenses
 
@@ -35,9 +35,9 @@ Oppose the attack with an AGI defense roll.
 Trigger: You are targeted by a melee attack, and you have an equipped weapon with the Deflect or Shield tag.
 Vigor: 1
 
-Oppose the attack with an POW or AGI defense roll, depending on the attribute of the weapon used for deflection. If the deflecting weapon is not a Shield, it must have a weight class equal to or exceeding the attacking weapon's weight class.
+Oppose the attack with a POW or AGI defense roll, depending on the attribute of the weapon used for deflection. If the deflecting weapon is not a Shield, it must have a weight class equal to or exceeding the attacking weapon's weight class.
 
-Once a weapon or shield has been used to Deflect, it cannot Deflect again until the start of the character's next turn.
+Once a weapon or shield has been used to Deflect, it cannot Deflect again until the start of your next turn.
 
 Spell attacks can only be deflected by Shields, unless the spell or deflecting weapon states otherwise.
 ```
@@ -46,7 +46,7 @@ Every attack roll can only be opposed by **one reactive defense**. If the charac
 
 Attacks with the **Indefensible** tag cannot be opposed by a reactive defense.
 
-Attacks that do not have a specified weapon weight class, treat them as **Medium** weapons for the purposes of Deflect.
+Treat attacks with no weight class as **Medium** for the purposes of Deflect.
 
 ## Brace
 
