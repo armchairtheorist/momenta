@@ -18,7 +18,7 @@ Combat is conducted in **rounds**. Within each round, every character will have 
 
 If the GM determines that some characters are caught unaware as combat begins, those characters gain the **Surprised** condition before the combat starts. Surprised characters act after everyone else and cannot take reactions (see [Conditions and States](conditions-and-states.md)).
 
-Characters may also gain the Surprised condition midway during combat, if the GM determines that it's appropriate. This usually happens when characters suddenly join a combat scene midway, like if the characters are ambushed by reinforcements.
+Characters may also gain the Surprised condition midway during combat, if the GM determines that it's appropriate. This usually happens when characters suddenly join a combat scene midway, like when reinforcements ambush the party.
 
 ## Turn Order
 
