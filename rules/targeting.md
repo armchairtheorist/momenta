@@ -2,12 +2,10 @@
 
 ## Line of Sight
 
-Some attacks and abilities require **line of sight** to their target: every **ranged attack**, every spell delivered beyond Touch, and any ability that says so. You have line of sight to a target if you can trace an unobstructed straight line from any part of your square to any part of the target's square.
+Attacks require line of sight to their target. A character has line of sight to a target if they can trace an unobstructed straight line from any part of their space to any part of the target's space.
 
-- **Solid obstacles** — walls, closed doors, terrain the GM rules as impassable to sight — **block line of sight**. A target you cannot trace a clear line to cannot be targeted.
-- **Partial obstructions** — low walls, furniture, other creatures — **do not block line of sight**, but may grant **Cover** (see below).
-- Line of sight is about geometry, not eyesight. Darkness, Hidden, and Invisible are governed by the Vision rules; you may have line of sight to a target you cannot see.
-- The **Seeking** tag ignores Cover, not line of sight.
+- **Solid obstacles** such as walls and closed doors completely block line of sight.
+- **Partial obstructions** like low walls, furniture, fences, and even other characters **do not block line of sight**, but may **grant cover**.
 
 ## Cover
 
