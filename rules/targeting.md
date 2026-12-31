@@ -36,11 +36,14 @@ You can attempt to hide from targets that you are obscured from or have cover fr
 
 Attack rolls made by a hidden attacker gain **+2d bonus** against a target that the attacker is hidden from.
 
-A character hidden by taking the **Hide maneuver** is **no longer hidden** after attacking.
+A character **hidden by the Hide maneuver** will no longer be hidden:
 
-A character hidden by **persistent sources** (like darkness or the Invisible condition) **remains hidden** after the attack.
+- After attacking.
 
-Hidden characters may voluntarily show themselves to the target they are hiding from at any time. A hidden character who is neither obscured from the target nor in cover from it is no longer hidden.
+- If they use a Free Action to voluntarily reveal themselves.
+- If they are neither obscured from the target nor in cover from it.
+
+A character **hidden by persistent sources** (like darkness or the Invisible condition) **remains hidden** after attacking.
 
 ## Environmental Lighting
 
