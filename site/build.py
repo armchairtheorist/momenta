@@ -10,12 +10,12 @@ Layout of the published site:
     /                       redirects to the newest release, or to /dev/ if none
     /dev/                   the current state of the working tree (main)
     /<X.Y>/                 one frozen copy per release tag vX.Y
-    /<version>/core-rules/<chapter>     chapter order comes from core-rules/contents.md
+    /<version>/rules/<chapter>     chapter order comes from rules/contents.md
     /<version>/compendium/<section>/       a compendium section's landing page (<section>/index.md)
     /<version>/compendium/<section>/<page> page order and sidebar grouping come from compendium/contents.md
 
 A release is any git tag named vX.Y (or vX.Y.Z) that contains
-core-rules/contents.md. Tags older than this layout are skipped.
+rules/contents.md. Tags older than this layout are skipped.
 The footer on every page comes from site/footer.html.
 """
 import io, os, re, shutil, subprocess, sys, tarfile
@@ -59,7 +59,7 @@ def releases():
         m = re.fullmatch(r"v(\d+(?:\.\d+)+)", tag)
         if not m:
             continue
-        if git("cat-file", "-e", f"{tag}:core-rules/contents.md").returncode != 0:
+        if git("cat-file", "-e", f"{tag}:rules/contents.md").returncode != 0:
             continue
         found.append((tuple(int(n) for n in m.group(1).split(".")), m.group(1), tag))
     return [(label, tag) for _, label, tag in sorted(found)]
@@ -103,27 +103,27 @@ def compendium_summary(dest, strict):
 
 
 def stage(label, tag=None):
-    """Copies core-rules/ and compendium/ (from the working tree, or from a tag) into .build/<label>."""
+    """Copies rules/ and compendium/ (from the working tree, or from a tag) into .build/<label>."""
     dest = os.path.join(STAGE, label)
     os.makedirs(dest)
     if tag is None:
-        for d in ("core-rules", "compendium"):
+        for d in ("rules", "compendium"):
             shutil.copytree(os.path.join(ROOT, d), os.path.join(dest, d))
     else:
-        data = git("archive", tag, "core-rules", "compendium").stdout
+        data = git("archive", tag, "rules", "compendium").stdout
         tarfile.open(fileobj=io.BytesIO(data)).extractall(dest)
 
-    # SUMMARY.md: chapter order lives in core-rules/contents.md, and only there.
+    # SUMMARY.md: chapter order lives in rules/contents.md, and only there.
     summary = ["# Summary", ""]
     first = None
-    for line in open(os.path.join(dest, "core-rules", "contents.md"), encoding="utf-8"):
+    for line in open(os.path.join(dest, "rules", "contents.md"), encoding="utf-8"):
         part = re.match(r"## (.*)", line)
         chapter = re.match(r"- \[(.*)\]\((.*)\)", line)
         if part:
             summary += ["", f"# {part.group(1)}"]
         elif chapter:
             title = re.sub(r"^Appendix [A-Z] · ", "", chapter.group(1))
-            summary.append(f"- [{title}](core-rules/{chapter.group(2)})")
+            summary.append(f"- [{title}](rules/{chapter.group(2)})")
             first = first or chapter.group(2)[:-3]
     # Compendium order and grouping live in compendium/contents.md, and only there.
     compendium, first_compendium = compendium_summary(dest, strict=tag is None)
@@ -141,7 +141,7 @@ def stage(label, tag=None):
 
 
 def clean_url(url):
-    """core-rules/bonds.html#strands -> core-rules/bonds#strands; compendium/bestiary/index.html -> compendium/bestiary/
+    """rules/bonds.html#strands -> rules/bonds#strands; compendium/bestiary/index.html -> compendium/bestiary/
 
     GitHub Pages serves bonds.html at /bonds and bestiary/index.html at /bestiary/.
     """
@@ -163,13 +163,13 @@ def strip_html_links(text):
 
 
 # mdBook's sidebar script decides which entry is the current page. Two of its
-# lines are replaced so that clean URLs work: (1) only /<version>/core-rules/ is
+# lines are replaced so that clean URLs work: (1) only /<version>/rules/ is
 # treated as the first chapter, and (2) a sidebar link ending in "/" matches the
 # landing page it points to. If a new mdBook version words these lines
 # differently, the build stops here instead of quietly losing the highlight.
 TOC_PATCHES = [
     ("&& path_to_root === ''\n",
-     "&& current_page.endsWith('/core-rules/index.html')\n"),
+     "&& current_page.endsWith('/rules/index.html')\n"),
     ("link.href.replace(/\\.html$/, '') === current_page.replace(/\\.html$/, '')",
      "link.href.replace(/\\.html$/, '').replace(/\\/$/, '/index') === current_page.replace(/\\.html$/, '')"),
 ]
@@ -219,11 +219,11 @@ def build(label, tag, footer, local):
                                index, count=1, flags=re.S)
                 open(path, "w", encoding="utf-8").write(index)
 
-    # /<version>/core-rules/ shows the first chapter; /<version>/ and /<version>/compendium/ forward.
-    shutil.copy(os.path.join(out, "core-rules", first_chapter + ".html"),
-                os.path.join(out, "core-rules", "index.html"))
+    # /<version>/rules/ shows the first chapter; /<version>/ and /<version>/compendium/ forward.
+    shutil.copy(os.path.join(out, "rules", first_chapter + ".html"),
+                os.path.join(out, "rules", "index.html"))
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(
-        REDIRECT.format(to="core-rules/" + ("index.html" if local else "")))
+        REDIRECT.format(to="rules/" + ("index.html" if local else "")))
     if first_compendium:
         to = first_compendium + ".html"
         open(os.path.join(out, "compendium", "index.html"), "w", encoding="utf-8").write(
@@ -245,9 +245,9 @@ def main():
 
     default = tagged[-1][0] if tagged else DEV
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(
-        REDIRECT.format(to=f"{'' if local else '/'}{default}/core-rules/" + ("index.html" if local else "")))
+        REDIRECT.format(to=f"{'' if local else '/'}{default}/rules/" + ("index.html" if local else "")))
     shutil.copy(os.path.join(OUT, default, "404.html"), os.path.join(OUT, "404.html"))
-    print(f"/ -> /{default}/core-rules/")
+    print(f"/ -> /{default}/rules/")
 
 
 if __name__ == "__main__":

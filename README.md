@@ -12,9 +12,9 @@ The rules publish automatically to GitHub Pages (workflow:
   `main`).
 - `/` forwards to the newest release (or to `/dev/` until there is one).
 
-Pages live at `/<version>/core-rules/<chapter>` and
-`/<version>/compendium/<section>/<page>`, matching the files in `core-rules/` and
-`compendium/`. Chapter order comes from `core-rules/contents.md`; to add a
+Pages live at `/<version>/rules/<chapter>` and
+`/<version>/compendium/<section>/<page>`, matching the files in `rules/` and
+`compendium/`. Chapter order comes from `rules/contents.md`; to add a
 chapter, add the file and one line there. Compendium order and sidebar grouping
 come from `compendium/contents.md` in the same way: a linked line is a page, an
 unlinked line is a group label, and indenting a line nests it. Each compendium

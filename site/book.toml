@@ -1,7 +1,7 @@
 # mdBook configuration for the CrossCut Core Rules site.
 # Do not run `mdbook build` here directly — run `python3 site/build.py`, which
-# stages core-rules/ and compendium/ once per published version, generates
-# SUMMARY.md from core-rules/contents.md and compendium/contents.md (page order
+# stages rules/ and compendium/ once per published version, generates
+# SUMMARY.md from rules/contents.md and compendium/contents.md (page order
 # has a single source each), and fills in {{version}} below.
 
 [book]
