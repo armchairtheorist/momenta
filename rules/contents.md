@@ -29,11 +29,14 @@
 - [Maneuvers](maneuvers.md)
 - [Reactions](reactions.md)
 - [Attacking](attacking.md)
-- [Damage, Wounds, and Burdens](damage-wounds-and-burdens.md)
-- [Conditions and States](conditions-and-states.md)
+- [Line of Sight and Cover](line-of-sight-and-cover.md)
 - [Vision and Lighting](vision-and-lighting.md)
+- [Hit Locations](hit-locations.md)
+- [Damage](damage.md)
+- [Wounds and Burdens](wounds-and-burdens.md)
 - [Spellcasting](spellcasting.md)
 - [Bonds in Combat](bonds-in-combat.md)
+- [Conditions and States](conditions-and-states.md)
 - [Attack Tags](attack-tags.md)
 
 ## GM's Guide

@@ -1,4 +1,4 @@
-# Damage, Wounds, and Burdens
+# Wounds and Burdens
 
 ## Wounds
 
