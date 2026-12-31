@@ -32,13 +32,13 @@ Vigor represents a character's pool of "action points", that can be spent during
 
 All characters start with **Max Vigor equal to 7**, and as characters rank up, their Max Vigor will increase.
 
-Characters refresh Vigor at the beginning of each turn equal to **3 + (BODY / 2)**.
+Characters recover Vigor at the beginning of each turn equal to **3 + (BODY / 2)**.
 
 ## Guard
 
 Guard is an abstract representation of a character's armor and passive defenses, and it helps absorb damage. Like Vitality, it is a depletable resource. Whenever a character takes Vitality damage, **subtract it from Guard first**. Only after Guard reaches 0, then the remaining damage reduces Vitality.
 
-At the beginning of every turn, if the character's Guard is less than their **Max Guard**, then their Guard is automatically replenished to their Max Guard (i.e., replenished to full).
+At the beginning of every turn, if the character's Guard is less than their **Max Guard**, then their Guard is automatically replenished back to Max Guard.
 
 Characters **start with Max Guard of 0**, unless an archetype says otherwise. Equipping armor or certain masteries may also increase a character's Max Guard. Max Guard gained from different sources is added together.
 
@@ -84,7 +84,7 @@ Calculate the character’s derived stats, including Max Vitality, Max Strain, M
 > | Burden Slots                  | 3     | Default starting value                                       |
 > | Max Resolve                   | 8     | SOUL + 8                                                     |
 > | Max Vigor                     | 7     | Default starting value                                       |
-> | Vigor refresh per turn        | 4     | 3 + (BODY / 2)                                               |
+> | Vigor recovery per turn       | 4     | 3 + (BODY / 2)                                               |
 > | Max Guard                     | 4     | +2 from Chain Shirt<br />+1 from Warrior R1<br />+1 from Warrior R2 |
 > | SPD                           | 5     | From Half-Elf ancestry archetype                             |
 > | SEN                           | 10    | From Half-Elf ancestry archetype                             |
