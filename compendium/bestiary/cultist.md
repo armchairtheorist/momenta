@@ -11,7 +11,7 @@
 | Maneuver                                                     | Roll | Effect                          |
 | ------------------------------------------------------------ | ---- | ------------------------------- |
 | Ritual Sickle (Slashing, Melee 1)                            | 3d6  | Damage: 2 / 6 / 11 / 17          |
-| Zealot's Screech (Mental, Range 10, Indefensible, Imprecise, Seeking; Opposable by INS) | 2d6  | Strain damage: 1 / 2 / 3 / 4    |
+| Zealot's Screech (Mental, Range 10, Indefensible, Imprecise, Pervasive; Opposable by INS) | 2d6  | Strain damage: 1 / 2 / 3 / 4    |
 | Unarmed Attack (Crushing, Melee 1)                           | 3d6  | Damage: 1 / 3 / 6 / 9           |
 
 | Hit Locations (Targeting Penalty) | 1+ Hit Effect           | Wound Effect |

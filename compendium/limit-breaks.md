@@ -28,7 +28,7 @@ Effect: Make one melee weapon attack against every enemy within your weapon's me
 [LIMIT BREAK] Deadeye Requiem
 Prerequisite: BODY 2
 
-Effect: Make one attack with an equipped ranged weapon with a +2d bonus. The attack gains the Seeking tag and ignores all attack roll penalties, including distance, visibility, and hit-location targeting penalties. You cannot target a Hidden creature.
+Effect: Make one attack with an equipped ranged weapon with a +2d bonus. The attack ignores cover and all attack roll penalties, including distance, visibility, and hit-location targeting penalties. You cannot target a Hidden creature.
 ```
 
 ```

@@ -16,7 +16,7 @@
 | ------------------------------------------------------------ | ---- | ------------------------------------------------------------ |
 | Grave-Chill Bite (Piercing, Melee 2)                         | 6d6  | Damage: 4 / 11 / 20 / 30                                     |
 | Wing Buffet (Crushing, Melee 2; **all creatures in range**)  | 6d6  | Damage: 2 / 6 / 11 / 17 to each, and each target struck with 1+ hits is **Shoved 2 squares** directly away. One roll, opposed individually. |
-| Keening of the Lost (Mental, Range 6 **emanation — all creatures within 6**; Indefensible, Imprecise, Seeking; **Opposable by INS**) | 6d6  | Strain damage: 2 / 4 / 6 / 9 to each. One roll, opposed individually. |
+| Keening of the Lost (Mental, Range 6 **emanation — all creatures within 6**; Indefensible, Imprecise, Pervasive; **Opposable by INS**) | 6d6  | Strain damage: 2 / 4 / 6 / 9 to each. One roll, opposed individually. |
 | **Sorrow Made Flesh** (Telegraphed)<br />Lock: Cone 6 anchored to the Sorrowmaw's position in a chosen direction; the drake cannot move until the attack is resolved <br />Resolve: Start of its next turn | 6d6  | Damage: 6 / 14 / 24 / 34 to every creature in the cone (defended normally — Dodge, Deflect, Brace all apply). Creatures damaged by the breath take **2 Strain**. As it inhales, surround lights (if any) will dim. |
 | Unarmed Attack (Crushing, Melee 2)                           | 6d6  | Damage: 1 / 3 / 6 / 9                                        |
 

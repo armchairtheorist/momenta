@@ -28,5 +28,5 @@ Effect (Strain):
 
 If the [Resonance-defined condition] is non-stackable, the condition will just be applied at 2 and 3+ hits.
 
-Default attack tags: "Melee 1" when delivered at Touch, otherwise "Range N" (N = spell range); "Imprecise" + "Seeking" if area effect.
+Default attack tags: "Melee 1" when delivered at Touch, otherwise "Range N" (N = spell range); "Imprecise" + "Pervasive" if area effect.
 ```

@@ -23,5 +23,5 @@ If the [Resonance-defined condition] is non-stackable, the condition will just b
 
 Afflict ends immediately if the caster is Defeated.
 
-Default attack tags: "Melee 1" when delivered at Touch, otherwise "Range N" (N = spell range); "Imprecise" + "Seeking" if area effect.
+Default attack tags: "Melee 1" when delivered at Touch, otherwise "Range N" (N = spell range); "Imprecise" + "Pervasive" if area effect.
 ```
