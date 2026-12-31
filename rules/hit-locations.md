@@ -1,19 +1,23 @@
 # Hit Locations
 
-There are three abstract hit locations that can be targeted:
+There are three abstract hit locations that can be targeted during an attack:
 
-- **Mass** - This is the default hit location for all attacks that does not specifically target a hit location. This usually represents the torso, center, or bulk of the target.
-- **Edge** - This represents an appendage or limb of the target.
-- **Mark** - This represents the command center, critical organ, or weak point of the target.
+- **Mass** - This is the **default hit location** for all attacks that does not specifically target a hit location. This represents the torso, center, or bulk of the target.
+- **Edge** - This represents an appendage, limb, or tail of the target.
+- **Mark** - This represents the head, command center, critical organ, or weak point of the target.
 
-When making an attack, the attacker may declare a hit location *before* they roll:
+When making an attack, the attacker may declare a hit location before the attack roll is made.
 
-| Hit Location | Targeting Penalty | Effect |
+| Hit Location | Modifier | Effect |
 |---|---|---|
 | Mass | none | No additional effect. |
-| Edge | −2d penalty | On an attack with 1+ hits, the defender gains the **Hindered** condition. |
-| Mark | −3d penalty | The defender gains **weakness** to the attack. If the attack results in a Wound, the defender also receives the **Broken** condition (this is in addition to any conditions that may result from the Wound itself). |
+| Edge | −2d penalty | On an attack with 1+ hits, the target gains the **Hindered** condition. |
+| Mark | −3d penalty | The target gains **weakness** to the attack. On 2+ hits, the target gains the **Broken** condition. |
 
-All player characters will have Mass, Edge, and Mark locations. Every creature must always have a Mass. Some creatures may not have Edge or Mark locations. Individual enemy stat blocks may declare additional valid targets or restrictions.
+All characters must have a Mass.
 
-Attacks that deal Strain will generally have no additional benefit from hit locations.
+All humanoid characters have one Mass, one Edge, and one Mark that are eligible for targeting.
+
+Exotic monsters may not have Edge or Mark hit locations, and some may have multiple Edges or Marks that can be individually targeted. Individual character stat blocks will specify the legal hit locations for each character, as well as whether there are any additional effects upon successfully hitting those.
+
+Attacks that deal Strain will gain no additional benefit from hit locations.
