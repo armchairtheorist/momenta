@@ -52,7 +52,7 @@ Afflictions are only removed when Burdens are healed. Whenever a Burden is remov
 
 ## Excessive Damage
 
-Excess damage and Strain are applied again after a character receives a Wound or Burden. It is possible for a single huge attack to cause multiple Wounds or Burdens at once, if the excess damage and Strain is large enough to cause a second Wound or Burden.
+Excess damage and Strain are applied again after a character receives a Wound or Burden. It is possible for a single huge attack to cause multiple Wounds or Burdens at once, if the excess damage and Strain are large enough to cause a second Wound or Burden.
 
 > [!TIP]
 >

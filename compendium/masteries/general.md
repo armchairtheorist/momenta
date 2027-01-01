@@ -11,7 +11,7 @@
 | General | Fireman            | BODY | 1     | Gain **Resistance (Fire)**.                                  |
 | General | Fleeting Spirit    | SOUL | 1     | If you are the first combatant to act in a round (before any allies or adversaries), you gain +2d to the first attack you make on your turn. |
 | General | Fortune's Blessing | SOUL | 2     | *Prerequisite: LUCK 2*<br />Instead of spending Momentum, you can choose to spend **1 Resolve** to activate a **Momentous Fortune** for yourself. |
-| General | Fortune's Escape   | SOUL | 1     | *Prerequisite: Fortune's Blessing*<br />When you activate a **Momentous Fortune** for yourself, you can choose to reroll twice, and choose the better result between the three rolls. |
+| General | Fortune's Escape   | SOUL | 1     | *Prerequisite: Fortune's Blessing*<br />When you activate a **Momentous Fortune** for yourself, you can choose to re-roll twice, and choose the better result between the three rolls. |
 | General | Ironman            | BODY | 1     | +1 Wound slot.                                               |
 | General | Lightning Reflexes | BODY | 1     | When you **Dodge**, gain +1d on the opposing AGI roll.       |
 | General | Lone Wolf          | SOUL | 1     | If no allies are within SEN squares of you at the moment you roll, you gain +1d on that roll. Distance is checked at the moment the roll is made. |

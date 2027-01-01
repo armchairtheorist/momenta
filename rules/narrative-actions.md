@@ -36,7 +36,7 @@ Characters have several ways to increase the chances of success for their narrat
 
 If the narrative roll is a luck roll, there is only one option that the character can use:
 
-- **Momentous Fortune** - The character **spends 2 Momentum** to **reroll a luck roll** and keep the better result. This can only be done once per luck roll.
+- **Momentous Fortune** - The character **spends 2 Momentum** to **re-roll a luck roll** and keep the better result. This can only be done once per luck roll.
 
 ## Outcomes
 
