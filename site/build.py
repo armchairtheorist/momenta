@@ -189,18 +189,27 @@ def patch_toc(script):
 CALLOUT_TITLES = {"Note": "Design Note", "Tip": "Example"}
 
 
-def title_from_heading(page):
-    """The browser tab title follows the page's own H1, not its sidebar label.
+def retitle(page, in_compendium, use_heading=True):
+    """Set the browser tab title and the name in the top bar.
 
-    mdBook titles a page "<sidebar label> - <book title>". A page whose heading says more
-    than its sidebar entry ("Compendium | Ancestry Archetypes") gets the heading instead.
+    Tab title: "<the page's own H1> | CrossCut" for a rules page, and
+    "<H1> | Compendium | CrossCut" for a compendium page. mdBook would use the sidebar
+    label, which can be shorter than the heading. A page with no H1 keeps its sidebar label.
+    Top bar: "CrossCut" on rules pages, "CrossCut Compendium" on compendium pages.
+    Returns the page and its tab title.
     """
-    h1 = re.search(r"<main>.*?<h1[^>]*>(.*?)</h1>", page, flags=re.S)   # not the menu bar's own <h1>
-    if not h1:
-        return page
-    heading = re.sub(r"<[^>]+>", "", h1.group(1)).strip()
-    return re.sub(r"<title>.*? - ([^<]*)</title>",
-                  lambda m: f"<title>{heading} - {m.group(1)}</title>", page, count=1, flags=re.S)
+    made = re.search(r"<title>(.*?) - ([^<]*)</title>", page, flags=re.S)
+    if not made:
+        return page, None
+    label, book = made.groups()
+    h1 = re.search(r"<main>.*?<h1[^>]*>(.*?)</h1>", page, flags=re.S)   # not the top bar's own <h1>
+    heading = re.sub(r"<[^>]+>", "", h1.group(1)).strip() if h1 and use_heading else label
+    title = f"{heading} | Compendium | {book}" if in_compendium else f"{heading} | {book}"
+    page = page.replace(made.group(0), f"<title>{title}</title>", 1)
+    if in_compendium:
+        page = page.replace(f'<h1 class="menu-title">{book}</h1>',
+                            f'<h1 class="menu-title">{book} Compendium</h1>', 1)
+    return page, title
 
 
 def build(label, tag, footer, local):
@@ -212,14 +221,17 @@ def build(label, tag, footer, local):
     shown = f"{label} (work in progress)" if tag is None else label
     visible = re.sub(r"<!--.*?-->\s*", "", footer, flags=re.S)   # comments in footer.html are notes, not content
     foot = '<footer class="site-footer">\n' + visible.replace("{{version}}", shown) + "</footer>\n"
+    titles = {}   # tab title -> the pages that carry it
     for folder, _, files in os.walk(out):
         for name in files:
             path = os.path.join(folder, name)
             if name.endswith(".html"):
                 page = open(path, encoding="utf-8").read()
                 page = page.replace("</main>", foot + "</main>")
-                if name != "404.html":
-                    page = title_from_heading(page)
+                where = os.path.relpath(path, out)
+                page, title = retitle(page, where.split(os.sep)[0] == "compendium", use_heading=name != "404.html")
+                if title and os.sep in where:   # the top-level pages are the 404 page and a forward
+                    titles.setdefault(title, []).append(where)
                 for old, new in CALLOUT_TITLES.items():
                     page = page.replace(f"</svg>{old}</p>", f"</svg>{new}</p>")
                 if not local:
@@ -234,6 +246,10 @@ def build(label, tag, footer, local):
                                lambda m: re.sub(r'"([^"]*)"', lambda u: '"' + clean_url(u.group(1)) + '"', m.group(0)),
                                index, count=1, flags=re.S)
                 open(path, "w", encoding="utf-8").write(index)
+
+    for title, pages in sorted(titles.items()):
+        if len(pages) > 1:
+            print(f"warning: {len(pages)} pages share the title \"{title}\": {', '.join(sorted(pages))}")
 
     # /<version>/rules/ shows the first chapter; /<version>/ and /<version>/compendium/ forward.
     shutil.copy(os.path.join(out, "rules", first_chapter + ".html"),
