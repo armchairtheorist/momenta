@@ -69,9 +69,6 @@ Attack tags describe how **attacks and weapons behave**, as well as their **dama
 
 | Tag          | Description                                                  |
 | ------------ | ------------------------------------------------------------ |
-| Slashing     | This attack does slashing (i.e., cutting) physical damage.   |
-| Piercing     | This attack does piercing (i.e., pointed, impaling) physical damage. |
-| Crushing     | This attack does crushing (i.e., bludgeoning, blunt) physical damage. |
 | Melee *N*    | This attack can be used to do melee attacks, and has a reach of *N* spaces. |
 | Range *N*    | This attack can be used to do ranged attacks, and has a Max Range of *N* spaces. |
 | Reflexive    | This attack can be used to perform the **Forestall** reactive attack. |
@@ -87,4 +84,3 @@ Attack tags describe how **attacks and weapons behave**, as well as their **dama
 >
 > - The **Deflect** and **Shield** tags mark weapons that are capable of deflecting attacks. The character will still need access to the **Deflect reaction** in order to use them to deflect attacks.
 > - **Imprecise ranged attacks** cannot be used to attack a target behind cover, unless the attack also has the **Pervasive** tag (which essentially turns it into a ranged area attack). Imprecise melee attacks are unaffected by cover, since melee attacks are not affected by cover.
-> - Other damage types besides Slashing, Piercing, and Crushing can be represented by their own tag (e.g., **Fire**, **Mental**, **Cosmic**, etc.).

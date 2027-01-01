@@ -7,7 +7,7 @@ All characters can perform the following reactions.
 | Reaction  | Trigger                                      | Vigor | Description                                               |
 | --------- | -------------------------------------------- | ----- | --------------------------------------------------------- |
 | Dodge     | You are targeted by an attack roll.          | 2     | Oppose the attack with an AGI defense roll.               |
-| Brace     | You are about to take damage from an attack. | Free  | Gain **resistance** to the attack, but become **Broken**. |
+| Brace     | You are about to take damage from an attack. | Free  | Gain **Resistance** to the attack, but become **Broken**. |
 | Intercept | A character out of reach moves into reach.   | 2     | Attack a character that moves into your reach.            |
 | Forestall | A character in your reach tries to move.     | 2     | Attack a character within your reach that tries to move.  |
 
@@ -55,7 +55,7 @@ Treat attacks with no weight class as **Medium** for the purposes of Deflect.
 Trigger: You are about to take damage from an attack.
 Vigor: Free
 
-Gain resistance to the attack. After the attack is resolved, immediately gain the Broken condition.
+Gain Resistance to the attack. After the attack is resolved, immediately gain the Broken condition.
 ```
 
 > [!NOTE]

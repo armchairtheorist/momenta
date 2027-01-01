@@ -2,66 +2,70 @@
 
 ## Damage Types
 
-Every attack carries one or more **damage type tags**, set by the weapon, spell, or ability. Damage types could determine the kind of defense that could be used to mitigate the attack, or affect **Resistances** and **Weaknesses**.
+All attacks have one or more damage types. The damage type interact with the target's **Resistance** and **Weakness**, as well as determine the kind of defense that can be used to mitigate the attack.
 
-| Damage Type                  | Description                                                  |
-| ---------------------------- | ------------------------------------------------------------ |
-| Slashing, Piercing, Crushing | Attacks that deal one of the three flavors of physical damage. If an attack does not have any damage type tags specified, assume that it is **Crushing by default**. |
-| Fire                         | Attacks that do damage based on flame and heat.              |
-| Earth                        | Attacks that do damage based on stone, rocks, or grounding force. |
-| Water                        | Attacks that do damage based on water, ice, or freezing cold. |
-| Air                          | Attacks that do damage based on wind, pressure, or vacuum.   |
-| Mental                       | Attacks on the mind.                                         |
-| Cosmic                       | Attacks that defy worldly physics, like time, fate, void.    |
-| Radiant                      | Attacks using holy, light, or positive energy.               |
-| Necrotic                     | Attacks using decay, entropy, or dark energy.                |
-| Corrosive                    | Attacks that dissolve, poison, or break down matter.         |
-| Shock                        | Attacks using electrical charge, voltage, or plasma.         |
-| Sonic                        | Attacks that do damage based on sound waves, vibration, or concussive pitch. |
-| Untyped                      | Usually represents falling, drowning, or other kinds of environmental damage. Untyped damage is **not affected by Guard, resistances, weaknesses**, and generally cannot be mitigated. |
+**Physical Damage Types**
 
-> A single attack may carry several damage type tags. For example, a **holy flaming axe** may carry the **Slashing**, **Radiant**, and **Fire** tags.
+- **Slashing** - Attack does slashing or cutting physical damage.
+- **Piercing** - Attack does piercing or impaling physical damage.
+- **Crushing** - Attack does crushing, bludgeoning, or blunt physical damage.
+
+**Energy Damage Types**
+
+- **Fire** - Attacks that do damage based on flame and heat.
+- **Cold** - Attacks that do damage based on ice and freezing cold.
+- **Shock** - Attacks using electrical charge, voltage, or plasma.
+- **Corrosive** - Attacks that dissolve, poison, or break down matter.
+- **Sonic** - Attacks that do damage based on sound waves, vibration, or concussive pitch.
+- **Radiant** - Attacks using holy, light, or positive energy.
+- **Necrotic** - Attacks using decay, entropy, or dark energy.
+
+**Other Damage Types**
+
+- **Mental** - Attacks on the mind.
+- **Cosmic** - Attacks that defy worldly physics, like time, fate, void.
+
+Damage types are represented on an attack or weapon using **attack tags**.
+
+> [!TIP]
 >
+> A flaming longsword may have the **Slashing**, **Piercing**, and **Fire** attack tags. This means that an attack from a flaming longsword has the possibility of dealing any of these three damage types.
 
-## Multiple Damage Types
-
-Some weapons may have their damage type tag listed as **X/Y**. This means that for every attack, the weapon may either be of damage type X or damage type Y, but never both at the same time. The choice is made by the attacker when the attack is being made.
-
-Example: A magical rapier of fire may have its damage type listed as **Slashing/Piercing, Fire**. This means that for every attack, the attacker can decide whether the attack should be a Slashing attack or a Piercing attack. Regardless, the attack will always carry the Fire damage type.
+Treat weapons or attacks with no specified damage type as **Crushing** by default.
 
 ## Resistance and Weakness
 
-Resistances and weaknesses modify the amount of damage that a target may take from an attack:
+Resistance and Weakness modify the amount of damage that a target may take from an attack:
 
-- If a target has **resistance**, damage is **halved** (minimum 0) before being applied to Vitality.
-- If a target has **weakness**, damage is **doubled** before being applied to Vitality.
+- If a target has **Resistance** against an attack, damage is **halved** (minimum 0) before applying to Guard and Vitality.
+- If a target has **Weakness** against an attack, damage is **doubled** before applying to Guard and Vitality.
 
-Resistances and weaknesses are only applied to the portion of the damage that reaches Vitality, and not to the damage that depletes Guard.
+Resistance and Weakness can apply universally to all damage types (like **Brace** or **attacks on Mark**), or they can be typed to specific damage types, like **Resistance (Crushing)** or **Weakness (Fire**).
 
-Also, **attacks that deal Strain** are **not affected by resistance and weakness**. Therefore, effects that grant resistance/weakness to an attack (Brace, Arcane Shield, the Mark hit location, etc.) do nothing against attacks that deal Strain.
+> [!IMPORTANT]
+>
+> - A target can have **Resistance (Physical) or Weakness (Physical)**, which covers any of the physical damage types.
+> - A target can have **Resistance (Energy) or Weakness (Energy)**, which covers any of the energy damage types.
 
-Resistances and weaknesses are typed to specific damage types. Examples: **Resistance (Crushing)**, **Resistance (Fire)**, **Weakness (Radiant)**, and so forth.
+Attacks that only deal Strain are not affected by Resistance and Weakness.
 
-> Some abilities like the **Brace** maneuver or targeting the **Mark hit location** say that you "gain resistance/weakness to the attack". This just means that regardless of damage type, the character has resistance or weakness against that attack only. This follows the same rules for stacking and canceling out resistances/weaknesses as per below.
+## Multiple Damage Types
 
-For a creature that has resistance to all three of the physical damage types, you can use the **Resistance (Physical)** shorthand to represent having **Resistance (Slashing)**, **Resistance (Piercing)**, and **Resistance (Crushing)**. Same applies to weaknesses as well.
+To resolve Resistance and Weakness for attacks that have multiple damage types, follow the simple rule:
 
-Special handling of resistances and weaknesses for attacks that carry multiple damage types:
+**Always resolve in a way that is the most disadvantageous to the target**.
 
-- If an attack has multiple damage types, and the defender has **resistance to at least one listed damage type** and **no weaknesses** to any listed damage type, then the defender has **resistance** against the attack.
-- Similarly, If an attack has multiple damage types, and the defender has **weakness to at least one damage type** and **no resistances** to any listed damage type, then the defender has **weakness** against the attack.
-- If a defender has **at least one resistance and one weakness** against any of the attack's listed damage types, then the defender treats the attack normally **without any resistances or weaknesses**.
+- **Resistance** - The target has Resistance to an attack only if they have Resistance to **all of the attack's damage types**.
+- **Weakness** - The target has Weakness to an attack if they have Weakness to **at least on of the attack's damage types**.
 
 > [!NOTE]
-> Cancelling out resistances and weaknesses in this simple manner is a design decision to speed up play.
+>
+> The decision to go with this resolution model is to simplify damage calculations and to speed up play.
 
-Example: Kira deals 20 damage with the holy flaming axe (Slashing, Radiant, Fire) to a creature with 5 Guard:
-
-| If the creature has...                    | Then they will take this much Vitality damage... | Notes                   |
-| ----------------------------------------- | ------------------------------------------------ | ----------------------- |
-| No resistances or weaknesses              | 15 damage = 20 damage - 5 Guard                  |                         |
-| Resistance (Fire)                         | 7 damage = (20 damage - 5 Guard) / 2             |                         |
-| Resistance (Slashing) + Resistance (Fire) | 7 damage = (20 damage - 5 Guard) / 2             | No stacking resistances |
-| Weakness (Fire)                           | 30 damage = (20 damage - 5 Guard) x 2            |                         |
-| Weakness (Radiant) + Weakness (Fire)      | 30 damage = (20 damage - 5 Guard) x 2            | No stacking weaknesses  |
-| Resistance (Slashing) + Weakness (Fire)   | 15 damage = 20 damage - 5 Guard                  | Cancels out             |
+> [!TIP]
+>
+> Mira has a flaming longsword that has the following attack tags: **Slashing**, **Piercing**, **Fire**. She attacks a target and rolls 10 damage.
+>
+> - If the target **Brace**, the target gains Resistance to the full attack, and take 5 damage.
+> - If the target has **Resistance (Slashing)** and **Resistance (Fire)**, they still take the full 10 damage, since Piercing is not resisted.
+> - If the target has **Weakness (Fire)**, they take 20 damage, since they are weak against at least one of the damage types.
