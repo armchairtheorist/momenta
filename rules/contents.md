@@ -33,9 +33,9 @@
 - [Hit Locations](hit-locations.md)
 - [Damage](damage.md)
 - [Wounds and Burdens](wounds-burdens.md)
-- [Spellcasting](spellcasting.md)
-- [Bonds in Combat](bonds-in-combat.md)
 - [Conditions and States](conditions-states.md)
+- [Bonds in Combat](bonds-in-combat.md)
+- [Spellcasting](spellcasting.md)
 
 ## GM's Guide
 - [Running the Game](running-the-game.md)
