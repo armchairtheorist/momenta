@@ -43,7 +43,7 @@
 
 | Limit Breaks     | Effect                                                       |
 | ---------------- | ------------------------------------------------------------ |
-| Arcane Overdrive | Cast one spell. Its total Vigor cost is 0, including up to 4 Vigor of spell-shaping upgrades for free. The spellcasting roll gains a +2d bonus (area shaping roll penalties still apply). Grazing with this spell causes no Strain.<br/><br/>Because a Limit Break is a full-turn maneuver, free maneuvers that accompany casting (e.g., Push the Craft) cannot be used. |
+| Arcane Overdrive | Cast one spell. Its total Vigor cost is 0, including up to 4 Vigor of spell-shaping upgrades for free. The spellcasting roll gains a +2d bonus (area shaping roll penalties still apply). Grazing with this spell causes no Strain.<br/><br/>Because a Limit Break is a full-turn maneuver, free actions that accompany casting (e.g., Push the Craft) cannot be used. |
 
 | Weapon         | Tags                              | Dice                        | Effect                                              | Notes        |
 | -------------- | --------------------------------- | --------------------------- | --------------------------------------------------- | ----------------- |
@@ -76,11 +76,11 @@ Spell-shaping (pay extra Vigor when casting): Range +1 step per +1 Vigor (Touch 
 | --------------- | ---------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Brace           | Free       | When you are about to take damage from an attack.            | Gain resistance to the attack; you become Broken.            |
 | Iron Will       | 1          | When you are about to take Strain from an attack.            | Halve the Strain that you take.                              |
-| Arcane Shield   | 1          | Another creature targets you with an attack (declared before the attacker rolls) | Gain **resistance** to the triggering attack. You take **2 Strain**. |
+| Arcane Shield   | 1          | Another character targets you with an attack (declared before the attacker rolls) | Gain **Resistance** to the triggering attack. You take **2 Strain**. |
 
 | Abilities                                                    |
 | ------------------------------------------------------------ |
-| **Detect Magic** (Vigor 2) maneuver:<br />Make a REA roll to sense magic within SEN (10) squares. 0s: presence only. 1s: Resonance and Art, for those you know. 2+: Resonance and Art of any detected magic.<br /><br />**Surge**: once per turn, convert Strain into Vigor at **2 Strain per 1 Vigor**, up to MIND (3) Vigor. |
+| **Detect Magic** (Vigor 2) maneuver:<br />Make a REA roll to sense magic within SEN (10) spaces. 0s: presence only. 1s: Resonance and Art, for those you know. 2+: Resonance and Art of any detected magic.<br /><br />**Surge**: once per turn, convert Strain into Vigor at **2 Strain per 1 Vigor**, up to MIND (3) Vigor. |
 
 | Threads (5)                                                  | Bonds (4)                                                    |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |

@@ -12,7 +12,7 @@ To use a consumable, a character will mark off a consumable point, and they can 
 [CONSUMABLE] Restoration Balm
 Target: Self, Adjacent Ally
 
-Effect: The target spends 1 Resolve and restores Vitality equal to half their maximum Vitality.
+Effect: The target spends 1 Resolve and restores Vitality equal to half their Max Vitality.
 ```
 
 ```

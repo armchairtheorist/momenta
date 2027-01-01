@@ -14,7 +14,7 @@
 >
 > - **Bonuses:** +2 Max Vitality
 > - **Abilities**:
->   - **Tremorsense** - You can sense the location of all creatures touching the ground within (SEN / 2) squares of you, regardless of environmental lighting or cover. Sensed creatures are considered as **visible** to you for targeting purposes. Flying or otherwise not grounded creatures are unaffected.
+>   - **Tremorsense** - You can sense the location of all characters touching the ground within (SEN / 2) spaces of you, regardless of environmental lighting or cover. Sensed characters are considered as **visible** to you for targeting purposes. Flying or otherwise not grounded characters are unaffected.
 
 > **RANK 3**
 >
@@ -29,5 +29,5 @@
 | Dwarf  | Ancestral Encouragement | SOUL | 1     | While you have the **Faltering** condition, gain **+1d bonus** on all attacks and reactive defenses. |
 | Dwarf  | Dwarven Doughtiness     | SOUL | 1     | At the end of your turn, automatically clear the **Frightened** condition if you have it. |
 | Dwarf  | Dwarven Hoard           | BODY | 1     | +1 gear slot.                                                |
-| Dwarf  | Grudge-Keeper           | MIND | 1     | When a creature damages you, you may declare it your **Grudge**: gain **+1d** on attacks and opposing rolls against that creature for the rest of the encounter. Only one Grudge at a time; declaring a new one ends the previous. |
+| Dwarf  | Grudge-Keeper           | MIND | 1     | When a character damages you, you may declare it your **Grudge**: gain **+1d** on attacks and opposing rolls against that character for the rest of the encounter. Only one Grudge at a time; declaring a new one ends the previous. |
 | Dwarf  | Stoneskin               | BODY | 1     | Gain **Resistance (Crushing)**.                              |

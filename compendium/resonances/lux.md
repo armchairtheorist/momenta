@@ -16,6 +16,6 @@ Bolster Effect: All weapon attacks made by the target gain the "Radiant" tag. Th
 
 [Mend]
 Can heal either Vitality or Strain (caster choice).
-- Vitality Bonus Effect: All stackable conditions on the target that are auto-clear or roll-to-clear are immediately cleared, regardless of stack count.
-- Strain Bonus Effect: All non-stackable conditions on the target that are auto-clear or roll-to-clear are immediately cleared.
+- Vitality Bonus Effect: All stackable conditions on the target that are cleared automatically or via an action roll are immediately cleared, regardless of stack count.
+- Strain Bonus Effect: All non-stackable conditions on the target that are cleared automatically or via an action roll are immediately cleared.
 ```
