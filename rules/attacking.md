@@ -39,7 +39,7 @@ For ranged attacks, an attack roll penalty may apply depending on how far the ta
 | Where is the target?               | Modifier      |
 | ---------------------------------- | ------------- |
 | Adjacent to the attacker (1 space) | -2d penalty   |
-| Between 2 and SEN spaces           | none          |
+| Up to SEN spaces                   | none          |
 | Beyond SEN, up to Max Range spaces | -2d penalty   |
 | Over Max Range spaces              | cannot target |
 

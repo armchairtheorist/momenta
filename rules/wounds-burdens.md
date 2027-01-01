@@ -42,7 +42,7 @@ Whenever a character receives a Burden, they also gain an **Affliction**. Roll a
 | **1** | **Paranoid**     | You cannot voluntarily end your turn adjacent to an ally.    |
 | **2** | **Reckless**     | You cannot use the **Brace** reaction, **make defense rolls**, or take the **Shift** maneuver. The GM may also adjudicate other reactions or maneuvers to be included as well. |
 | **3** | **Obsessed**     | The GM names a fixation on the battlefield (either a character, object, or place). Each turn, your first maneuver must either move you closer to, or attack, the fixation, if possible. |
-| **4** | **Terrified**    | You cannot voluntarily move toward any character that has harmed you during this combat (GM adjudication). If you begin your turn adjacent to one, your first maneuver must be to move away, if possible. |
+| **4** | **Despairing**   | You cannot do anything that requires spending Resolve during combat scenes. |
 | **5** | **Withdrawn**    | You cannot attack a character unless it has harmed you or an ally this combat (GM adjudication). |
 | **6** | **Bloodthirsty** | Each turn, your first attack must target the nearest character to you, regardless whether it's an ally or enemy. If multiple characters are equally near, you can choose which one to attack. |
 
