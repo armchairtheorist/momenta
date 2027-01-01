@@ -42,7 +42,7 @@ Each bond is measured by its **intensity level from 1-5**, and it grows by accum
 - Requires 6 cumulative strands.
 - Unlocks:
   1. The character is considered to be at least **Familiar** with any subject that is central to the bond target's life or existence.
-  2. If two characters hold **mutual Bond 3**, they may perform **Tandem Maneuvers** during combat scenes.
+  2. If two characters hold **mutual Bond 3**, they may perform **Tandem Reactions** during combat scenes.
 
 **Bond 4 - Profound Bond**
 
@@ -58,7 +58,7 @@ Each bond is measured by its **intensity level from 1-5**, and it grows by accum
 - Unlocks:
   1. The bond **no longer counts towards the character's Max Bonds**.
   2. The character always knows whether their bond target is alive, and simple intentions can be communicated **at any distance** without needing to see each other.
-  3. If two characters hold **mutual Bond 5**, if either character needs to spend Resolve, they can choose to spend from their Bond target's Resolve pool instead of their own.
+  3. If two characters hold **mutual Bond 5**, if either character needs to spend Resolve, they can choose to spend from their bond target's Resolve pool instead of their own, with their partner's agreement.
 
 ## Earning Strands
 

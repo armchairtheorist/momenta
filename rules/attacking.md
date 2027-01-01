@@ -78,7 +78,7 @@ Attack tags describe how **attacks and weapons behave**, as well as their **dama
 | Pervasive    | The attack is **not affected by cover**.                     |
 | Deflect      | This weapon can be used to perform the **Deflect** reactive defense. Normal weight class restrictions on the attacking weapon apply. |
 | Shield       | This weapon is a shield and can be used to perform the **Deflect** reactive defense. There is no weight class restriction on the attacking weapon. |
-| Cumbersome   | Attacking with this weapon costs **3 Vigor** instead of 2. This includes reactive attacks like **Forestall**, **Intercept**, and **Counterattack**. |
+| Cumbersome   | Attacking with this weapon costs **3 Vigor** instead of 2. This includes reactive attacks like **Forestall**, **Intercept**, **Counterattack** and **Tandem Strike**. |
 
 > [!IMPORTANT]
 >
