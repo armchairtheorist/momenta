@@ -193,7 +193,7 @@ def retitle(page, in_compendium, use_heading=True):
     """Set the browser tab title and the name in the top bar.
 
     Tab title: "<the page's own H1> | CrossCut" for a rules page, and
-    "<H1> | Compendium | CrossCut" for a compendium page. mdBook would use the sidebar
+    "<H1> · Compendium | CrossCut" for a compendium page. mdBook would use the sidebar
     label, which can be shorter than the heading. A page with no H1 keeps its sidebar label.
     Top bar: "CrossCut" on rules pages, "CrossCut Compendium" on compendium pages.
     Returns the page and its tab title.
@@ -204,7 +204,7 @@ def retitle(page, in_compendium, use_heading=True):
     label, book = made.groups()
     h1 = re.search(r"<main>.*?<h1[^>]*>(.*?)</h1>", page, flags=re.S)   # not the top bar's own <h1>
     heading = re.sub(r"<[^>]+>", "", h1.group(1)).strip() if h1 and use_heading else label
-    title = f"{heading} | Compendium | {book}" if in_compendium else f"{heading} | {book}"
+    title = f"{heading} · Compendium | {book}" if in_compendium else f"{heading} | {book}"
     page = page.replace(made.group(0), f"<title>{title}</title>", 1)
     if in_compendium:
         page = page.replace(f'<h1 class="menu-title">{book}</h1>',
