@@ -70,9 +70,3 @@ Effect: For every ally within SEN spaces: Each ally may take a free Move or Shif
 ## Archetype Limit Breaks
 
 Archetype Limit Breaks are listed on each archetype's own compendium page.
-
-
-
-## Combo Limit Breaks
-
-Combo Limit Breaks require mutual Bond 4+; see **Bonds in Combat** in the quickstart. Entries to follow.

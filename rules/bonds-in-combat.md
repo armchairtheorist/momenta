@@ -1,39 +1,64 @@
 # Bonds in Combat
 
-## Bonds in Combat
+Not only can bonds be used in narrative scenes, but they can also greatly impact a combat through **Invoking Bonds**, **Bond Maneuvers**, and **Tandem Maneuvers**.
 
-Bonds change what you can do in a fight, not just in a scene. Two rules govern everything below:
+## Invoking Bonds
 
-- **Invoking a Bond costs 1 Resolve, and requires roleplay.** Whenever you invoke a Bond, say how the Bond is driving what you do — a line of dialogue, a memory, a promise. If the explanation doesn't hold, the Bond doesn't fire and no Resolve is spent. Maneuvers that a Bond *unlocks* (Tandem Maneuvers, Combo Limit Breaks) cost Vigor as normal, not Resolve.
-- **Defeated and Lost characters cannot invoke Bonds** or use Bond maneuvers — but they can be reached by them.
+Bonds can be invoked for **any action rolls** (including attacks and defenses) made by a character or their bond target during combat (see [Bonds](bonds.md)).
 
-### Bond Maneuvers
+Invoking a bond costs 1 Resolve to add 1 hit to the roll, and requires roleplay. Whenever a player invokes a bond, they need to explain how the bond is driving what they do, ideally acting out a line of dialogue, a memory, or a promise. The GM reserves the right to veto the use of the bond if the explanation doesn't hold (vetoed invocations don't spend Resolve).
 
-| Maneuver             | Requires                       | Cost                                   | Effect                                                       |
-| -------------------- | ------------------------------ | -------------------------------------- | ------------------------------------------------------------ |
-| **Invoke**           | Bond 1+ toward the target      | 1 Resolve                              | As described in **Narrative Actions** (Increasing the Odds): +2d to an action roll, for them or for yourself. In combat this includes attack and spellcasting rolls, never luck rolls. At most one Bond invocation per roll. |
-| **Stay With Me!**    | Bond 2+ toward the target      | Full turn, 1 Resolve                   | Call out to a character you hold the Bond toward, within **SEN** squares and **line of sight**. Remove all stacks of **Faltering** and **Unraveling** from them. |
-| **Come Back to Me!** | Mutual Bond 4+ with the target | Full turn, 1 Resolve (only on success) | Reach an **adjacent** Defeated or Lost character with whom you share a mutual Bond 4+. **Both of you test your luck.** If either of you scores 1+ hits, spend 1 Resolve and remove the target's **Defeated** or **Lost** condition. If neither succeeds, nothing is spent but the turn. |
+## Bond Maneuvers
 
-> Full-turn maneuvers follow the usual rule: no other maneuvers this turn except the free Move.
+| Maneuver             | Prerequisite   | Vigor | Description                                                  |
+| -------------------- | -------------- | ----- | ------------------------------------------------------------ |
+| **Stay With Me!**    | Bond 2+        | Free  | **Full-turn.** Remove **Faltering** or **Unraveling** conditions from the bond target. |
+| **Come Back to Me!** | Mutual Bond 4+ | Free  | **Full-turn.** Remove **Defeated** or **Lost** conditions from the bond target. |
 
-### Tandem Maneuvers
+```
+[MANEUVER] Stay With Me! (Full-turn)
+Vigor: Free
 
-Two characters who hold **mutual Bond 3+** toward each other are **tandem partners**. Tandem maneuvers grant no extra action economy — everything costs its usual Vigor — but they let tandem partners act *out of turn*, together.
+Call out to your bond target, within SEN spaces and line of sight. Remove all stacks of Faltering and Unraveling from them.
+```
 
-| Reaction           | Trigger                                                      | Vigor                     | Effect                                                       |
-| ------------------ | ------------------------------------------------------------ | ------------------------- | ------------------------------------------------------------ |
-| **Tandem Strike**  | Your tandem partner makes an attack against a target you can attack. | 2                         | *Reactive Attack*<br />Make a **Basic Attack** with an equipped weapon (melee or ranged) against the same target, with **+1d**. A Tandem Strike cannot itself trigger a Tandem Strike. |
-| **Tandem Defense** | Your **adjacent** tandem partner is targeted by an attack.   | As per the chosen defense | *Reactive Defense*<br />Perform **Dodge** or **Deflect** on your partner's behalf, using your own attributes and equipped weapons. Any damage or effects that get through are still suffered by your partner. This counts as the attack's one reactive defense. |
-| **Tandem Advance** | Your tandem partner, within **SEN** squares of you (and you of them), takes the **Move** maneuver. | 2                         | *Reaction*<br />Take the **Move** maneuver at the same time as your partner. Reactions such as Forestall trigger on each of you independently. |
+```
+[MANEUVER] Come Back to Me! (Full-turn)
+Vigor: Free
 
-### Combo Limit Breaks
+Reach an adjacent Defeated or Lost character with whom you share a mutual Bond 4+. Both of you make a luck roll. If either of you scores 1+ hits, spend 1 Resolve to remove the target's Defeated or Lost condition.
+```
 
-Two characters who hold **mutual Bond 4+** toward each other may perform **Combo Limit Breaks** — Limit Breaks executed together. Combo Limit Breaks are listed in the Limit Breaks Compendium, and follow these rules:
+## Tandem Maneuvers
 
-- **Every participant must have the Combo Limit Break equipped.**
-- **One participant initiates** on their turn. Every other participant must **not yet have taken their turn this round**, and must be able to take a full turn (not Broken, Grabbed, Defeated, or Lost).
-- Activating a Combo Limit Break **uses up the turn of every participant** — it is a full-turn maneuver for all of them.
-- **Only the initiator pays** the activation cost: 3 Momentum, or their once-per-combat Crisis activation.
-- A Combo Limit Break may state **additional prerequisites** (all participants adjacent, a required archetype, a formation, and so on).
-- **Learning them:** you unlock a small selection of Combo Limit Breaks the first time you reach a mutual Bond 4 with anyone, and another selection the first time you reach a mutual Bond 5. Realizing certain Specialist Archetypes may unlock more. Some Combo Limit Breaks require **mutual Bond 5**.
+Two characters who hold **mutual Bond 3+** toward each other are **tandem partners** that can activate tandem maneuvers. Tandem maneuvers are reactions that can be triggered.
+
+| Reaction           | Trigger                                                     | Vigor    | Description                                                  |
+| ------------------ | ----------------------------------------------------------- | -------- | ------------------------------------------------------------ |
+| **Tandem Strike**  | Your tandem partner attacks a target you can also attack.   | 2        | You **attack your partner's target** at the same time.       |
+| **Tandem Defense** | Your adjacent tandem partner is targeted by an attack roll. | Variable | You **perform a reactive defense** on behalf of your partner. |
+| **Tandem Advance** | Your tandem partner moves                                   | 2        | You **move together** at the same time as your partner       |
+
+```
+[REACTION] Tandem Strike
+Trigger: Your tandem partner attacks a target you can also attack.
+Vigor: 2
+
+Make a Basic Attack (melee or ranged) against the same target with an equipped weapon. A Tandem Strike cannot itself trigger another Tandem Strike. This reaction is considered a reactive attack.
+```
+
+```
+[REACTION] Tandem Defense
+Trigger: Your adjacent tandem partner is targeted by an attack roll.
+Vigor: Variable depending on the chosen reactive defense
+
+Perform a reactive defense on your partner's behalf, using your own Vigor, attributes, and equipment. Any damage or effects that get through defenses are still taken by your partner. This reaction itself is considered a reactive defense.
+```
+
+```
+[REACTION] Tandem Advance
+Trigger: You and your tandem partner are within line of sight of each other, and they take the Move maneuver.
+Vigor: 2
+
+Take a Move maneuver at the same time as your partner.
+```

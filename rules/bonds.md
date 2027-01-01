@@ -49,7 +49,7 @@ Each bond is measured by its **intensity level from 1-5**, and it grows by accum
 - Requires 10 cumulative strands.
 - Unlocks:
   1. The character and the bond target can **communicate simple intentions** without needing to speak or verbalize, as long as they can visually see each other (GM adjudicates on what is considered a simple intention).
-  2. If two characters hold **mutual Bond 4**, they may perform **Tandem Limit Breaks** during combat scenes.
+  2. The bond can be invoked for an action roll **after the roll** instead of before the roll.
   3. If two characters hold **mutual Bond 4**, they also gain the **Come Back to Me!** maneuver which can be used on each other during combat scenes.
 
 **Bond 5 - Unbreakable Bond**
@@ -57,9 +57,8 @@ Each bond is measured by its **intensity level from 1-5**, and it grows by accum
 - Requires 15 cumulative strands.
 - Unlocks:
   1. The bond **no longer counts towards the character's Max Bonds**.
-  2. The bond can be invoked for an action roll **after the roll** instead of before the roll.
-  3. The character always knows whether their bond target is alive, and simple intentions can be communicated **at any distance** without needing to see each other.
-  4. Some **Tandem Limit Breaks** require **mutual Bond 5** as a prerequisite.
+  2. The character always knows whether their bond target is alive, and simple intentions can be communicated **at any distance** without needing to see each other.
+  3. If two characters hold **mutual Bond 5**, if either character needs to spend Resolve, they can choose to spend from their Bond target's Resolve pool instead of their own.
 
 ## Earning Strands
 
