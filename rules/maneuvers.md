@@ -17,7 +17,7 @@ Characters can perform the following maneuvers. Archetypes and masteries may gra
 | Use Consumable    | 1        | Spend a consumable point to activate the effects of one consumable. |
 | Narrative Action  | 1        | Make a narrative roll (as required by the GM).               |
 | Hide              | 1        | Become hidden from a target (see [Targeting](targeting.md)). |
-| Cast a Spell      | Variable | Cast a spell (see [Spellcasting](spellcasting.md)).          |
+| Cast a Spell      | Variable | Cast a spell (see [Spell Basics](spell-basics.md)).          |
 | Limit Break       | Free     | **Full-turn**. Perform a Limit Break (see [Limit Breaks](limit-breaks.md)). |
 
 Maneuvers marked as **Full-turn** use up the character's entire turn, and can only be taken if the character has not spent Vigor this turn. The character cannot Surge, or take any additional maneuvers or reactions that cost Vigor until the start of their next turn. Free actions and the free Move can still be taken, since they do not cost Vigor.
