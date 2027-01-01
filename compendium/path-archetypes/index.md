@@ -1,4 +1,4 @@
-# Compendium | Path Archetypes
+# Compendium - Path Archetypes
 
 | Path Archetype            | Ranks | Prerequisites | Mastery Domains    |
 | ------------------------- | ----- | ------------- | ------------------ |
@@ -6,5 +6,4 @@
 | [Channeler](channeler.md) | 3     | INS 2         | Magic, Channeler   |
 | [Scholar](scholar.md)     | 3     | REA 2         | Magic, Scholar     |
 | [Warrior](warrior.md)     | 3     | BODY 2        | Martial, Warrior   |
-
 
