@@ -20,7 +20,7 @@ During downtime, the characters **recover resources**, **rank up** if eligible, 
 
 ## Ranking Up
 
-- The party receives a **bonus +1 merit** if the party's Momentum is greater than or equal to half Max Momentum (minimum 1) when entering downtime (prior to it resetting to 0).
+- The party receives a **bonus +1 merit** if the party's Momentum is greater than or equal to half Max Momentum (min 1) when entering downtime (prior to it resetting to 0).
 - Players can bank all of their earned merits to rank up their characters (see [Character Advancement](character-advancement.md)).
 
 ## Downtime Actions

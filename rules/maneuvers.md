@@ -5,7 +5,7 @@ Characters can perform the following maneuvers. Archetypes and masteries may gra
 | Maneuver          | Vigor    | Description                                                  |
 | ----------------- | -------- | ------------------------------------------------------------ |
 | Move              | Free / 2 | Move a number of spaces up to SPD.                           |
-| Shift             | 2        | Move a number of spaces up to half SPD (minimum 1) without triggering reactive attacks. |
+| Shift             | 2        | Move a number of spaces up to half SPD (min 1) without triggering reactive attacks. |
 | Basic Attack      | 2        | Make one attack with an equipped weapon.                     |
 | Feint             | 2        | Make one attack with a **melee weapon** to bestow the **Vulnerable** condition on the target. |
 | Shove             | 2        | Make one attack with the **Unarmed Attack** weapon to push the target away. |
@@ -35,14 +35,14 @@ Move a number of spaces up to SPD. This movement cannot be broken up and has to 
 [MANEUVER] Shift
 Vigor: 2
 
-Move a number of spaces up to half SPD (minimum 1). This movement cannot be broken up and has to be resolved all at once. Does not trigger reactive attacks.
+Move a number of spaces up to half SPD (min 1). This movement cannot be broken up and has to be resolved all at once. Does not trigger reactive attacks.
 ```
 
 Additional rules for movement:
 
 - If the game is played on a **square map**, diagonal movement costs 1 space, just like horizontal movement. For **hex maps**, every hex costs 1 space.
 - Some spaces may be considered **difficult terrain**, in which case it costs double to move into that space. If a character only has 1 space of movement left, they cannot move into difficult terrain.
-- Characters with the **Hindered** condition have their **SPD reduced by half (minimum 1)**, and they **cannot Shift**.
+- Characters with the **Hindered** condition have their **SPD reduced by half (min 1)**, and they **cannot Shift**.
 - Involuntary movement (like that caused by the **Shove** maneuver) is called **forced movement**, and does not trigger **Forestall** reactions. Forced movement can, however, trigger **Intercept** reactions (shoving an enemy into an ally's reach is a legitimate setup play).
 
 ### Climbing and Swimming
@@ -78,14 +78,14 @@ Make an attack with an equipped weapon.
 [MANEUVER] Feint
 Vigor: 2
 
-Make an attack with a melee weapon. Instead of dealing damage, the target gets the Vulnerable N condition, where N = the number of hits (maximum 3).
+Make an attack with a melee weapon. Instead of dealing damage, the target gets the Vulnerable N condition, where N = the number of hits (max 3).
 ```
 
 ```
 [MANEUVER] Shove
 Vigor: 2
 
-Make an attack with the Unarmed Attack weapon. Instead of dealing damage, push the target up to N spaces away in a straight line, where N = number of hits (maximum 3). This is considered forced movement.
+Make an attack with the Unarmed Attack weapon. Instead of dealing damage, push the target up to N spaces away in a straight line, where N = number of hits (max 3). This is considered forced movement.
 ```
 
 ### Grab
@@ -94,10 +94,10 @@ Make an attack with the Unarmed Attack weapon. Instead of dealing damage, push t
 [MANEUVER] Grab
 Vigor: 2
 
-Make an attack with the Unarmed Attack weapon. Instead of dealing damage, the target gets the Grabbed N condition, where N = number of hits (maximum 3).
+Make an attack with the Unarmed Attack weapon. Instead of dealing damage, the target gets the Grabbed N condition, where N = number of hits (max 3).
 ```
 
-During the attacker's turn, they can reinforce the grab by taking the Grab maneuver again to attempt to add on more stacks of the Grabbed condition (maximum 3).
+During the attacker's turn, they can reinforce the grab by taking the Grab maneuver again to attempt to add on more stacks of the Grabbed condition (max 3).
 
 ## Special Maneuvers
 

@@ -1,6 +1,6 @@
 # Combination Weapons
 
-A combination weapon is two or more weapon parts that share the **Combo** tag and must be equipped together. Each part is a full weapon (with its own weight class, tags, attribute, and damage) and can be used to attack independently. The assembled combination weapon occupies **one fewer gear slot than the sum of its parts (minimum 1)**.
+A combination weapon is two or more weapon parts that share the **Combo** tag and must be equipped together. Each part is a full weapon (with its own weight class, tags, attribute, and damage) and can be used to attack independently. The assembled combination weapon occupies **one fewer gear slot than the sum of its parts (min 1)**.
 
 > [!TIP]
 >
@@ -14,4 +14,4 @@ The individual parts of a combination weapon can be disabled separately.
 
 
 
-This weapon is part of a **combination weapon**, and it must be equipped with its other part(s). Together, the combination weapon costs **one fewer gear slot than the sum of its parts (minimum 1)**.
+This weapon is part of a **combination weapon**, and it must be equipped with its other part(s). Together, the combination weapon costs **one fewer gear slot than the sum of its parts (min 1)**.
