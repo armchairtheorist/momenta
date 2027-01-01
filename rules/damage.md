@@ -2,7 +2,7 @@
 
 ## Damage Types
 
-All attacks have one or more damage types. Damage type interact with the target's **Resistance** and **Weakness**, as well as determine the kind of defense that can be used to mitigate the attack.
+All attacks have one or more damage types. Damage types interact with the target's **Resistance** and **Weakness**, as well as determine the kind of defense that can be used to mitigate the attack.
 
 **Physical Damage Types**
 
@@ -55,8 +55,8 @@ Attacks that only deal Strain are not affected by Resistance and Weakness.
 
 To resolve Resistance and Weakness for attacks that have multiple damage types:
 
-- **Does the target have Resistance to this attack?** Yes if it has Resistance to **all of the attack's damage types**, or if it has universal Resistance (like with the Brace maneuver).
-- **Does the target have Weakness to this attack?** Yes if it has Weakness to **at least one of the attack's damage types**, or if it has universal Weakness (like an attack on the Mark).
+- **Does the target have Resistance to this attack?** Yes if it has Resistance to **all of the attack's damage types**, or if it has universal Resistance (e.g., the Brace reaction).
+- **Does the target have Weakness to this attack?** Yes if it has Weakness to **at least one of the attack's damage types**, or if it has universal Weakness (e.g.,attack on the Mark).
 
 If a target **has both Resistance and Weakness** against an attack, they **cancel out**, and the attack deals normal damage.
 
@@ -68,7 +68,7 @@ If a target **has both Resistance and Weakness** against an attack, they **cance
 >
 > Mira has a flaming longsword that has the following attack tags: **Slashing**, **Piercing**, **Fire**. She attacks a target and rolls 10 damage.
 >
-> - If the target **Braces**, the target gains Resistance to the full attack, and take 5 damage.
+> - If the target **Braces**, the target gains Resistance to the full attack, and takes 5 damage.
 > - If the target has **Resistance (Slashing)** and **Resistance (Fire)**, they still take 10 damage, since Piercing is not resisted.
 > - If the target has **Weakness (Fire)**, they take 20 damage, since they are weak against at least one of the damage types.
 > - If the target has **Weakness (Fire)** and **Weakness (Piercing)**, they still only take 20 damage, since Weakness (and Resistance) does not stack.
