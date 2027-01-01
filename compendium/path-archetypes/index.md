@@ -1,5 +1,10 @@
-# CrossCut — Path Archetypes Compendium
+# Compendium | Path Archetypes
 
-*CrossCut* is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This compendium contains the path archetype stat blocks. It is intended to be used with the **CrossCut Core Rules** (see **Archetypes**).
+| Path Archetype            | Ranks | Prerequisites | Mastery Domains    |
+| ------------------------- | ----- | ------------- | ------------------ |
+| [Barbarian](barbarian.md) | 3     | POW 2         | Martial, Barbarian |
+| [Channeler](channeler.md) | 3     | INS 2         | Magic, Channeler   |
+| [Scholar](scholar.md)     | 3     | REA 2         | Magic, Scholar     |
+| [Warrior](warrior.md)     | 3     | BODY 2        | Martial, Warrior   |
 
-All of the compendium examples are a *sample of the design space*, and not to be considered an exhaustive list.
+
