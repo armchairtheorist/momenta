@@ -1,5 +1,8 @@
-# CrossCut — Ancestry Archetypes Compendium
+# Compendium: Ancestry Archetypes
 
-*CrossCut* is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This compendium contains the ancestry archetype stat blocks. It is intended to be used with the **CrossCut Core Rules** (see **Archetypes**).
-
-All of the compendium examples are a *sample of the design space*, and not to be considered an exhaustive list.
+| Ancestry Archetype      | SIZE | SPD  | SEN  | Mastery Domains     |
+| ----------------------- | ---- | ---- | ---- | ------------------- |
+| [Dwarf](dwarf.md)       | 1M   | 4    | 12   | General, Dwarf      |
+| [Elf](elf.md)           | 1M   | 6    | 15   | General, Elf        |
+| [Half-Elf](half-elf.md) | 1M   | 5    | 10   | General, Elf, Human |
+| [Human](human.md)       | 1M   | 5    | 10   | General, Human      |
