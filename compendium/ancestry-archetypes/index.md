@@ -1,4 +1,4 @@
-# Compendium - Ancestry Archetypes
+# Ancestry Archetypes
 
 | Ancestry Archetype      | Ranks | SIZE | SPD  | SEN  | Mastery Domains     |
 | ----------------------- | ----- | ---- | ---- | ---- | ------------------- |

@@ -1,10 +1,4 @@
-# CrossCut — Limit Breaks Compendium
-
-*CrossCut* is a tactical, cinematic fantasy TTRPG built around modular archetypes and slottable masteries. This compendium contains the Limit Breaks stat blocks. It is intended to be used with the **CrossCut Core Rules**.
-
-All of the compendium examples are a *sample of the design space*, and not to be considered an exhaustive list.
-
-
+# Limit Breaks
 
 ## General Limit Breaks
 
@@ -55,9 +49,3 @@ Prerequisite: SOUL 2
 
 Effect: For every ally within SEN spaces: Each ally may take a free Move or Shift maneuver, and may then immediately make one Basic Attack by paying its Vigor cost. An ally without enough Vigor may still make the attack, but immediately gains the Exhausted condition.
 ```
-
-
-
-## Archetype Limit Breaks
-
-Archetype Limit Breaks are listed on each archetype's own compendium page.

@@ -1,4 +1,4 @@
-# Maya — Human, Damage Caster
+# Maya
 
 | Concept Line                                                 |
 | ------------------------------------------------------------ |

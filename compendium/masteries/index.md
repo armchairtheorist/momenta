@@ -1,4 +1,4 @@
-# Compendium - Masteries
+# Masteries
 
 | Mastery Domain        | Number of Masteries |
 | --------------------- | ------------------- |

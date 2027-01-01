@@ -1,7 +1,5 @@
 # Weapons
 
-Weapons occupy gear slots by **weight class** and carry **tags**; both are defined in the core rules (see **Equipment** and **Appendix A · Tags**).
-
 
 
 ## Unarmed Attack

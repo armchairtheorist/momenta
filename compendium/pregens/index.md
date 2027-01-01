@@ -1,4 +1,4 @@
-# Compendium - Pre-Generated Characters
+# Pre-Generated Characters
 
 | Tier   | CR   | Name            | Archetypes                  |
 | ------ | ---- | --------------- | --------------------------- |

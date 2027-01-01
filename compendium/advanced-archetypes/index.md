@@ -1,4 +1,4 @@
-# Compendium - Advanced Archetypes
+# Advanced Archetypes
 
 | Advanced Archetype | Ranks | Prerequisites | Mastery Domains |
 | ------------------ | ----- | ------------- | --------------- |

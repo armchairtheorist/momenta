@@ -1,4 +1,4 @@
-# Compendium - Path Archetypes
+# Path Archetypes
 
 | Path Archetype            | Ranks | Prerequisites | Mastery Domains    |
 | ------------------------- | ----- | ------------- | ------------------ |

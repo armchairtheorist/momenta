@@ -1,4 +1,4 @@
-# Mira — Half-Elf, Agile Skirmisher Warrior
+# Mira
 
 | Concept Line                                                 |
 | ------------------------------------------------------------ |
