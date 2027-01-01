@@ -2,7 +2,7 @@
 
 ## Damage Types
 
-All attacks have one or more damage types. The damage type interact with the target's **Resistance** and **Weakness**, as well as determine the kind of defense that can be used to mitigate the attack.
+All attacks have one or more damage types. Damage type interact with the target's **Resistance** and **Weakness**, as well as determine the kind of defense that can be used to mitigate the attack.
 
 **Physical Damage Types**
 
@@ -37,26 +37,28 @@ Treat weapons or attacks with no specified damage type as **Crushing** by defaul
 
 Resistance and Weakness modify the amount of damage that a target may take from an attack:
 
-- If a target has **Resistance** against an attack, damage is **halved** (minimum 0) before applying to Guard and Vitality.
+- If a target has **Resistance** against an attack, damage is **halved** before applying to Guard and Vitality.
 - If a target has **Weakness** against an attack, damage is **doubled** before applying to Guard and Vitality.
 
-Resistance and Weakness can apply universally to all damage types (like **Brace** or **attacks on Mark**), or they can be typed to specific damage types, like **Resistance (Crushing)** or **Weakness (Fire**).
+Resistance and Weakness can either be applied universally, or they can be typed to specific damage types, like **Resistance (Crushing)** or **Weakness (Fire)**.
 
 > [!IMPORTANT]
 >
 > - A target can have **Resistance (Physical) or Weakness (Physical)**, which covers any of the physical damage types.
 > - A target can have **Resistance (Energy) or Weakness (Energy)**, which covers any of the energy damage types.
 
+Multiple sources of Resistance do not stack, and neither do multiple sources of Weakness.
+
 Attacks that only deal Strain are not affected by Resistance and Weakness.
 
 ## Multiple Damage Types
 
-To resolve Resistance and Weakness for attacks that have multiple damage types, follow the simple rule:
+To resolve Resistance and Weakness for attacks that have multiple damage types:
 
-**Always resolve in a way that is the most disadvantageous to the target**.
+- **Does the target have Resistance to this attack?** Yes if it has Resistance to **all of the attack's damage types**, or if it has universal Resistance (like with the Brace maneuver).
+- **Does the target have Weakness to this attack?** Yes if it has Weakness to **at least one of the attack's damage types**, or if it has universal Weakness (like an attack on the Mark).
 
-- **Resistance** - The target has Resistance to an attack only if they have Resistance to **all of the attack's damage types**.
-- **Weakness** - The target has Weakness to an attack if they have Weakness to **at least on of the attack's damage types**.
+If a target **has both Resistance and Weakness** against an attack, they **cancel out**, and the attack deals normal damage.
 
 > [!NOTE]
 >
@@ -66,6 +68,8 @@ To resolve Resistance and Weakness for attacks that have multiple damage types, 
 >
 > Mira has a flaming longsword that has the following attack tags: **Slashing**, **Piercing**, **Fire**. She attacks a target and rolls 10 damage.
 >
-> - If the target **Brace**, the target gains Resistance to the full attack, and take 5 damage.
-> - If the target has **Resistance (Slashing)** and **Resistance (Fire)**, they still take the full 10 damage, since Piercing is not resisted.
+> - If the target **Braces**, the target gains Resistance to the full attack, and take 5 damage.
+> - If the target has **Resistance (Slashing)** and **Resistance (Fire)**, they still take 10 damage, since Piercing is not resisted.
 > - If the target has **Weakness (Fire)**, they take 20 damage, since they are weak against at least one of the damage types.
+> - If the target has **Weakness (Fire)** and **Weakness (Piercing)**, they still only take 20 damage, since Weakness (and Resistance) does not stack.
+> - If the target has **Weakness (Fire)** and also **Braces**, the Resistance and Weakness cancel out, and they take 10 damage.
