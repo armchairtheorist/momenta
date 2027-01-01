@@ -189,6 +189,20 @@ def patch_toc(script):
 CALLOUT_TITLES = {"Note": "Design Note", "Tip": "Example"}
 
 
+def title_from_heading(page):
+    """The browser tab title follows the page's own H1, not its sidebar label.
+
+    mdBook titles a page "<sidebar label> - <book title>". A page whose heading says more
+    than its sidebar entry ("Compendium | Ancestry Archetypes") gets the heading instead.
+    """
+    h1 = re.search(r"<main>.*?<h1[^>]*>(.*?)</h1>", page, flags=re.S)   # not the menu bar's own <h1>
+    if not h1:
+        return page
+    heading = re.sub(r"<[^>]+>", "", h1.group(1)).strip()
+    return re.sub(r"<title>.*? - ([^<]*)</title>",
+                  lambda m: f"<title>{heading} - {m.group(1)}</title>", page, count=1, flags=re.S)
+
+
 def build(label, tag, footer, local):
     src, first_chapter, first_compendium = stage(label, tag)
     out = os.path.join(OUT, label)
@@ -204,6 +218,8 @@ def build(label, tag, footer, local):
             if name.endswith(".html"):
                 page = open(path, encoding="utf-8").read()
                 page = page.replace("</main>", foot + "</main>")
+                if name != "404.html":
+                    page = title_from_heading(page)
                 for old, new in CALLOUT_TITLES.items():
                     page = page.replace(f"</svg>{old}</p>", f"</svg>{new}</p>")
                 if not local:
