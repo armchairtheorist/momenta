@@ -1,6 +1,6 @@
 # Attributes and Aspects
 
-Characters have **six attributes**, each representing a different raw ability. Attribute values are whole numbers (minimum 0) that range from 0 to 6, with 7+ possible for legendary characters.
+Characters have **six attributes**, each representing a different raw ability. Attribute values are whole numbers (min 0) that range from 0 to 6, with 7+ possible for legendary characters.
 
 **POW (Power)**
 

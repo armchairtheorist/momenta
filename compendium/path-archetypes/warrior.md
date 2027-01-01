@@ -23,7 +23,7 @@
 > - **Bonuses:** +1 Max Vitality, +1 Max Guard
 > - **Abilities:**
 >   - **Veteran's Edge** - When you take the Brace reaction, you may pay **+1 Vigor** to gain **Impaired 1** instead of becoming Broken. You can do this as many times as you want as long as you have the Vigor to pay for it.
->   - **Endless Endurance** - When you spend your Resolve to heal a Wound or Burden, reduce its cost by 1 (minimum 1).
+>   - **Endless Endurance** - When you spend your Resolve to heal a Wound or Burden, reduce its cost by 1 (min 1).
 
 ## Warrior Masteries
 

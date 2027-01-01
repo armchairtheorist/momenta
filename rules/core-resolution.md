@@ -49,7 +49,7 @@ To resolve an opposition roll:
 
 - Roll the opposition roll first, and count the number of hits.
 - Roll the action roll next, and count the number of hits.
-- Subtract the opposition roll's hits from the action roll's hits (minimum 0).
+- Subtract the opposition roll's hits from the action roll's hits (min 0).
 
 A strong opposition roll can negate an action roll by zeroing out all its hits.
 

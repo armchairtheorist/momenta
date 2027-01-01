@@ -5,7 +5,7 @@ To make an attack roll:
 1. Determine the attack dice pool size, based on the **attribute** used for the attack, and applying any **modifiers** as required.
    - **For weapons**, the attribute used is either POW or AGI, depending on the weapon.
    - **For other attacks**, other attributes may be used.
-2. Roll the attack roll and count the number of hits. If the attack is opposed by a reactive defense (e.g., Dodge), the defender will roll, and their number of hits will be deducted from the attacker's number of hits (minimum 0).
+2. Roll the attack roll and count the number of hits. If the attack is opposed by a reactive defense (e.g., Dodge), the defender will roll, and their number of hits will be deducted from the attacker's number of hits (min 0).
 3. Determine the damage from the attack or weapon stat block based on the resulting number of hits.
 
 > [!TIP]
@@ -57,7 +57,7 @@ Attacks that affect an area (including spells) usually will have the **Imprecise
 
 ## Improvised Weapons
 
-If the combat scene requires the character to use an improvised weapon, the GM will choose an existing weapon as a template that best matches the nature of the improvised weapon. Improvised weapons behave exactly like the chosen weapon template, but it **deals half damage** (minimum 1).
+If the combat scene requires the character to use an improvised weapon, the GM will choose an existing weapon as a template that best matches the nature of the improvised weapon. Improvised weapons behave exactly like the chosen weapon template, but it **deals half damage** (min 1).
 
 A character can at most be using/holding one improvised weapon at a time (doesn't take up gear slots).
 

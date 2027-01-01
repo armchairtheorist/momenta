@@ -89,7 +89,7 @@ When the Defeated condition is removed, your Vitality is restored to 1, and you 
 Stackable: no
 Clears: action roll (POW)
 
-Refresh only half your Vigor at the beginning of each turn (minimum 1).
+Refresh only half your Vigor at the beginning of each turn (min 1).
 ```
 
 ```
@@ -128,7 +128,7 @@ The Grabbed condition ends when any of the following happens:
 Stackable: no
 Clears: action roll (POW or AGI)
 
-Your SPD is halved (minimum 1). You cannot take the Shift maneuver, or take the Dodge reaction.
+Your SPD is halved (min 1). You cannot take the Shift maneuver, or take the Dodge reaction.
 ```
 
 ```

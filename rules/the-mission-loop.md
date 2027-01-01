@@ -9,7 +9,7 @@ The GM frames each mission as a **mission arc** - a set of objectives the party 
 - One or more **main mission objective** - This is the spine of the mission, and usually directly references and advances the campaign plotline.
 - A number of optional **side mission objectives** - These are optional objectives that can be pursued by the players, but is not critical for the mission's success.
 - An optional **mission clock**, measured in **beats** - A beat is an abstract unit of mission progress, and is not intended to represent a fixed duration of time, like a calendar day. The clock indicates the total number of beats available before the situation turns for the worse.
-- A **minimum beat cost** per objective - If the mission clock is in play, then pursuing each objective will cost a certain number of beats as determined by the GM (minimum 1).
+- A **minimum beat cost** per objective - If the mission clock is in play, then pursuing each objective will cost a certain number of beats as determined by the GM (min 1).
 - A **merit** reward per objective, paid on completion.
 
 > [!TIP]
