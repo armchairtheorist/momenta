@@ -40,7 +40,7 @@
 
 | Limit Breaks    | Effect                                                       |
 | --------------- | ------------------------------------------------------------ |
-| Deadeye Requiem | Make one attack with an equipped ranged weapon with a +2d bonus. The attack ignores cover and all attack roll penalties, including distance, visibility, and hit-location targeting penalties. You cannot target a Hidden creature. |
+| Deadeye Requiem | Make one attack with an equipped ranged weapon with a +2d bonus. The attack ignores cover and all attack roll penalties, including distance, visibility, and hit-location targeting penalties. You cannot target a Hidden character. |
 
 | Weapon                 | Tags                                                       | Dice      | Effect                                                | Notes                                                        |
 | ---------------------- | ---------------------------------------------------------- | --------- | ----------------------------------------------------- | ------------------------------------------------------------ |
@@ -60,13 +60,13 @@
 | Other Reactions | Vigor Cost | Trigger                                                      | Notes                                                        |
 | --------------- | ---------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Counterattack   | 2          | When you are targeted by a **melee attack**.                 | Resolve your attack first, then take the triggering damage in full. |
-| Intercept       | 2          | A combatant out of reach of one of your equipped **melee weapons** moves into reach during their movement. | Interrupts, then target can finish moving.                   |
-| Forestall       | 2          | A combatant within reach of your Reflexive melee weapon attempts to move (not forced movement). | Interrupts, then target can finish moving.                   |
+| Intercept       | 2          | A character out of reach of one of your equipped **melee weapons** moves into reach during their movement. | Interrupts, then target can finish moving.                   |
+| Forestall       | 2          | A character within reach of your Reflexive melee weapon attempts to move (not forced movement). | Interrupts, then target can finish moving.                   |
 | Brace           | Free       | When you are about to take damage from an attack.            | Gain resistance to the attack; you become Broken.            |
 
 | Abilities                                                    |
 | ------------------------------------------------------------ |
-| **Overwatch** (Vigor 1) maneuver:<br />Declare a **Cone 5** area originating from your square as your Overwatch zone, persisting until the start of your next turn. When an enemy moves into the zone from outside it, you may make a **ranged Basic Attack** against them as a reaction (2 Vigor per reactive attack; ranged weapon required). Each enemy can be attacked this way at most once before the start of your next turn, no matter how many times they re-enter. When you are in Overwatch, you cannot **Move** or **Shift**.<br /><br />**Visualization**:<br />After rolling an attack, you may take **2 Strain** to re-roll. You must keep the re-roll. All modifiers that applied to the original roll apply equally to the re-roll. |
+| **Overwatch** (Vigor 1) maneuver:<br />Declare a **Cone 5** area originating from your space as your Overwatch zone, persisting until the start of your next turn. When an enemy moves into the zone from outside it, you may make a **ranged Basic Attack** against them as a reaction (2 Vigor per reactive attack; ranged weapon required). Each enemy can be attacked this way at most once before the start of your next turn, no matter how many times they re-enter. When you are in Overwatch, you cannot **Move** or **Shift**.<br /><br />**Visualization**:<br />After rolling an attack, you may take **2 Strain** to re-roll. You must keep the re-roll. All modifiers that applied to the original roll apply equally to the re-roll. |
 
 | Threads (3)                                             | Bonds (3)                                                    |
 | ------------------------------------------------------- | ------------------------------------------------------------ |

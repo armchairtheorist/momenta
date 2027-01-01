@@ -13,7 +13,7 @@ Effect: +1d to action rolls that apply to situations where navigation or trackin
 [RELIC] Spider-Grip Gloves
 Description: Supple leather gloves stitched with a faint, tacky resin that never seems to wear away.
 
-Effect: When climbing in combat, the wearer is considered as having the Athlete mastery. In addition, while climbing, every square is not treated as difficult terrain, but as normal terrain instead.
+Effect: When climbing in combat, the wearer is considered as having the Athlete mastery. In addition, while climbing, every space is not treated as difficult terrain, but as normal terrain instead.
 ```
 
 ```

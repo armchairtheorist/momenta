@@ -14,7 +14,7 @@ Mend has two effect ladders - one for Vitality and one for Strain. The Resonance
 
 Effect (Vitality):
 - 0s: Target gains +5 Guard. Caster takes Strain from grazing.
-- 1s: Target recovers Vitality equal to half their maximum.
+- 1s: Target recovers Vitality equal to half their Max Vitality.
       Caster or target spends 1 Resolve (caster's choice).
 - 2s: Target recovers Vitality to full.
       Caster or target spends 1 Resolve (caster's choice).

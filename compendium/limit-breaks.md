@@ -28,7 +28,7 @@ Effect: Make one melee weapon attack against every enemy within your weapon's me
 [LIMIT BREAK] Deadeye Requiem
 Prerequisite: BODY 2
 
-Effect: Make one attack with an equipped ranged weapon with a +2d bonus. The attack ignores cover and all attack roll penalties, including distance, visibility, and hit-location targeting penalties. You cannot target a Hidden creature.
+Effect: Make one attack with an equipped ranged weapon with a +2d bonus. The attack ignores cover and all attack roll penalties, including distance, visibility, and hit-location targeting penalties. You cannot target a Hidden character.
 ```
 
 ```
@@ -37,17 +37,17 @@ Prerequisite: MIND 2
 
 Effect: Cast one spell. Its total Vigor cost is 0, including up to 4 Vigor of spell-shaping upgrades for free. The spellcasting roll gains a +2d bonus (area shaping roll penalties still apply). Grazing with this spell causes no Strain.
 
-Because a Limit Break is a full-turn maneuver, free maneuvers that accompany casting (e.g., Push the Craft) cannot be used.
+Because a Limit Break is a full-turn maneuver, free actions that accompany casting (e.g., Push the Craft) cannot be used.
 ```
 
 ```
 [LIMIT BREAK] Undying Vow
 Prerequisite: MIND 2
 
-Effect: Every non-Defeated ally within SEN squares (including yourself) restores Vitality equal to half their Max Vitality at no Resolve cost, then chooses one of the following:
+Effect: Every non-Defeated ally within SEN spaces (including yourself) restores Vitality equal to half their Max Vitality at no Resolve cost, then chooses one of the following:
 
 - Clear Strain equal to half their Max Strain; or
-- Clear one condition on themselves that is auto-clear or roll-to-clear; or
+- Clear one condition on themselves that is cleared automatically or via an action roll; or
 - Clear either the Faltering or Unraveling condition
 ```
 
@@ -55,14 +55,14 @@ Effect: Every non-Defeated ally within SEN squares (including yourself) restores
 [LIMIT BREAK] Bulwark Unbreakable
 Prerequisite: SOUL 2
 
-Effect: Gain +20 Guard (this can result in Over-Guard). Until the start of your next turn, you are immune to forced movement. Every enemy within 5 squares gains the Provoked condition with you as the source.
+Effect: Gain +20 Guard (this can result in Over-Guard). Until the start of your next turn, you are immune to forced movement. Every enemy within 5 spaces gains the Provoked condition with you as the source.
 ```
 
 ```
 [LIMIT BREAK] Golden Hour
 Prerequisite: SOUL 2
 
-Effect: For every ally within SEN squares: Each ally may take a free Move or Shift maneuver, and may then immediately make one Basic Attack by paying its Vigor cost. An ally without enough Vigor may still make the attack, but immediately gains the Exhausted condition.
+Effect: For every ally within SEN spaces: Each ally may take a free Move or Shift maneuver, and may then immediately make one Basic Attack by paying its Vigor cost. An ally without enough Vigor may still make the attack, but immediately gains the Exhausted condition.
 ```
 
 

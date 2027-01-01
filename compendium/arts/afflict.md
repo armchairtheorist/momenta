@@ -17,7 +17,7 @@ Effect:
 - 3+: 3 stacks of [Resonance-defined condition].
 - OF: +2 damage / hit
 
-While an Afflict spell is still active on the target, if the condition inflicted on a target is reduced (either through auto-clear or roll-to-clear) - for each stack removed, the caster may take 1 Strain to restore it.
+While an Afflict spell is still active on the target, if the condition inflicted on a target is reduced (either automatically or via an action roll) - for each stack removed, the caster may take 1 Strain to restore it.
 
 If the [Resonance-defined condition] is non-stackable, the condition will just be applied at 1+ hits.
 

@@ -23,7 +23,7 @@
 ```
 [MANEUVER] Detect Magic (Vigor 2)
 
-Effect: Make a REA action roll to sense magic within SEN squares.
+Effect: Make a REA action roll to sense magic within SEN spaces.
 - 0s: Sense the presence of magic, if any exists within range.
 - 1s: Sense the Resonance and Art of detected magic, but ONLY for Resonances and Arts you yourself know.
 - 2+: Sense the Resonance and Art of any detected magic.
@@ -40,5 +40,5 @@ Effect: Make a REA action roll to sense magic within SEN squares.
 
 | Domain  | Mastery       | Type | Slots | Effect                                                       |
 | ------- | ------------- | ---- | ----- | ------------------------------------------------------------ |
-| Scholar | Analyze       | MIND | 1     | Gain the **Analyze** maneuver (Vigor 2):<br />Target a creature in line of sight and make a **REA action roll**:<br />0-1s: Learn the target's Max Vitality + Wound slots, OR its Max Strain + Burden slots (your choice).<br />2s: Learn both of the above.<br />3+: Both of the above, plus one notable feature (a resistance, a weakness, a Signature attack, etc. — GM picks the most useful). You may re-Analyze a target to attempt a higher band; pay the Vigor cost each attempt. |
-| Scholar | Arcane Shield | MIND | 1     | Gain the **Arcane Shield** reaction (Vigor 1):<br />Trigger: another creature targets you with an attack (declared before the attacker rolls). Effect: gain **resistance** to the triggering attack. You take **2 Strain**. |
+| Scholar | Analyze       | MIND | 1     | Gain the **Analyze** maneuver (Vigor 2):<br />Target a character in line of sight and make a **REA action roll**:<br />0-1s: Learn the target's Max Vitality + Wound slots, OR its Max Strain + Burden slots (your choice).<br />2s: Learn both of the above.<br />3+: Both of the above, plus one notable feature (a resistance, a weakness, a Signature attack, etc. — GM picks the most useful). You may re-Analyze a target to attempt a higher band; pay the Vigor cost each attempt. |
+| Scholar | Arcane Shield | MIND | 1     | Gain the **Arcane Shield** reaction (Vigor 1):<br />Trigger: another character targets you with an attack (declared before the attacker rolls). Effect: gain **Resistance** to the triggering attack. You take **2 Strain**. |

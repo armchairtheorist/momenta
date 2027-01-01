@@ -43,16 +43,16 @@ Regular is not a valid template (since the baseline stat blocks should already b
 | Wound / Burden slots      | none                      | none        | 1 / 1        | 2 / 2        | 3 / 3          |
 | Action rolls              | no roll; always 1 hit     | -           | -            | -            | -              |
 | Patterns on action rolls  | no                        | no          | no           | yes          | yes            |
-| Auto-clear conditions     | -                         | -           | -            | -            | auto clear all |
-| Roll-to-clear conditions  | always fail               | always fail | auto clear 1 | auto clear 1 | auto clear all |
+| Auto conditions           | -                         | -           | -            | -            | clear all      |
+| Action roll conditions    | always fail               | always fail | clear 1      | clear 1      | clear all      |
 | Persistent conditions     | -                         | -           | -            | -            | -              |
 | Challenge class abilities | -                         | -           | 1            | 2            | 4              |
 
 **Special rule:** Grunts are usually fielded in squads. As such, in order to speed up gameplay, up to **4 Grunts may take their turns consecutively** (they are treated as a single turn from the enemy side in the turn order).
 
-**Conditions by challenge class.** Auto-clear conditions behave normally for every class unless the table says otherwise. **Elites and Champions** do not roll to clear: at the end of each of their turns they shed 1 stack of each roll-to-clear condition (and auto-clear conditions shed as normal). A **Nemesis** removes all stacks of every auto-clear and roll-to-clear condition at the end of each of its turns. **Persistent conditions — such as Vulnerable — are never shed this way**; they end only by their own rules. End-of-turn effects (such as Wracked damage) resolve *before* shedding.
+**Conditions by challenge class.** Conditions that are cleared automatically behave normally for every class unless the table says otherwise. **Elites and Champions** do not roll to clear: at the end of each of their turns they shed 1 stack of each condition that is cleared via an action roll (and conditions that are cleared automatically shed as normal). A **Nemesis** removes all stacks of every condition that is cleared automatically or via an action roll at the end of each of its turns. **Persistent conditions — such as Vulnerable — are never shed this way**; they end only by their own rules. End-of-turn effects (such as Wracked damage) resolve *before* shedding.
 
-**Regulars never clear roll-to-clear conditions on their own.** Hindered, Grabbed, Slowed and the like stick to the rank-and-file until removed by other means (separation, an ally's help, the end of combat). This is deliberate: control is strongest against the many and weakest against the few.
+**Regulars never clear conditions that need an action roll on their own.** Hindered, Grabbed, Slowed and the like stick to the rank-and-file until removed by other means (separation, an ally's help, the end of combat). This is deliberate: control is strongest against the many and weakest against the few.
 
 
 
@@ -74,7 +74,7 @@ Apply adjustments to each baseline enemy stat block based on the current tier of
 | Ability               | Minimum Challenge Class | Effect                                                       |
 | --------------------- | ----------------------- | ------------------------------------------------------------ |
 | Armored               | Elite                   | Novice: **+2 Max Guard**<br />Seasoned: **+4 Max Guard<br />**Veteran: **+6 Max Guard**<br />Paragon: **+8 Max Guard** |
-| Commander             | Elite                   | Allies within **SEN / 2 squares** receive **+1d bonus** to action rolls |
+| Commander             | Elite                   | Allies within **SEN / 2 spaces** receive **+1d bonus** to action rolls |
 | Dreadful Aspect       | Elite                   | First time a character sees the enemy, they gain the **Frightened** condition |
 | Battle Ready          | Elite                   | Immune to **Surprised** condition                            |
 | Sprightly             | Elite                   | **+2 SPD**                                                   |
@@ -101,10 +101,10 @@ Enemies may have tags that indicate the type of enemy they are. Certain player a
 
 Unlike player characters, not all enemies will have the standard Mass/Edge/Mark hit locations. Most Humanoid foes will, but some exotic monsters and creatures may not have an Edge, or a Mark, or may have multiples of each. Every creature will define in its stat block the valid hit locations for that particular creature, as well as what happens when a damage dealing attack scores 1+ hits against that location, or a Wound to that location.
 
-Creatures with no Wound slots (usually Regular enemies) can ignore the Wound Effect hit location column, but it is still included in the stat block just in case the GM wants to apply a challenge class template to the enemy to give it additional Wound slots.
+Characters with no Wound slots (usually Regular enemies) can ignore the Wound Effect hit location column, but it is still included in the stat block just in case the GM wants to apply a challenge class template to the enemy to give it additional Wound slots.
 
-By default, if there is no special Wound Effect listed, then the creature gains the **Impaired N** condition, where N = number of Wound slots now filled (including this Wound). If a Wound Effect is specified, then they suffer the listed effect instead, and does not get the Impaired condition. Enemies never roll on the Wound or Burden consequence tables; they use their listed effects, or the Impaired N default.
+By default, if there is no special Wound Effect listed, then the character gains the **Impaired N** condition, where N = number of Wound slots now filled (including this Wound). If a Wound Effect is specified, then they suffer the listed effect instead, and does not get the Impaired condition. Enemies never roll on the Wound or Burden consequence tables; they use their listed effects, or the Impaired N default.
 
-Similarly for Burdens, all creatures who receive a Burden will gain the **Impaired N** condition, where N = number of Burden slots now filled (including this Burden). There are no Afflictions for enemies (since enemy behavior is always under the GM control anyway).
+Similarly for Burdens, all characters who receive a Burden will gain the **Impaired N** condition, where N = number of Burden slots now filled (including this Burden). There are no Afflictions for enemies (since enemy behavior is always under the GM control anyway).
 
 **Calling shots.** By default, enemies attack **Mass**. An enemy calls Edge or Mark shots only if its stat block says so, via a **Precise** line in its Tactics / Behavior entry naming which location it favors and when. Grunts never call shots.

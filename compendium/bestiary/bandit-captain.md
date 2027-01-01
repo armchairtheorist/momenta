@@ -11,12 +11,12 @@
 | Maneuver                                                     | Roll | Effect                   |
 | ------------------------------------------------------------ | ---- | ------------------------ |
 | Longsword (Slashing, Melee 1)                                | 4d6  | Damage: 3 / 8 / 15 / 22  |
-| **Executioner's Swing** (Telegraphed, Slashing, Melee 1)<br />Lock: Target one creature within range<br />Resolve: Start of next turn | 4d6  | Damage: 6 / 14 / 24 / 34 |
+| **Executioner's Swing** (Telegraphed, Slashing, Melee 1)<br />Lock: Target one character within range<br />Resolve: Start of next turn | 4d6  | Damage: 6 / 14 / 24 / 34 |
 | Unarmed Attack (Crushing, Melee 1)                           | 4d6  | Damage: 1 / 3 / 6 / 9    |
 
 | Abilities                                                    |
 | ------------------------------------------------------------ |
-| **Parry** (scripted defense, 1/round): oppose one melee attack against the Captain with **3d6**.<br />**Commander** (challenge class ability): allies within SEN/2 (5) squares receive **+1d** on action rolls.<br />Sheds 1 stack of each auto-clear and roll-to-clear condition at end of turn (persistent conditions unaffected). |
+| **Parry** (scripted defense, 1/round): oppose one melee attack against the Captain with **3d6**.<br />**Commander** (challenge class ability): allies within SEN/2 (5) spaces receive **+1d** on action rolls.<br />Sheds 1 stack of each condition that is cleared automatically or via an action roll at end of turn (persistent conditions unaffected). |
 
 | Hit Locations (Targeting Penalty) | 1+ Hit Effect           | Wound Effect                                                 |
 | --------------------------------- | ----------------------- | ------------------------------------------------------------ |
@@ -26,4 +26,4 @@
 
 | Tactics / Behavior                                           |
 | ------------------------------------------------------------ |
-| Duels the strongest-looking PC and orders the pack — fights alongside Thugs, whom his Commander aura sharpens.<br />**Precise:** calls **Edge** against the party's most dangerous melee combatant, then sends the thugs at the Hindered target (no Dodge, +1d incoming). |
+| Duels the strongest-looking PC and orders the pack — fights alongside Thugs, whom his Commander aura sharpens.<br />**Precise:** calls **Edge** against the party's most dangerous melee character, then sends the thugs at the Hindered target (no Dodge, +1d incoming). |

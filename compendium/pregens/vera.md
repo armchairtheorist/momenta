@@ -33,7 +33,7 @@
 | Channeler | 1    | **Spellcasting** - You may perform the **Cast a Spell** maneuver, using **INS** as the spellcasting attribute. |
 | Channeler | 1    | **Starting Repertoire** - 3 bonus mastery slots (shown below), retrainable during downtime. |
 | Channeler | 1    | **Spell Focus** - Casting without a spell focus equipped incurs **-1d** on the spellcasting roll. |
-| Channeler | 2    | **Patron's Aura** - An aura of divine protection covering all squares **within 5** of you. Enables the **Helping Hand** reaction. |
+| Channeler | 2    | **Patron's Aura** - An aura of divine protection covering all spaces **within 5** of you. Enables the **Helping Hand** reaction. |
 | Channeler | 2    | **Patron's Will** - When you cast a spell, you may **bypass the spellcasting roll** and declare hits at **2 Strain per hit**. No modifiers of any kind apply. Declare before rolling and before any opposed rolls resolve. |
 
 | Body mastery slots (1) | Mind mastery slots (3)                              | Soul mastery slots (0) | Wildcard slot (1) | Repertoire slots (3)                       |
@@ -42,7 +42,7 @@
 
 | Limit Breaks | Effect                                                       |
 | ------------ | ------------------------------------------------------------ |
-| Undying Vow  | Every ally within SEN squares (including yourself) restores Vitality equal to half their Max Vitality at no Resolve cost, then chooses one of the following:<br/><br/>- Clear Strain equal to half their Max Strain; or<br/>- Clear one condition on themselves that is auto-clear or roll-to-clear. |
+| Undying Vow  | Every ally within SEN spaces (including yourself) restores Vitality equal to half their Max Vitality at no Resolve cost, then chooses one of the following:<br/><br/>- Clear Strain equal to half their Max Strain; or<br/>- Clear one condition on themselves that is cleared automatically or via an action roll. |
 
 | Weapon         | Tags                                        | Dice      | Effect                                               | Notes |
 | -------------- | ------------------------------------------- | --------- | ---------------------------------------------------- | ----- |
@@ -70,7 +70,7 @@ Spell-shaping (pay extra Vigor when casting): Range +1 step per +1 Vigor (Touch 
 
 | Other Reactions | Vigor Cost              | Trigger                                                      | Notes                                                        |
 | --------------- | ----------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| Helping Hand    | The Mend's Vigor cost   | An ally within your Patron's Aura (5 squares) is targeted by an attack. | Cast **Mend** on them; it resolves **before** the attack's damage. Pay range shaping to reach them (Touch base). |
+| Helping Hand    | The Mend's Vigor cost   | An ally within your Patron's Aura (5 spaces) is targeted by an attack. | Cast **Mend** on them; it resolves **before** the attack's damage. Pay range shaping to reach them (Touch base). |
 | Brace           | Free                    | When you are about to take damage from an attack.            | Gain resistance to the attack; you become Broken.            |
 
 | Abilities                                                    |

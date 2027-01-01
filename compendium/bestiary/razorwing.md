@@ -10,17 +10,17 @@
 
 | Maneuver                          | Roll | Effect                                                       |
 | --------------------------------- | ---- | ------------------------------------------------------------ |
-| Diving Talons (Slashing, Melee 1) | 3d6  | Damage: 2 / 6 / 11 / 17<br />**+2 damage** if it Moved 3+ squares straight toward the target this turn. |
+| Diving Talons (Slashing, Melee 1) | 3d6  | Damage: 2 / 6 / 11 / 17<br />**+2 damage** if it Moved 3+ spaces straight toward the target this turn. |
 | Unarmed Attack (Crushing, Melee 1) | 3d6 | Damage: 1 / 3 / 6 / 9                                        |
 
 | Abilities                                                    |
 | ------------------------------------------------------------ |
-| **Flight**: moves over creatures and obstacles; ignores ground-based difficult terrain. |
+| **Flight**: moves over characters and obstacles; ignores ground-based difficult terrain. |
 
 | Hit Locations (Targeting Penalty) | 1+ Hit Effect                                                | Wound Effect                                    |
 | --------------------------------- | ------------------------------------------------------------ | ----------------------------------------------- |
 | Mass (none)                       | -                                                            | -                                               |
-| Wings (-2d penalty)               | Loses **Flight** until the end of its next turn (falls if airborne — untyped falling damage applies). | Loses **Flight** for the rest of the encounter. |
+| Wings (-2d penalty)               | Loses **Flight** until the end of its next turn (falls if airborne — falling damage applies). | Loses **Flight** for the rest of the encounter. |
 
 | Tactics / Behavior                                           |
 | ------------------------------------------------------------ |
