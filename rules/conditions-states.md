@@ -138,6 +138,14 @@ Clear Type: auto-clear
 Effect: You take a -1d penalty per stack on all rolls, including attacks (except when you test your luck, which is exempt from all modifiers).
 ```
 
+```
+[CONDITION] Invisible
+Stackable: no
+Clear Type: persistent
+
+You are hidden to all other characters in the scene. Characters that can locate invisible characters will treat you as obscured instead. You remain hidden even after you attack.
+```
+
 ``` 
 [CONDITION] Lost
 Stackable: no

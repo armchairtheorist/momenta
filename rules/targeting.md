@@ -25,7 +25,7 @@ Line of sight determines whether a clear path to the target exists. Visibility d
 | Obscured | Location of the target is known by the attacker, but imprecise. | -2d penalty |
 | Hidden | Location of the target is unknown by the attacker. | cannot target |
 
-A character can become hidden if they take the **Hide** maneuver.
+A character can become hidden if they take the **Hide** maneuver. A character with the **Invisible** condition (see [Conditions and States](conditions-and-states.md)) is hidden to all other characters.
 
 ```
 [MANEUVER] Hide
@@ -57,15 +57,3 @@ Ancestry archetypes may grant special vision abilities to mitigate poor environm
 
 - **Low-Light Vision** - Treat **Dim Light** as **Bright Light**, and **Darkness** as **Dim Light** for visibility purposes.
 - **Darkvision** - Treat both **Dim Light** and **Darkness** as **Bright Light** for visibility purposes.
-
-## Invisibility
-
-Special abilities may grant the Invisibility condition.
-
-```
-[CONDITION] Invisible
-Stackable: no
-Clear Type: persistent
-
-You are hidden to all other characters in the scene. Characters that can locate invisible characters will treat you as obscured instead. You remain hidden even after you attack.
-```
