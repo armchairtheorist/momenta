@@ -1,8 +1,3 @@
-# CrossCut Compendium — Contents
-
-Page order and sidebar grouping for the compendium. A linked line is a page;
-an unlinked line is a group label. To add a page, add the file and one line here.
-
 - [Ancestry Archetypes](ancestry-archetypes/index.md)
   - [Dwarf](ancestry-archetypes/dwarf.md)
   - [Elf](ancestry-archetypes/elf.md)
