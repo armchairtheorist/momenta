@@ -12,7 +12,7 @@ During an interlude, the characters **recover resources**, and they can **take o
 - Characters can choose to heal their Wounds at the cost of **spending 1 Resolve** per Wound.
 - Characters can choose to remove their Burdens at the cost of **spending 1 Resolve** per Burden. For every Burden that is removed, the player can choose to remove 1 Affliction. 
 - The following conditions are cleared:
-  - All **auto-clear** and **roll-to-clear** conditions.
+  - All conditions that are **cleared automatically** or **via an action roll**.
   - **Faltering**, **Unraveling**, **Defeated**, **Lost**, and **Vulnerable**.
 - Characters can choose to swap which gear or relics that they equip. If the conclusion of the combat scene introduces new gear or relics (i.e., loot), the characters can immediately equip them.
 

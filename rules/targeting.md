@@ -25,7 +25,7 @@ Line of sight determines whether a clear path to the target exists. Visibility d
 | Obscured | Location of the target is known by the attacker, but imprecise. | -2d penalty |
 | Hidden | Location of the target is unknown by the attacker. | cannot target |
 
-A character can become hidden if they take the **Hide** maneuver. A character with the **Invisible** condition (see [Conditions and States](conditions-and-states.md)) is hidden to all other characters.
+A character can become hidden if they take the **Hide** maneuver. A character with the **Invisible** condition (see [Conditions and States](conditions-states.md)) is hidden to all other characters.
 
 ```
 [MANEUVER] Hide

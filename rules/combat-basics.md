@@ -54,7 +54,7 @@ During the turn, the character will **spend Vigor** to **take maneuvers**. Maneu
 
 Characters can choose to end their turn when they don't want to (or can't) take any more maneuvers. Any unspent Vigor is kept, and may be used to power **reactions** (i.e., maneuvers that respond to a trigger that can happen outside of a character's turn).
 
-If the character has any **conditions** that are **roll-to-clear** or **auto-clear**, they are resolved at the end of the turn (or of their last turn of the round if they can take multiple turns).
+If the character has any **conditions** that are **cleared automatically** or **via an action roll**, they are resolved at the end of the turn (or of their last turn of the round if they can take multiple turns).
 
 > [!NOTE]
 >

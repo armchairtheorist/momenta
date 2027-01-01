@@ -4,7 +4,7 @@ A **condition** is a status applied to a character that can later be removed. Ev
 
 ## Stacking
 
-A stackable condition is written as **Condition *N***, where *N* is the number of stacks (e.g. **Impaired 3**). Stacks of the same condition are cumulative, up to the max limit.
+A stackable condition is written as **Condition *N***, where *N* is the number of stacks (e.g., **Impaired 3**). Stacks of the same condition are cumulative, up to the max limit.
 
 > [!TIP]
 >
@@ -16,17 +16,17 @@ A stackable condition is written as **Condition *N***, where *N* is the number o
 
 There are three ways to clear conditions. For clearing purposes, a **non-stackable condition counts as having 1 stack.**
 
-- **Auto** - At the end of the affected character's turn, lose 1 stack of the condition. The condition is fully cleared when the number of stacks reach 0.
+- **Auto** - At the end of the affected character's turn, lose 1 stack of the condition. The condition is fully cleared when the number of stacks reaches 0.
 
-- **Action roll** - At the end of the affected character's turn, make an action roll using the specified attribute, and remove a number of stacks equal to the number of hits. The condition is fully cleared when the number of stacks reach 0.
+- **Action roll** - At the end of the affected character's turn, make an action roll using the specified attribute, and remove a number of stacks equal to the number of hits. The condition is fully cleared when the number of stacks reaches 0.
 
-- **Persistent** - Does not clear on its own. The condition description will specify how it's cleared.
+- **Persistent** - Does not clear on its own. The condition description will specify how it's cleared. If it doesn't, the condition lasts until the effect that caused it ends.
 
 Conditions may also be cleared via special abilities or maneuvers, like the **Shake It Off** maneuver.
 
 ## List of Conditions
 
-Here are the list of general conditions. Special abilities, archetypes, or masteries may also define their own conditions.
+Here is the list of general conditions. Special abilities, archetypes, or masteries may also define their own conditions.
 
 | Condition | Stackable | Clears |
 |---|---|---|
@@ -35,7 +35,7 @@ Here are the list of general conditions. Special abilities, archetypes, or maste
 | Cursed | no | persistent |
 | Defeated | no | persistent |
 | Exhausted | no | action roll (POW) |
-| Faltering | yes (uncapped) | persistent |
+| Faltering | yes (unlimited) | persistent |
 | Frightened | no | action roll (PRE) |
 | Grabbed | yes (max 3) | action roll (POW or AGI) |
 | Hindered | no | action roll (POW or AGI) |
@@ -46,7 +46,7 @@ Here are the list of general conditions. Special abilities, archetypes, or maste
 | Shrouded | no | action roll (INS) |
 | Slowed | no | action roll (AGI) |
 | Surprised | no | auto |
-| Unraveling | yes (uncapped) | persistent |
+| Unraveling | yes (unlimited) | persistent |
 | Vulnerable | yes (max 3) | persistent |
 | Wracked (Damage Type) | yes (max 3) | auto |
 
@@ -81,7 +81,7 @@ Clears: persistent
 
 You are out of the combat. You no longer take any turns, maneuvers, or reactions. When you receive the Defeated condition, your Vitality is set to 0, and any stacks of the Faltering condition are cleared.
 
-When the Defeated condition is removed, your Vitality is restored to 1, and you may immediately take the Catch Your Breath maneuver at no Vigor cost that is resolved immediately.
+When the Defeated condition is removed, your Vitality is restored to 1, and you may take the Catch Your Breath maneuver immediately, at no Vigor cost.
 ```
 
 ```
@@ -117,9 +117,9 @@ While grabbed, both the attacker and the target cannot Move or Shift. However, i
 
 The Grabbed condition ends when any of the following happens:
 
-- All stacks of the Grabbed condition are cleared through roll-to-clear.
+- All stacks of the Grabbed condition are cleared through action rolls.
 - Forced movement causes the distance between the attacker and target to increase.
-- The attacker chooses to release the grab at any time as a Free Action.
+- The attacker chooses to release the grab at any time as a free action.
 - The attacker becomes Defeated.
 ```
 
@@ -134,7 +134,7 @@ Your SPD is halved (minimum 1). You cannot take the Shift maneuver, or take the 
 ```
 [CONDITION] Impaired
 Stackable: yes (max 3)
-Clears: auto-clear
+Clears: auto
 
 You take a -1d penalty per stack on all rolls, including attacks (except luck rolls, which are exempt from modifiers).
 ```
@@ -152,11 +152,11 @@ You are hidden to all other characters in the scene. Characters that can locate 
 Stackable: no
 Clears: persistent
 
-Effect: You remain on the battlefield, but your will is no longer your own. When you receive the Lost condition, your Strain is reset to 0, and any stacks of the Unraveling condition are cleared. While you are Lost, you cannot gain Strain from any source, including voluntarily.
+You remain on the battlefield, but your will is no longer your own. When you receive the Lost condition, your Strain is reset to 0, and any stacks of the Unraveling condition are cleared. While you are Lost, you cannot gain Strain from any source, including voluntarily.
 
 At the start of your turn, the GM gives you a one-sentence command; you must act toward it, although the choice of tactical execution (e.g., choosing which maneuver to use, and which weapon to attack with, etc.) remains yours. You may attempt to resist the GM's command: make a PRE roll, and if you get 3+ hits, you instead take no maneuvers during that turn. The players can choose when within the round they want a Lost character to take its turn.
 
-If a characters already under GM control gains the Lost condition, it gains the Defeated condition instead.
+If a character already under GM control gains the Lost condition, it gains the Defeated condition instead.
 ```
 
 ```
@@ -212,7 +212,7 @@ The next attack that targets you gains +1d per stack of the Vulnerable condition
 Stackable: yes (max 3)
 Clears: auto
 
-The Wracked condition assigned a damage type. At the end of your turn, take 2 damage per stack of the specified damage type. This damage is considered Penetrating (bypasses Guard), and all damage is taken before the stack is reduced by 1 each turn. Resistance and Weakness applies to Wracked damage.
+The Wracked condition is assigned a damage type. At the end of your turn, take 2 damage per stack of the specified damage type. This damage is considered Penetrating (bypasses Guard), and all damage is taken before the stack is reduced by 1 each turn. Resistance and Weakness apply to Wracked damage.
 ```
 
 ## States
