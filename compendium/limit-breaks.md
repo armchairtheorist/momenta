@@ -6,15 +6,6 @@ All of the compendium examples are a *sample of the design space*, and not to be
 
 
 
-## Limit Break Basics
-
-Limit Breaks come in two categories, with a uniform access rule:
-
-- **General Limit Breaks** are gated by **core minimums** (e.g., BODY 2). Any character who meets the prerequisite may equip them.
-- **Archetype Limit Breaks** (path, specialist, and ancestry alike) unlock when that archetype is **realized**. They carry no attribute or core prerequisites.
-
-
-
 ## General Limit Breaks
 
 ```

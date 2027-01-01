@@ -35,12 +35,20 @@
 - [Wounds and Burdens](wounds-burdens.md)
 - [Conditions and States](conditions-states.md)
 - [Bonds in Combat](bonds-in-combat.md)
-- [Spellcasting](spellcasting.md)
+
+## Spellcasting
+
+- [Spell Basics](spell-basics.md)
+- [Arts](arts.md)
+- [Resonances](resonances.md)
+- [Spell Shaping](spell-shaping.md)
 
 ## GM's Guide
+
 - [Running the Game](running-the-game.md)
 - [The Mission Loop](the-mission-loop.md)
 - [Merits](merits.md)
+- [Enemies](enemies.md)
 - [Building Encounters](building-encounters.md)
 
 ## Optional Rules
