@@ -29,7 +29,7 @@ Protection: +2 Max Guard
 Type: Martial
 Protection: Resistance (Slashing)
 
--1d penalty on AGI action rolls
+-1d penalty on AGI action rolls.
 ```
 
 ```

@@ -9,7 +9,7 @@
 ```
 [FOCUS] Whispering Locket
 
-+1d bonus to spell rolls using the Mens Resonance. -1d penalty spell rolls using any other Resonance.
++1d bonus to spell rolls using the Mens Resonance. -1d penalty to spell rolls using any other Resonance.
 ```
 
 ```
@@ -21,7 +21,7 @@
 ```
 [FOCUS] Reliquary of the Dawn
 
-For Lux Resonance spells you cast, reduce the Vigor cost for spell-shaping by 1.
+For Lux Resonance spells you cast, reduce the Vigor cost for spell shaping by 1.
 ```
 
 ```

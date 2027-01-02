@@ -77,7 +77,7 @@ Protection: +3 Max Guard
 Explanation:
 
 - There are two **armor types** - **Standard** and **Martial**.
-- **Protection** describes the protection benefit, usually in the form of granting bonus Max Guard or resistances.
+- **Protection** describes the protection benefit, usually in the form of granting bonus Max Guard or Resistances.
 - If there are any **penalties** for equipping the armor, it will be specified too. This usually applies to heavier armor, which incurs a penalty modifier to AGI action rolls.
 
 > [!IMPORTANT]
@@ -124,7 +124,7 @@ To use a consumable, a character will mark off a consumable point, and they can 
 
 Consumable points can be restocked during interludes and downtime.
 
-By default, all characters have access to **common consumables**. As characters go on adventures, they may discover and gain access to special and rare consumables.
+By default, all characters have access to **common consumables**. As characters go on adventures, they may discover and gain access to special and exotic consumables.
 
 > [!IMPORTANT]
 >

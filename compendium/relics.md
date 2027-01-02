@@ -15,5 +15,5 @@ When you climb in combat, treat every space as normal terrain instead of difficu
 ```
 [RELIC] Pendant of the Ox
 
-You gains Resistance (Crushing), but suffer a -1 to SPD.
+You gain Resistance (Crushing), but suffer a -1 to SPD.
 ```

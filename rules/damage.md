@@ -33,32 +33,35 @@ Damage types are represented on an attack or weapon using **attack tags**.
 
 Treat weapons or attacks with no specified damage type as **Crushing** by default.
 
-## Resistance and Weakness
+## Resistance, Weakness, and Immunity
 
 Resistance and Weakness modify the amount of damage that a target may take from an attack:
 
 - If a target has **Resistance** against an attack, damage is **halved** before applying to Guard and Vitality.
 - If a target has **Weakness** against an attack, damage is **doubled** before applying to Guard and Vitality.
+- If a target has **Immunity** against an attack, damage is **set to 0**.
 
-Resistance and Weakness can either be applied universally, or they can be typed to specific damage types, like **Resistance (Crushing)** or **Weakness (Fire)**.
+Resistance and Weakness can either be applied universally, or they can be typed to specific damage types, like **Resistance (Crushing)** or **Weakness (Fire)**. **Immunity** is always typed to specific damage types.
 
 > [!IMPORTANT]
 >
-> - A target can have **Resistance (Physical) or Weakness (Physical)**, which covers any of the physical damage types.
-> - A target can have **Resistance (Energy) or Weakness (Energy)**, which covers any of the energy damage types.
+> - A target can have Resistance, Weakness or Immunity against **Physical**, which covers any physical damage types.
+> - A target can have Resistance, Weakness or Immunity against **Energy**, which covers any energy damage types.
 
-Multiple sources of Resistance do not stack, and neither do multiple sources of Weakness.
+Multiple sources of Resistance, Weakness, and Immunity **do not stack**. In other words, if a character gets Resistance (Fire) from two separate sources, it still only counts once; they do not get the quarter the resulting damage from the attack.
 
-Attacks that only deal Strain are not affected by Resistance and Weakness.
+Attacks that only deal Strain are not affected by Resistance, Weakness, and Immunity.
 
 ## Multiple Damage Types
 
-To resolve Resistance and Weakness for attacks that have multiple damage types:
+To resolve Resistance, Weakness, and Immunity for attacks that have multiple damage types:
 
 - **Does the target have Resistance to this attack?** Yes if it has Resistance to **all of the attack's damage types**, or if it has universal Resistance (e.g., the Brace reaction).
 - **Does the target have Weakness to this attack?** Yes if it has Weakness to **at least one of the attack's damage types**, or if it has universal Weakness (e.g.,attack on the Mark).
 
 If a target **has both Resistance and Weakness** against an attack, they **cancel out**, and the attack deals normal damage.
+
+If a target has Immunity to **all of the attack's damage types**, then they have Immunity to the attack, which **overrides any Weakness** that they may have.
 
 > [!NOTE]
 >
