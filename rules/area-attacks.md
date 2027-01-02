@@ -27,5 +27,5 @@ An area attack is an attack that targets **multiple targets** within a fixed are
 | Blast *N*     | Every space within *N* spaces of an origin. The origin must be within Range and line of sight. |
 | Emanation *N* | Every space within *N* spaces of the attacker, excluding the attacker's own space. |
 | Cone *N*      | A cone *N* spaces long, starting adjacent to the attacker and widening to *N* spaces at the end. |
-| Line *N*      | A straight line *N* spaces long and 1 spaces wide, starting adjacent to the attacker. |
+| Line *N*      | A straight line *N* spaces long and 1 space wide, starting adjacent to the attacker. |
 | Wall *N*      | A chain of up to *N* connected spaces, with at least one of the spaces (origin) within Range and line of sight. |
