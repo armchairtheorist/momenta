@@ -204,7 +204,7 @@ At the end of your turn, roll a single 1d6. If you roll above the number of Unra
 Stackable: yes (max 3)
 Clears: persistent
 
-The next attack that targets you gains +1d per stack of the Vulnerable condition. All stacks of the Vulnerable condition are cleared once the attack has been resolved. Area attacks, and attacks that do not make a roll are not affected and do not consume the stacks.
+The next attack that targets you gains +1d per stack of the Vulnerable condition. All stacks of the Vulnerable condition are cleared once the attack has been resolved. Area attacks and attacks that do not make a roll are not affected, and do not consume the stacks.
 ```
 
 ```

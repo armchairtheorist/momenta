@@ -89,7 +89,7 @@ Spellcasting archetypes (e.g., Scholar and Channeler) can use their gear slots t
 
 There is no limit to the number of spell foci that a character can equip, as long as they have enough gear slots. The effects of all equipped spell foci apply simultaneously. However, a character can benefit from only one copy of any given type of spell focus.
 
-If a spellcaster attempts to **cast a spell without a spell focus equipped** (e.g., if it is lost, disabled, stolen, or deliberately removed), the spell roll takes a **-1d penalty**.
+If a spellcaster attempts to **cast a spell without a spell focus equipped** (e.g., if it is lost, disabled, stolen, or deliberately removed), the spell roll takes a **-2d penalty**.
 
 Every spellcasting archetype grants access to a **basic spell focus**. It takes up 1 gear slot like any other spell focus, and it has no other special abilities; it simply allows casting without the spell roll penalty.
 

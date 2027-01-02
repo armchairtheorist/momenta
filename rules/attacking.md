@@ -57,7 +57,7 @@ A character can at most be using/holding one improvised weapon at a time (doesn'
 
 Superheavy weapons cannot be used as templates for improvised weapons.
 
-## List of Attack Tags
+## Attack Tags
 
 Attack tags describe how **attacks and weapons behave**, as well as their **damage types** (see [Damage](damage.md)).
 
