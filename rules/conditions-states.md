@@ -164,7 +164,7 @@ If a character already under GM control gains the Lost condition, it gains the D
 Stackable: no
 Clears: auto
 
-You are fixated on this condition's source (your provoker). You take a -2d penalty on attacks and other hostile action rolls against any target other than your provoker. If you gain Provoked from a new source, the newest provocation replaces the old.
+You are fixated on this condition's source (your provoker). You take a -2d penalty on attacks and other hostile action rolls against any target other than your provoker. The penalty applies to area attacks as well, unless your provoker is within the area of effect of the attack. If you gain Provoked from a new source, the newest provocation replaces the old.
 ```
 
 ```
@@ -204,7 +204,7 @@ At the end of your turn, roll a single 1d6. If you roll above the number of Unra
 Stackable: yes (max 3)
 Clears: persistent
 
-The next attack that targets you gains +1d per stack of the Vulnerable condition (this includes area attacks as well). All stacks of the Vulnerable condition are cleared once the attack has been resolved. Attacks that do not roll are not affected and do not consume the stacks.
+The next attack that targets you gains +1d per stack of the Vulnerable condition. All stacks of the Vulnerable condition are cleared once the attack has been resolved. Area attacks, and attacks that do not make a roll are not affected and do not consume the stacks.
 ```
 
 ```
