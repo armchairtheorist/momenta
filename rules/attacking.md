@@ -76,5 +76,6 @@ Attack tags describe how **attacks and weapons behave**, as well as their **dama
 
 > [!IMPORTANT]
 >
+> - Area attacks have additional attack tags that need to be applied (see [Area Attacks](area-attacks.md)).
 > - The **Deflect** and **Shield** tags mark weapons that are capable of deflecting attacks. The character will still need access to the **Deflect reaction** in order to use them to deflect attacks.
-> - **Imprecise ranged attacks** cannot be used to attack a target behind cover, unless the attack also has the **Pervasive** tag (which essentially turns it into an area attack; see [Area Attacks](area-attacks.md)). **Imprecise melee attacks** are unaffected by cover, since melee attacks are not affected by cover.
+> - **Imprecise ranged attacks** cannot be used to attack a target behind cover, unless the attack also has the **Pervasive** tag (which essentially turns it into an area attack). **Imprecise melee attacks** are unaffected by cover, since melee attacks are not affected by cover.
