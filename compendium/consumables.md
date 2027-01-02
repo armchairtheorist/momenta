@@ -36,7 +36,7 @@ Target becomes obscured from all characters until the start of their next turn.
 ## Exotic Consumables
 
 ```
-[CONSUMABLE] Lightning in a Bottle
+[CONSUMABLE] Lightning Bottle
 Tags: Shock, Range 5, Blast 1
 Weight Class: Light
 Attribute: AGI

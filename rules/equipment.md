@@ -71,7 +71,7 @@ Armor is gear that is used for protection. All characters can only equip at most
 Type: Martial
 Protection: +3 Max Guard
 
--1d penalty on all AGI action rolls.
+-1d penalty on AGI action rolls.
 ```
 
 Explanation:
