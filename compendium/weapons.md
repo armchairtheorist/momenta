@@ -1,19 +1,13 @@
 # Weapons
 
-
-
 ## Unarmed Attack
 
 ```
-[WEAPON] Unarmed Attack (Crushing, Melee 1)
+[WEAPON] Unarmed Attack
+Tags: Crushing, Melee 1
 Weight Class: Light
 Attribute: POW/AGI
-
-Effect:
-- 0s: 1 damage
-- 1s: 3 damage
-- 2s: 6 damage
-- 3+: 9 damage
+Damage: 3H + 1
 ```
 
 

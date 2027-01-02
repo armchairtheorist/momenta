@@ -67,17 +67,18 @@ Damage: 3H + 1
 Armor is gear that is used for protection. All characters can only equip at most one armor at a time, no matter how many gear slots they have. Here is an example armor stat block:
 
 ```
-[ARMOR] Chain Shirt
+[ARMOR] Plate Armor
 Type: Martial
-Effect: +2 Max Guard
-Penalty: none
+Protection: +3 Max Guard
+
+-1d penalty on all AGI action rolls.
 ```
 
 Explanation:
 
-- There are two armor **types** - **Standard** and **Martial**.
-- The **effect** describes the protection effect, usually in the form of offering additional Max Guard or resistances.
-- The **penalty** describes any penalties for equipping the armor. This usually applies to heavier armor, which incurs a penalty modifier to AGI action rolls.
+- There are two **armor types** - **Standard** and **Martial**.
+- **Protection** describes the protection benefit, usually in the form of granting bonus Max Guard or resistances.
+- If there are any **penalties** for equipping the armor, it will be specified too. This usually applies to heavier armor, which incurs a penalty modifier to AGI action rolls.
 
 > [!IMPORTANT]
 >
@@ -91,7 +92,9 @@ There is no limit to the number of spell foci that a character can equip, as lon
 
 If a spellcaster attempts to **cast a spell without a spell focus equipped** (e.g., if it is lost, disabled, stolen, or deliberately removed), the spell roll takes a **-2d penalty**.
 
-Every spellcasting archetype grants access to a **basic spell focus**. It takes up 1 gear slot like any other spell focus, and it has no other special abilities; it simply allows casting without the spell roll penalty.
+Every spellcasting archetype grants access to a **basic spell focus**, which is the default spell focus that every spellcaster starts with. It takes up 1 gear slot like any other spell focus, and it has no other special abilities; it simply allows casting without the spell roll penalty.
+
+Other spell foci can be earned and discovered through adventure.
 
 > [!IMPORTANT]
 >

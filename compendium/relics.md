@@ -1,24 +1,19 @@
 # Relics
 
-Relics are unique, magical items that grant the wielder special abilities or bonuses. Relics are unlike normal gear, and need to be equipped into a **relic slot**. A character has a number of relic slots equal to their MIND value.
-
 ```
 [RELIC] Pathfinder's Compass
-Description: A brass compass whose needle points not north, but home.
 
-Effect: +1d to action rolls that apply to situations where navigation or tracking are involved.
++1d to action rolls for situations where navigation or tracking are involved.
 ```
 
 ```
 [RELIC] Spider-Grip Gloves
-Description: Supple leather gloves stitched with a faint, tacky resin that never seems to wear away.
 
-Effect: When climbing in combat, the wearer is considered as having the Athlete mastery. In addition, while climbing, every space is not treated as difficult terrain, but as normal terrain instead.
+When you climb in combat, treat every space as normal terrain instead of difficult terrain. If the GM requires a narrative roll for the climb, the worst result you can get is "Success at a Cost".
 ```
 
 ```
 [RELIC] Pendant of the Ox
-Description: A soapstone ox on a leather cord, worn smooth by generations of labourers' thumbs.
 
-Effect: The character gains Resistance (Slashing), but suffers a -1 to SPD.
+You gains Resistance (Crushing), but suffer a -1 to SPD.
 ```

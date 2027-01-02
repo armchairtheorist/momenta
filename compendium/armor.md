@@ -1,48 +1,41 @@
 # Armor
 
-Armor is gear that is used for protection. All characters can only equip at most one armor at a time, no matter how many gear slots they have. A character with no armor equipped is assumed to be wearing plain clothes or explorer's clothing with no damage mitigation.
-
-Armor is classified as either **Standard** or **Martial**.
-
-
-
 ## Standard Armor
 
 ```
-[ARMOR] Leather Armor (Standard)
-
-Effect: +1 Max Guard
-Penalty: none
+[ARMOR] Leather Armor
+Type: Standard
+Protection: +1 Max Guard
 ```
 
 ```
-[ARMOR] Armored Cloak (Standard)
+[ARMOR] Armored Cloak
+Type: Standard
+Protection: +2 Max Guard
 
-Effect: +2 Max Guard
-Penalty: -1d on all AGI action rolls
+-1d penalty on all AGI action rolls.
 ```
-
-
 
 ## Martial Armor
 
 ```
-[ARMOR] Chain Shirt (Martial)
-
-Effect: +2 Max Guard
-Penalty: none
+[ARMOR] Chain Shirt
+Type: Martial
+Protection: +2 Max Guard
 ```
 
 ```
-[ARMOR] Plate Armor (Martial)
+[ARMOR] Plate Armor
+Type: Martial
+Protection: +3 Max Guard
 
-Effect: +3 Max Guard
-Penalty: -1d on all AGI action rolls
+-1d penalty on all AGI action rolls.
 ```
 
 ```
-[ARMOR] Great Plate (Martial)
+[ARMOR] Great Plate
+Type: Martial
+Protection: +4 Max Guard
 
-Effect: +4 Max Guard
-Penalty: -2d on all AGI action rolls
+-2d penalty on all AGI action rolls.
 ```
