@@ -11,7 +11,7 @@ When making an attack, the attacker may declare a hit location before the attack
 | Hit Location | Modifier | Effect |
 |---|---|---|
 | Mass | none | No additional effect. |
-| Edge | -2d penalty | On an attack with 1+ net hits, the target gains the **Hindered** condition. |
+| Edge | -2d penalty | On an attack with 1+ net hits, the target gains the **Hindered** condition or **Impaired 1** condition (attacker's choice). |
 | Mark | -3d penalty | The target gains **Weakness** to the attack. On 3+ net hits, the target gains the **Broken** condition. |
 
 All characters must have a Mass.

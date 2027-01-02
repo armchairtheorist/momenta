@@ -31,6 +31,7 @@
 - [Attacking](attacking.md)
 - [Targeting](targeting.md)
 - [Hit Locations](hit-locations.md)
+- [Area Attacks](area-attacks.md)
 - [Damage](damage.md)
 - [Wounds and Burdens](wounds-burdens.md)
 - [Conditions and States](conditions-states.md)

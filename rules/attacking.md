@@ -49,12 +49,6 @@ For ranged attacks, an attack roll penalty may apply depending on how far the ta
 
 If an attack has no **Melee *N*** or **Range *N*** tag, by default assume it is **Melee 1**.
 
-## Area Attacks
-
-Attacks that affect an area (including spells) usually will have the **Imprecise** and **Pervasive** tags.
-
-**Hidden** characters that are within the area of effect of an attack are still affected by the attack.
-
 ## Improvised Weapons
 
 If the combat scene requires the character to use an improvised weapon, the GM will choose an existing weapon as a template that best matches the nature of the improvised weapon. Improvised weapons behave exactly like the chosen weapon template, but it **deals half damage** (min 1).
