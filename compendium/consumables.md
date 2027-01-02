@@ -6,54 +6,41 @@
 [CONSUMABLE] Restoration Balm
 Target: Self, Adjacent Ally
 
-Effect: The target spends 1 Resolve and restores Vitality equal to half their Max Vitality.
+The target spends 1 Resolve and restores Vitality equal to half their Max Vitality.
 ```
 
 ```
 [CONSUMABLE] Energy Drink
 Target: Self, Adjacent Ally
 
-Effect: Restore the target's Vigor by 3.
+Restore the target's Vigor to their Max Vigor.
 ```
 
 ```
-[CONSUMABLE] Alchemist's Fire (Fire, Range 5, Blast 1)
+[CONSUMABLE] Alchemist's Fire 
+Tags: Fire, Range 5, Blast 1
 Weight Class: Light
 Attribute: AGI
+Damage: 3H + 1 (max 3 hits)
 
-Effect:
-- 0s: 1 damage
-- 1s: 4 damage
-- 2s: 8 damage, target gains Wracked 1 (Fire)
-- 3+: 12 damage, target gains Wracked 1 (Fire)
+On 2+ hits, the target gains the Wracked 1 (Fire) condition.
 ```
 
 ```
 [CONSUMABLE] Smoke Bomb
 Target: Self
 
-Effect: Target becomes Obscured from all enemies until the start of their next turn.
+Target becomes obscured from all characters until the start of their next turn.
 ```
-
-
 
 ## Exotic Consumables
 
 ```
-[CONSUMABLE] Phoenix Ember
-Target: Adjacent Ally
-
-Effect: Remove the target's Defeated condition.
-```
-
-```
-[CONSUMABLE] Lightning in a Bottle (Shock, Range 5, Blast 1)
+[CONSUMABLE] Lightning in a Bottle
+Tags: Shock, Range 5, Blast 1
 Weight Class: Light
 Attribute: AGI
+Damage: 3H + 1 (max 3 hits)
 
-Effect:
-- 0s: 1 damage
-- 1s: 4 damage, target gains Wracked 1 (Shock)
-- 2s: 8 damage, target gains Wracked 2 (Shock)
-- 3+: 12 damage, target gains Wracked 3 (Shock)
+The target gains the Wracked N (Shock) condition, where N = number of hits.
 ```

@@ -18,7 +18,7 @@ An area attack is an attack that targets **multiple targets** within a fixed are
 >
 > Goblin A attempts to Dodge the attack and gets **2 hits on the defense roll**. As a result, he takes **4 Fire damage** from the **1 remaining hit**.
 >
-> Goblin B has the Hindered condition, so he **cannot Dodge**. As a result, he takes **12 Fire damage** from the **full 3 hits**, as well as the **Wracked 1 (Fire)** condition.
+> Goblin B has the Hindered condition, so he **cannot Dodge**. As a result, he takes **10 Fire damage** from the **full 3 hits**, as well as the **Wracked 1 (Fire)** condition.
 
 ## Area Attack Tags
 
