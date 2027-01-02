@@ -39,16 +39,16 @@ Resistance and Weakness modify the amount of damage that a target may take from 
 
 - If a target has **Resistance** against an attack, damage is **halved** before applying to Guard and Vitality.
 - If a target has **Weakness** against an attack, damage is **doubled** before applying to Guard and Vitality.
-- If a target has **Immunity** against an attack, damage is **set to 0**.
+- If a target has **Immunity** against an attack, damage is **set to 0** (other effects of the attack still apply).
 
 Resistance and Weakness can either be applied universally, or they can be typed to specific damage types, like **Resistance (Crushing)** or **Weakness (Fire)**. **Immunity** is always typed to specific damage types.
 
 > [!IMPORTANT]
 >
-> - A target can have Resistance, Weakness or Immunity against **Physical**, which covers any physical damage types.
-> - A target can have Resistance, Weakness or Immunity against **Energy**, which covers any energy damage types.
+> - A target can have Resistance, Weakness, or Immunity against **Physical**, which covers any physical damage types.
+> - A target can have Resistance, Weakness, or Immunity against **Energy**, which covers any energy damage types.
 
-Multiple sources of Resistance, Weakness, and Immunity **do not stack**. In other words, if a character gets Resistance (Fire) from two separate sources, it still only counts once; they do not get the quarter the resulting damage from the attack.
+Multiple sources of Resistance, Weakness, and Immunity **do not stack**. In other words, if a character gets Resistance (Fire) from two separate sources, it still only counts once; they do not take a quarter of the damage.
 
 Attacks that only deal Strain are not affected by Resistance, Weakness, and Immunity.
 
